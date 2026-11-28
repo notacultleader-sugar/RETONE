@@ -4,7 +4,8 @@
 // Environment variables (set in Netlify > Site settings > Environment variables):
 //   ANTHROPIC_API_KEY     - Claude API key from https://console.anthropic.com (starts with sk-ant-)
 //   CLAUDE_MODEL          - optional, defaults to claude-haiku-5-5 (cheapest)
-//   REVENUECAT_SECRET_KEY - secret API key from RevenueCat (starts with sk_)
+//   REVENUECAT_SECRET_KEY - secret API key from RevenueCat (starts with sk_; v1 or v2 both work).
+//                           The name must be exactly this, in capitals.
 //   PRO_ENTITLEMENT       - optional, defaults to "pro"
 //   FREE_DAILY_LIMIT / PRO_DAILY_LIMIT - optional, default 5 and 50 rewrites a day
 
