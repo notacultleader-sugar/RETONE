@@ -42,7 +42,7 @@ workflows:
       app_store_connect: nyx2_asc_key   # the same App Store Connect key NYX and KYX use
     environment:
       groups:
-        - nyx_secrets                   # holds CERTIFICATE_PRIVATE_KEY, the same one NYX and KYX sign with
+        - saytwice_secrets              # holds CERTIFICATE_PRIVATE_KEY (an RSA private key; Codemagic makes the Apple certificate from it)
       vars:
         APP_STORE_APPLE_ID: 6840389186  # the app's Apple ID from App Store Connect
         BUNDLE_ID: ca.notacult.apps.saytwice
@@ -60,11 +60,11 @@ workflows:
         script: |
           set -euo pipefail
           if [ -z "${CERTIFICATE_PRIVATE_KEY:-}" ]; then
-            echo "CERTIFICATE_PRIVATE_KEY is missing: add the nyx_secrets group to this app in Codemagic."
+            echo "CERTIFICATE_PRIVATE_KEY is missing: add it to the saytwice_secrets group in this app in Codemagic."
             exit 1
           fi
           keychain initialize
-          # Same as NYX/KYX: reuse the Apple Distribution certificate made from
+          # Reuse the Apple Distribution certificate made from
           # CERTIFICATE_PRIVATE_KEY, and fetch (or create) an App Store profile
           # for the app and for the keyboard extension.
           for ID in "$BUNDLE_ID" "$KEYBOARD_BUNDLE_ID"; do
