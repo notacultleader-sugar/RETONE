@@ -105,13 +105,11 @@ One-time setup:
 1. **Add the app in Codemagic:** Add application, connect GitHub, pick the `RETONE` repo. Codemagic finds `codemagic.yaml` by itself.
 2. **Apple:**
    - In App Store Connect, create the app (bundle ID `ca.notacult.apps.saytwice`). Its **Apple ID** (6840389186) is already set as `APP_STORE_APPLE_ID` in `codemagic.yaml`.
-   - In App Store Connect, **Users and Access → Integrations → App Store Connect API**, create a key with App Manager access and download it.
-   - In Codemagic, **Team settings → Integrations → Developer Portal**, add that key and name it `codemagic`.
    - In Apple Developer, **Certificates, Identifiers & Profiles → Identifiers** (needed for the iPhone keyboard):
      - Add an **App Group** `group.ca.notacult.apps.saytwice`.
      - Open the app's ID `ca.notacult.apps.saytwice`, tick **App Groups**, Configure, pick that group, Save.
      - Add an **App ID** `ca.notacult.apps.saytwice.keyboard` (description "Saytwice Keyboard"), tick **App Groups**, pick the same group.
-   - In Codemagic, **Team settings → Code signing identities**, generate an iOS distribution certificate and fetch the App Store provisioning profiles for **both** `ca.notacult.apps.saytwice` and `ca.notacult.apps.saytwice.keyboard` (if a profile isn't listed, create it in Apple Developer under **Profiles → + → App Store Connect** first). Codemagic picks up the keyboard's profile by itself because its bundle ID starts with the app's.
+   - Signing works like NYX and KYX: the iOS workflow uses the `nyx2_asc_key` App Store Connect key and the `CERTIFICATE_PRIVATE_KEY` in the `nyx_secrets` group, and fetches (or creates) the App Store profiles for the app and the keyboard by itself. Nothing to upload by hand.
 3. **Android:**
    - Make an upload key once, and keep the file and passwords somewhere safe (lose it and you need Google's help to replace it):
      `keytool -genkey -v -keystore saytwice-upload.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload`

@@ -39,14 +39,16 @@ workflows:
     max_build_duration: 60
     instance_type: mac_mini_m2
     integrations:
-      app_store_connect: codemagic      # the App Store Connect API key name you add in Codemagic
+      app_store_connect: nyx2_asc_key   # the same App Store Connect key NYX and KYX use
     environment:
-      ios_signing:
-        distribution_type: app_store
-        bundle_identifier: ca.notacult.apps.saytwice   # also picks up the keyboard's profile (ca.notacult.apps.saytwice.keyboard)
+      groups:
+        - nyx_secrets                   # holds CERTIFICATE_PRIVATE_KEY, the same one NYX and KYX sign with
       vars:
         APP_STORE_APPLE_ID: 6840389186  # the app's Apple ID from App Store Connect
+        BUNDLE_ID: ca.notacult.apps.saytwice
+        KEYBOARD_BUNDLE_ID: ca.notacult.apps.saytwice.keyboard
       node: 20
+      xcode: latest
     scripts:
       - name: Install packages
         script: cd app && npm ci
@@ -54,8 +56,40 @@ workflows:
         script: cd app && npx expo prebuild --platform ios --non-interactive
       - name: Install CocoaPods
         script: cd app/ios && pod install
-      - name: Use the signing profiles
-        script: xcode-project use-profiles
+      - name: Fetch the signing certificate and profiles (app + keyboard)
+        script: |
+          set -euo pipefail
+          if [ -z "${CERTIFICATE_PRIVATE_KEY:-}" ]; then
+            echo "CERTIFICATE_PRIVATE_KEY is missing: add the nyx_secrets group to this app in Codemagic."
+            exit 1
+          fi
+          keychain initialize
+          # Same as NYX/KYX: reuse the Apple Distribution certificate made from
+          # CERTIFICATE_PRIVATE_KEY, and fetch (or create) an App Store profile
+          # for the app and for the keyboard extension.
+          for ID in "$BUNDLE_ID" "$KEYBOARD_BUNDLE_ID"; do
+            app-store-connect fetch-signing-files "$ID" \
+              --type IOS_APP_STORE \
+              --certificate-key @env:CERTIFICATE_PRIVATE_KEY \
+              --strict-match-identifier \
+              --delete-stale-profiles \
+              --create
+          done
+          keychain add-certificates
+          PROFILE_DIR="$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles"
+          PROFILES=()
+          while IFS= read -r -d '' f; do PROFILES+=("$f"); done < <(
+            find "$PROFILE_DIR" -type f \( -name '*.mobileprovision' -o -name '*.provisionprofile' \) -print0
+          )
+          if [ "${#PROFILES[@]}" -lt 2 ]; then
+            echo "Expected App Store profiles for $BUNDLE_ID and $KEYBOARD_BUNDLE_ID; found ${#PROFILES[@]}."
+            exit 1
+          fi
+          xcode-project use-profiles \
+            --project "$CM_BUILD_DIR/app/ios/Saytwice.xcodeproj" \
+            --profile "${PROFILES[@]}" \
+            --code-signing-setup-verbose-logging
+          security find-identity -v -p codesigning | grep -q 'Apple Distribution'
       - name: Set the build number
         script: |
           LATEST=$(app-store-connect get-latest-app-store-build-number "$APP_STORE_APPLE_ID" 2>/dev/null || echo 0)
