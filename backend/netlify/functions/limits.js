@@ -21,7 +21,9 @@ const CREDIT_PACKS = {
   saytwice_credits_150: 150,
 };
 
-const store = () => getStore({ name: 'saytwice-usage', consistency: 'strong' });
+// Default (eventual) consistency. 'strong' needs an uncachedEdgeURL that connectLambda()
+// never provides, so every read threw and every free rewrite failed with a 500.
+const store = () => getStore('saytwice-usage');
 const today = () => new Date().toISOString().slice(0, 10);
 
 async function readJSON(key, fallback) {
