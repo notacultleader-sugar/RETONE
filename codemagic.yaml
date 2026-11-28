@@ -55,7 +55,7 @@ workflows:
       - name: Generate the native iOS project
         script: cd app && npx expo prebuild --platform ios --non-interactive
       - name: Install CocoaPods
-        script: cd app/ios && pod install
+        script: cd app/ios && pod install --repo-update
       - name: Fetch the signing certificate and profiles (app + keyboard)
         script: |
           set -euo pipefail
