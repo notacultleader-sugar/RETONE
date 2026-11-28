@@ -32,12 +32,22 @@
       ],
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundImage": "./assets/adaptive-icon-background.png",
+        "monochromeImage": "./assets/monochrome-icon.png",
         "backgroundColor": "#07070c"
       }
     },
     "plugins": [
       "expo-status-bar",
-      "expo-splash-screen",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#07070c"
+        }
+      ],
       "expo-font",
       "./plugins/withReleaseSigning",
       "@bacons/apple-targets",
