@@ -20,7 +20,7 @@ export const CREDITS_OFFERING = 'credits';
 // test ads; release builds (TestFlight, Play testing, the stores) show NO ads until these are real.
 // Your AdMob *app* ids (with a ~) go in app.json instead.
 export const AD_UNIT_IOS = 'ca-app-pub-8321198310160102/8996911708';
-export const AD_UNIT_ANDROID = 'ca-app-pub-YOUR_ID/YOUR_ANDROID_UNIT';
+export const AD_UNIT_ANDROID = 'ca-app-pub-8321198310160102/8928949747';
 
 // Free users see one full-screen ad every this many rewrites (1 = every rewrite).
 export const ADS_EVERY = 1;
