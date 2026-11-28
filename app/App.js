@@ -158,14 +158,21 @@ function Main() {
   // Guests can buy: no sign-in. The paywall shows the store's own price, Restore, and Terms/Privacy
   // (set those links in the RevenueCat paywall editor).
   const [storeBusy, setStoreBusy] = useState(false);
+  const busyRef = useRef(false);
+  const cancelledRef = useRef(false);
   const openPaywall = useCallback(async () => {
-    if (storeBusy) return false;
+    if (busyRef.current) return false;
+    busyRef.current = true;
+    cancelledRef.current = false;
     setStoreBusy(true);
     // Make sure RevenueCat has a Current offering with real packages before showing the paywall,
     // retrying for ~30s because Apple's test store can be slow to wake up.
     const offering = await offeringsWithRetry((o) => (o?.current?.availablePackages?.length ? o.current : null));
     setStoreBusy(false);
+    // The person tapped Cancel on the "Connecting to the store" screen: don't pop the paywall later.
+    if (cancelledRef.current) { busyRef.current = false; return false; }
     if (!offering) {
+      busyRef.current = false;
       return new Promise((resolve) => Alert.alert(
         'Couldn\'t reach the store',
         'Check your connection and try again.',
@@ -182,9 +189,12 @@ function Main() {
       }
     } catch (e) {
       Alert.alert('Store unavailable', e?.message || 'Try again in a moment.');
+    } finally {
+      busyRef.current = false;
     }
     return false;
-  }, [storeBusy]);
+  }, []);
+  const cancelStore = () => { cancelledRef.current = true; busyRef.current = false; setStoreBusy(false); };
   const openPaywallRef = useRef(openPaywall);
   openPaywallRef.current = openPaywall;
 
@@ -248,7 +258,14 @@ function Main() {
         body: JSON.stringify({ message: message.trim(), tone: tone.id, userId }),
       });
       const data = await res.json().catch(() => ({}));
-      if (res.status === 402) { await openPaywall(); return; }
+      if (res.status === 402) {
+        // The phone says Pro but the server couldn't confirm it yet (e.g. a purchase seconds ago).
+        // Showing the paywall again here just traps a paying user, so explain instead.
+        if (isPro) { setOriginal(''); setError('Couldn\'t confirm your Pro yet. Try again in a moment.'); return; }
+        setOriginal('');
+        await openPaywall();
+        return;
+      }
       if (data?.code === 'limit') {
         setLeft(data.left);
         setOriginal('');
@@ -451,6 +468,9 @@ function Main() {
         <View style={styles.busy} pointerEvents="auto">
           <ActivityIndicator color={TEXT} />
           <Text style={styles.busyText}>Connecting to the store…</Text>
+          <TouchableOpacity onPress={cancelStore} style={styles.busyCancel} hitSlop={12}>
+            <Text style={styles.busyCancelText}>Cancel</Text>
+          </TouchableOpacity>
         </View>
       )}
       <Store
@@ -526,6 +546,8 @@ const styles = StyleSheet.create({
   app: { flex: 1 },
   busy: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(0,0,0,0.55)', alignItems: 'center', justifyContent: 'center', gap: 12 },
   busyText: { fontFamily: F.medium, fontSize: 15, color: TEXT },
+  busyCancel: { marginTop: 8, paddingHorizontal: 22, paddingVertical: 10, borderRadius: 999, backgroundColor: 'rgba(255,255,255,0.12)' },
+  busyCancelText: { fontFamily: F.medium, fontSize: 15, color: TEXT },
   column: { flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center', paddingHorizontal: 16, paddingTop: 8, paddingBottom: 8, gap: 12 },
   columnCompact: { gap: 8, paddingTop: 4 },
   columnTablet: { paddingTop: 16, paddingBottom: 16 },
