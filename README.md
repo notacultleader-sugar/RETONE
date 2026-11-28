@@ -115,7 +115,7 @@ One-time setup:
      `keytool -genkey -v -keystore saytwice-upload.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload`
    - In Codemagic, **Team settings → Code signing identities → Android keystores**, upload it with the reference name `saytwice_upload_key`.
    - In Google Cloud, create a service account, download its JSON key, and invite its email in Play Console (**Users and permissions**) with release permissions. In Codemagic, **Environment variables**, add a secret `GOOGLE_PLAY_SERVICE_ACCOUNT_CREDENTIALS` with the JSON contents in a group called `google_play`.
-   - Google requires the very first upload of a new app to be done by hand: run the Android workflow once, download the `.aab` from the build page, and upload it in Play Console. After that, Codemagic uploads automatically.
+   - Google requires the very first upload of a new app to be done by hand: run **Android build (download only)**, download the `.aab` from the build page, and upload it in Play Console. After that (and once the `google_play` group exists), **Android release** uploads automatically.
 4. Start a build: **Start new build**, pick the workflow. Build numbers go up by themselves.
 
 The app icon is `app/assets/icon.png` (and `adaptive-icon.png` for Android); replace them to change it.
