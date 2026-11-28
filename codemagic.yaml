@@ -1,6 +1,33 @@
 # Codemagic builds for Saytwice (the app lives in the app/ folder).
 # One-time setup in Codemagic is in README.md, "Build with Codemagic".
 workflows:
+  # Builds a signed .aab to download, with no Google Play upload. Use this
+  # for the first upload (Google requires it to be done by hand in Play
+  # Console) and until the google_play group exists.
+  android-build:
+    name: Android build (download only)
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    environment:
+      android_signing:
+        - saytwice_upload_key           # the keystore reference you upload in Codemagic
+      vars:
+        PACKAGE_NAME: ca.notacult.apps.saytwice
+      node: 20
+    scripts:
+      - name: Install packages
+        script: cd app && npm ci
+      - name: Generate the native Android project
+        script: cd app && npx expo prebuild --platform android --non-interactive
+      - name: Point Gradle at the Android SDK
+        script: echo "sdk.dir=$ANDROID_SDK_ROOT" > "$CM_BUILD_DIR/app/android/local.properties"
+      - name: Build the release bundle
+        script: |
+          cd app/android
+          ./gradlew bundleRelease -PversionCode=$BUILD_NUMBER -PversionName=1.0.$BUILD_NUMBER
+    artifacts:
+      - app/android/app/build/outputs/**/*.aab
+
   android-release:
     name: Android release
     max_build_duration: 60
