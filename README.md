@@ -109,7 +109,7 @@ One-time setup:
      - Add an **App Group** `group.ca.notacult.apps.saytwice`.
      - Open the app's ID `ca.notacult.apps.saytwice`, tick **App Groups**, Configure, pick that group, Save.
      - Add an **App ID** `ca.notacult.apps.saytwice.keyboard` (description "Saytwice Keyboard"), tick **App Groups**, pick the same group.
-   - Signing works like NYX and KYX: the iOS workflow uses the `nyx2_asc_key` App Store Connect key and the `CERTIFICATE_PRIVATE_KEY` in the `nyx_secrets` group, and fetches (or creates) the App Store profiles for the app and the keyboard by itself. Nothing to upload by hand.
+   - Signing: on a Mac, run `ssh-keygen -t rsa -b 2048 -m PEM -f saytwice_cert_key -q -N ""`. In Codemagic, open the Saytwice app, **Environment variables**, add `CERTIFICATE_PRIVATE_KEY` (tick **Secret**) with the whole contents of the file `saytwice_cert_key` (not the `.pub` one), in a group named `saytwice_secrets`. Keep the file somewhere safe. The build uses it to make the Apple Distribution certificate and fetches (or creates) the App Store profiles for the app and the keyboard by itself, using the `nyx2_asc_key` App Store Connect key.
 3. **Android:**
    - Make an upload key once, and keep the file and passwords somewhere safe (lose it and you need Google's help to replace it):
      `keytool -genkey -v -keystore saytwice-upload.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload`
