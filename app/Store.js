@@ -107,7 +107,7 @@ export default function Store({ visible, onClose, isPro, left, accent, onBought,
         )}
 
         {!isPro && (
-          <TouchableOpacity style={styles.pro} onPress={() => { onClose(); onGoPro(); }}>
+          <TouchableOpacity style={styles.pro} onPress={() => { onClose(); setTimeout(onGoPro, 450); }}>
             <Text style={styles.proText}>Or go Pro: every tone, 50 a day, no ads</Text>
           </TouchableOpacity>
         )}
