@@ -138,19 +138,42 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     showHint()
   }
 
-  /// Ask iOS for exactly our height. iOS 26 sometimes hands the keyboard a much taller box (even the whole
-  /// screen after rotating), so this is re-asserted every time the keyboard appears or the screen turns,
-  /// and the layout below never assumes it got the height it asked for.
+  /// Ask iOS for exactly our height.
+  /// The constraint is priority 999, not required: iOS adds its own required height for the keyboard while
+  /// it settles, and a required constraint of ours clashed with it. iOS then threw ours away and kept its own
+  /// much taller default (about 480pt on a 6.1" iPhone), leaving a big empty gradient above the mood bar.
+  /// At 999 iOS sizes the keyboard to our height instead. It is re-asserted in updateViewConstraints (runs
+  /// before every layout), on appear, and on rotate, and any stray height constraint on the view is removed.
   private func applyHeight() {
-    if let h = heightConstraint {
-      h.constant = totalHeight
+    let h: NSLayoutConstraint
+    if let existing = heightConstraint {
+      h = existing
     } else {
-      let h = view.heightAnchor.constraint(equalToConstant: totalHeight)
-      h.priority = .required
-      h.isActive = true
+      h = view.heightAnchor.constraint(equalToConstant: totalHeight)
+      h.priority = UILayoutPriority(999)
+      h.identifier = "saytwice-keyboard-height"
       heightConstraint = h
     }
-    view.setNeedsLayout()
+    // Drop any other plain height constraint on the view (never iOS's own special constraint types).
+    for c in view.constraints where c !== h && c.firstAttribute == .height && c.secondItem == nil
+      && c.firstItem === view && type(of: c) == NSLayoutConstraint.self {
+      c.isActive = false
+    }
+    var changed = false
+    if h.constant != totalHeight { h.constant = totalHeight; changed = true }
+    if !h.isActive { h.isActive = true; changed = true }
+    if changed { view.setNeedsLayout() }
+  }
+
+  override func updateViewConstraints() {
+    applyHeight()
+    super.updateViewConstraints()
+  }
+
+  override func viewDidAppear(_ animated: Bool) {
+    super.viewDidAppear(animated)
+    applyHeight()
+    view.setNeedsUpdateConstraints()
   }
 
   override func viewWillTransition(to size: CGSize, with coordinator: UIViewControllerTransitionCoordinator) {
