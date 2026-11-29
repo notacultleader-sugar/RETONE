@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useCallback, useRef } from 'react';
 import {
   View, Text, TextInput, TouchableOpacity, Pressable, ScrollView, StyleSheet,
-  Alert, Platform, KeyboardAvoidingView, Animated, Easing, useWindowDimensions, Linking, ActivityIndicator,
+  Alert, Platform, KeyboardAvoidingView, AppState, Animated, Easing, useWindowDimensions, Linking, ActivityIndicator,
 } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
@@ -254,6 +254,12 @@ function Main() {
 
   useEffect(() => { if (userId) refreshLeft(); }, [userId, isPro, refreshLeft]);
 
+  // Coming back to the app (next day, or after rewriting from the keyboard): refresh what's left.
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (s) => { if (s === 'active' && userId) refreshLeft(); });
+    return () => sub.remove();
+  }, [userId, refreshLeft]);
+
   // The keyboard reads these to rewrite with the same account, Pro status and limits as the app.
   useEffect(() => { shareWithKeyboard({ apiUrl: API_URL, isPro: isPro ? 1 : 0 }); }, [isPro]);
   useEffect(() => { if (userId) shareWithKeyboard({ userId }); }, [userId]);
@@ -264,14 +270,18 @@ function Main() {
   const rewrite = useCallback(async (tone) => {
     if (loading) return;
     if (!message.trim()) { setError('Type a message first.'); return; }
-    if (!tone.free && !isPro) {
+    // `pro` is local: if they buy Pro (or restore) right here, this same rewrite must treat them as Pro
+    // (no ad, no second paywall), even though `isPro` in this function is still the old value.
+    let pro = isPro;
+    if (!tone.free && !pro) {
       const unlocked = await goPro();
       if (!unlocked) return;
+      pro = true;
     }
 
     Haptics.selectionAsync().catch(() => {});
     // Free users: every few rewrites a full-screen ad plays while the AI writes (none if they're out of rewrites).
-    if (!isPro && proKnown && !(left && left.today <= 0 && left.credits <= 0)) adForRewrite();
+    if (!pro && proKnown && !(left && left.today <= 0 && left.credits <= 0)) adForRewrite();
     setActive(tone);
     setOriginal(message.trim());
     setLoading(true);
@@ -280,17 +290,29 @@ function Main() {
     setCopied(false);
     setConfirming(false);
 
+    // Never spin forever: give up after 30s (the server itself stops at about 26s).
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(), 30000);
     try {
-      const res = await fetch(API_URL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message: message.trim(), tone: tone.id, userId }),
-      });
+      let res;
+      try {
+        res = await fetch(API_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: message.trim(), tone: tone.id, userId }),
+          signal: abort.signal,
+        });
+      } catch (e) {
+        // Offline, or no answer in time. (fetch's own text is "Network request failed".)
+        throw new Error(abort.signal.aborted
+          ? 'That took too long. Check your connection and try again.'
+          : 'No connection. Check your internet and try again.');
+      }
       const data = await res.json().catch(() => ({}));
       if (res.status === 402) {
         // The phone says Pro but the server couldn't confirm it yet (e.g. a purchase seconds ago).
         // Showing the paywall again here just traps a paying user, so explain instead.
-        if (isPro) { setOriginal(''); setError('Couldn\'t confirm your Pro yet. Try again in a moment.'); return; }
+        if (pro) { setOriginal(''); setError('Couldn\'t confirm your Pro yet. Try again in a moment.'); return; }
         setOriginal('');
         await openPaywall();
         return;
@@ -308,8 +330,10 @@ function Main() {
       pop.setValue(0);
       Animated.spring(pop, { toValue: 1, friction: 5, tension: 120, useNativeDriver: true }).start();
     } catch (e) {
+      setOriginal('');
       setError(e.message || 'Check your connection and try again.');
     } finally {
+      clearTimeout(timer);
       setLoading(false);
     }
   }, [message, isPro, proKnown, left, userId, openPaywall, goPro, loading, pop]);
@@ -350,7 +374,7 @@ function Main() {
               <Text onPress={onLogoTap} suppressHighlighting style={[styles.logo, { fontSize: 22 * L.k }]}>SAY<Text style={{ color: active.a }}>TWICE</Text></Text>
               <View style={styles.headerRight}>
               {Platform.OS === 'ios' && (
-                <TouchableOpacity onPress={() => showKeyboardSetup(isPro, openPaywall)} style={[styles.pill, styles.pillPro]} accessibilityLabel="Set up the Saytwice keyboard">
+                <TouchableOpacity onPress={() => showKeyboardSetup(isPro, goPro)} style={[styles.pill, styles.pillPro]} accessibilityLabel="Set up the Saytwice keyboard">
                   <Text style={styles.pillProText}>{winW < 380 ? '⌨️' : '⌨️ Keyboard'}</Text>
                 </TouchableOpacity>
               )}
