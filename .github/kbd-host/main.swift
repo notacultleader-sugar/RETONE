@@ -1,8 +1,17 @@
 // Tiny test host for the Saytwice keyboard in the simulator: one text box that is always focused.
 import UIKit
 
+/// Text box that asks iOS to use the Saytwice keyboard instead of the system one.
+final class KbdTextView: UITextView {
+  override var textInputMode: UITextInputMode? {
+    let modes = UITextInputMode.activeInputModes
+    NSLog("KBDDIAG host modes: %@", modes.map { String(describing: $0.value(forKey: "identifier") ?? "?") }.joined(separator: ", "))
+    return modes.first { String(describing: $0.value(forKey: "identifier") ?? "").contains("saytwice") } ?? super.textInputMode
+  }
+}
+
 final class VC: UIViewController {
-  let field = UITextView()
+  let field = KbdTextView()
   override func viewDidLoad() {
     super.viewDidLoad()
     view.backgroundColor = .systemGray5
