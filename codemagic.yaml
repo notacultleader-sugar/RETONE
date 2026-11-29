@@ -119,8 +119,15 @@ workflows:
           security find-identity -v -p codesigning | grep -q 'Apple Distribution'
       - name: Set the build number
         script: |
-          LATEST=$(app-store-connect get-latest-app-store-build-number "$APP_STORE_APPLE_ID" 2>/dev/null || echo 0)
-          cd app/ios && agvtool new-version -all $((LATEST + 1))
+          # Use the highest build number Apple has seen anywhere (App Store or TestFlight), plus one.
+          # Checking only the App Store missed builds that were uploaded but never submitted.
+          STORE=$(app-store-connect get-latest-app-store-build-number "$APP_STORE_APPLE_ID" 2>/dev/null | tail -1 | tr -dc '0-9')
+          FLIGHT=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" 2>/dev/null | tail -1 | tr -dc '0-9')
+          LATEST=0
+          for n in "${STORE:-0}" "${FLIGHT:-0}"; do [ "$n" -gt "$LATEST" ] && LATEST=$n; done
+          NEXT=$((LATEST + 1))
+          echo "App Store: ${STORE:-none}, TestFlight: ${FLIGHT:-none}, using build $NEXT"
+          cd app/ios && agvtool new-version -all $NEXT
       - name: Build the app
         script: xcode-project build-ipa --workspace "$CM_BUILD_DIR/app/ios/Saytwice.xcworkspace" --scheme Saytwice
     artifacts:
