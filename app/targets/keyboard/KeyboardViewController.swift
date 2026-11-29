@@ -53,9 +53,12 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
   private var landscape: Bool { traitCollection.verticalSizeClass == .compact }
   private var barH: CGFloat { landscape ? 38 : 48 }
   private var statusH: CGFloat { landscape ? 14 : 18 }
-  private var keyH: CGFloat { landscape ? 32 : 44 }
+  private var baseKeyH: CGFloat { landscape ? 32 : 44 }
+  /// The key height actually used. Normally baseKeyH; shrinks if iOS gives us less room than we asked for.
+  private var keyH: CGFloat = 44
   private var rowGap: CGFloat { landscape ? 6 : 10 }
-  private var totalHeight: CGFloat { 6 + barH + 3 + statusH + 3 + keyH * 4 + rowGap * 3 + 6 }
+  private var chromeHeight: CGFloat { 6 + barH + 3 + statusH + 3 + rowGap * 3 + 6 }
+  private var totalHeight: CGFloat { chromeHeight + baseKeyH * 4 }
 
   // MARK: Lifecycle
 
@@ -122,18 +125,37 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     status.minimumScaleFactor = 0.75
     view.addSubview(status)
 
-    let h = view.heightAnchor.constraint(equalToConstant: totalHeight)
-    h.priority = UILayoutPriority(999)
-    h.isActive = true
-    heightConstraint = h
+    (view as? UIInputView)?.allowsSelfSizing = true
+    applyHeight()
 
     buildKeys()
     applyTone(animated: false)
     showHint()
   }
 
+  /// Ask iOS for exactly our height. iOS 26 sometimes hands the keyboard a much taller box (even the whole
+  /// screen after rotating), so this is re-asserted every time the keyboard appears or the screen turns,
+  /// and the layout below never assumes it got the height it asked for.
+  private func applyHeight() {
+    if let h = heightConstraint {
+      h.constant = totalHeight
+    } else {
+      let h = view.heightAnchor.constraint(equalToConstant: totalHeight)
+      h.priority = .required
+      h.isActive = true
+      heightConstraint = h
+    }
+    view.setNeedsLayout()
+  }
+
+  override func viewWillTransition(to size: CGSize, with coordinator: UIViewControllerTransitionCoordinator) {
+    super.viewWillTransition(to: size, with: coordinator)
+    coordinator.animate(alongsideTransition: { _ in self.applyHeight() }, completion: { _ in self.applyHeight() })
+  }
+
   override func viewWillAppear(_ animated: Bool) {
     super.viewWillAppear(animated)
+    applyHeight()
     lastRewrite = nil
     undoButton.isHidden = true
     showHint()
@@ -142,8 +164,7 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
 
   override func traitCollectionDidChange(_ previous: UITraitCollection?) {
     super.traitCollectionDidChange(previous)
-    heightConstraint?.constant = totalHeight
-    view.setNeedsLayout()
+    applyHeight()
   }
 
   override func textDidChange(_ textInput: UITextInput?) {
@@ -156,10 +177,20 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
   override func viewDidLayoutSubviews() {
     super.viewDidLayoutSubviews()
     let W = view.bounds.width
+    let H = view.bounds.height
     glow.frame = view.bounds
 
+    // Fit the keys to the room we really got, and sit everything at the bottom of the keyboard, next to
+    // your thumbs. If iOS makes the keyboard taller than we asked, the extra is just glow at the top
+    // instead of the keys being pushed off the top of the screen.
+    let bottomInset = view.safeAreaInsets.bottom
+    let room = H - bottomInset
+    keyH = room >= totalHeight || room <= 0 ? baseKeyH : max(26, (room - chromeHeight) / 4)
+    let contentH = chromeHeight + keyH * 4
+    let top = max(0, room - contentH)
+
     let side: CGFloat = 6
-    var y: CGFloat = 6
+    var y: CGFloat = top + 6
     let undoW: CGFloat = undoButton.isHidden ? 0 : barH + 6
     bar.frame = CGRect(x: side, y: y, width: W - side * 2 - undoW, height: barH)
     undoButton.frame = CGRect(x: W - side - barH, y: y, width: barH, height: barH)
