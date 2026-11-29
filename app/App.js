@@ -17,6 +17,7 @@ import { ExtensionStorage } from '@bacons/apple-targets';
 
 import MoodBackground from './MoodBackground';
 import Store from './Store';
+import ProSheet from './ProSheet';
 import { startAds, adForRewrite, adStatus } from './ads';
 import { withTimeout, offeringsWithRetry, getLastStoreError } from './rc';
 import { TONES } from './tones';
@@ -201,6 +202,21 @@ function Main() {
   const openPaywallRef = useRef(openPaywall);
   openPaywallRef.current = openPaywall;
 
+  // "What you get with Pro" sheet, shown before the paywall. Resolves true if they end up Pro.
+  const [proSheetOpen, setProSheetOpen] = useState(false);
+  const proResolve = useRef(null);
+  const finishProSheet = (unlocked) => { const r = proResolve.current; proResolve.current = null; if (r) r(unlocked); };
+  const goPro = useCallback(() => {
+    if (busyRef.current || proResolve.current) return Promise.resolve(false);
+    return new Promise((resolve) => { proResolve.current = resolve; setProSheetOpen(true); });
+  }, []);
+  const closeProSheet = () => { setProSheetOpen(false); finishProSheet(false); };
+  // iOS can't show the paywall while this sheet is still sliding away, so wait for it to close.
+  const seePlans = () => {
+    setProSheetOpen(false);
+    setTimeout(() => { openPaywallRef.current().then(finishProSheet, () => finishProSheet(false)); }, 450);
+  };
+
   // Hidden status screen: tap the logo 7 times. Shows why ads or the store might not be working.
   const logoTaps = useRef({ n: 0, t: 0 });
   const onLogoTap = () => {
@@ -239,7 +255,7 @@ function Main() {
     if (loading) return;
     if (!message.trim()) { setError('Type a message first.'); return; }
     if (!tone.free && !isPro) {
-      const unlocked = await openPaywall();
+      const unlocked = await goPro();
       if (!unlocked) return;
     }
 
@@ -286,7 +302,7 @@ function Main() {
     } finally {
       setLoading(false);
     }
-  }, [message, isPro, proKnown, left, userId, openPaywall, loading, pop]);
+  }, [message, isPro, proKnown, left, userId, openPaywall, goPro, loading, pop]);
 
   // --- Copy ------------------------------------------------------------
   const doCopy = useCallback(async () => {
@@ -333,7 +349,7 @@ function Main() {
                   <Text style={styles.pillProText}>Pro ✓</Text>
                 </TouchableOpacity>
               ) : (
-                <TouchableOpacity onPress={openPaywall} style={styles.pill}>
+                <TouchableOpacity onPress={goPro} style={styles.pill}>
                   <Text style={styles.pillText}>Unlock all</Text>
                 </TouchableOpacity>
               )}
@@ -483,7 +499,14 @@ function Main() {
         left={left}
         accent={active.a}
         onBought={async () => { await refreshLeft(); setError(''); }}
-        onGoPro={openPaywall}
+        onGoPro={goPro}
+      />
+      <ProSheet
+        visible={proSheetOpen}
+        accent={active.a}
+        onClose={closeProSheet}
+        onSeePlans={seePlans}
+        onRestored={() => { setIsPro(true); setProSheetOpen(false); finishProSheet(true); }}
       />
     </View>
   );
