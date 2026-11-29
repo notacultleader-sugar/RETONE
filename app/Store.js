@@ -1,10 +1,11 @@
 import React, { useEffect, useState } from 'react';
-import { View, Text, TouchableOpacity, Modal, ActivityIndicator, Alert, StyleSheet, Linking } from 'react-native';
+import { View, Text, TouchableOpacity, ActivityIndicator, Alert, StyleSheet, Linking } from 'react-native';
 import Purchases from 'react-native-purchases';
 import * as Haptics from 'expo-haptics';
 import { CREDITS_OFFERING, PRIVACY_URL, TERMS_URL, PRO_ENTITLEMENT } from './config';
 import { offeringsWithRetry, withTimeout, MANAGE_SUBSCRIPTION_URL } from './rc';
 import { adPrivacyOptionsRequired, showAdPrivacyOptions } from './ads';
+import Sheet from './Sheet';
 
 const INK = '#0b0b12';
 const TEXT = '#f6f4ff';
@@ -68,10 +69,8 @@ export default function Store({ visible, onClose, isPro, left, accent, onBought,
   const biggest = packs?.length ? amountOf(packs[packs.length - 1]) : 0;
 
   return (
-    <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
-      <TouchableOpacity style={styles.backdrop} activeOpacity={1} onPress={onClose} />
-      <View style={styles.sheet}>
-        <View style={styles.handle} />
+    // Swipe down, ✕, tap outside or Android back closes it (see Sheet.js).
+    <Sheet visible={visible} onClose={onClose}>
         <Text style={styles.title}>Get more rewrites</Text>
         <Text style={styles.sub}>
           {left ? `${left.today} left today${left.credits ? ` + ${left.credits} credits` : ''}. ` : ''}
@@ -107,7 +106,7 @@ export default function Store({ visible, onClose, isPro, left, accent, onBought,
         )}
 
         {!isPro && (
-          <TouchableOpacity style={styles.pro} onPress={() => { onClose(); setTimeout(onGoPro, 450); }}>
+          <TouchableOpacity style={styles.pro} onPress={() => { onClose(); onGoPro(); }}>
             <Text style={styles.proText}>Or go Pro: every tone, 50 a day, no ads</Text>
           </TouchableOpacity>
         )}
@@ -122,21 +121,12 @@ export default function Store({ visible, onClose, isPro, left, accent, onBought,
             <Text style={styles.adChoicesText}>Ad privacy choices</Text>
           </TouchableOpacity>
         )}
-      </View>
-    </Modal>
+    </Sheet>
   );
 }
 
 const styles = StyleSheet.create({
-  backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(0,0,0,0.55)' },
-  // Full width on phones; on tablets it stays phone-sized and centred instead of stretching.
-  sheet: {
-    width: '100%', maxWidth: 560, alignSelf: 'center', marginTop: 'auto', // pinned to the bottom; the backdrop dims the whole screen behind it
-    backgroundColor: '#14141d', borderTopLeftRadius: 28, borderTopRightRadius: 28,
-    borderWidth: 1, borderColor: EDGE, paddingHorizontal: 16, paddingTop: 10, paddingBottom: 36, gap: 12,
-  },
-  handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: EDGE, marginBottom: 6 },
-  title: { fontFamily: 'Unbounded_800ExtraBold', fontSize: 22, color: TEXT, letterSpacing: -0.6 },
+  title: { fontFamily: 'Unbounded_800ExtraBold', fontSize: 22, color: TEXT, letterSpacing: -0.6, paddingRight: 40 },
   sub: { fontFamily: 'DMSans_400Regular', fontSize: 14, lineHeight: 20, color: MUTED },
   packs: { flexDirection: 'row', gap: 8, marginTop: 6 },
   pack: {
