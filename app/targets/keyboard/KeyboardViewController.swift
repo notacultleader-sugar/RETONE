@@ -67,6 +67,7 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
   override func viewDidLoad() {
     super.viewDidLoad()
     view.backgroundColor = INK
+    glow.autoresizingMask = [.flexibleWidth, .flexibleHeight]
     view.addSubview(glow)
 
     if let saved = Shared.lastTone, let i = TONES.firstIndex(where: { $0.id == saved }) { toneIndex = i }
@@ -127,7 +128,9 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     status.minimumScaleFactor = 0.75
     view.addSubview(status)
 
-    (view as? UIInputView)?.allowsSelfSizing = true
+    // Do NOT turn on allowsSelfSizing: then iOS measures the keyboard from its own subviews, and because
+    // those are placed at the bottom of whatever height we got, each measure came out a bit taller and the
+    // keyboard kept growing while you typed. The single height constraint below is the only size source.
     applyHeight()
 
     buildKeys()
@@ -178,6 +181,9 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
 
   override func viewDidLayoutSubviews() {
     super.viewDidLayoutSubviews()
+    // Our subviews are placed by hand. Pin them to the bottom with flexible top room, so the frames we set
+    // here never turn into constraints that push the keyboard's height up.
+    for v in view.subviews where v !== glow { v.autoresizingMask = [.flexibleTopMargin, .flexibleWidth] }
     let W = view.bounds.width
     let H = view.bounds.height
     glow.frame = view.bounds
