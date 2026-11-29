@@ -21,19 +21,25 @@ jobs:
           xcodebuild -version
           xcrun simctl list runtimes
       - run: cd app && npm ci
-      - run: cd app && npx expo prebuild --platform ios
-      - name: Build app + keyboard for simulator (Release, JS bundled)
+      - run: cd app && npx expo prebuild --platform ios --no-install
+      - name: Build the keyboard + a tiny test host app (no React Native needed)
         run: |
-          cd app/ios
           set -o pipefail
-          xcodebuild -workspace Saytwice.xcworkspace -scheme Saytwice -sdk iphonesimulator \
-            -configuration Release -derivedDataPath build -destination 'generic/platform=iOS Simulator' \
-            CODE_SIGNING_ALLOWED=NO build | tail -30
-          ls build/Build/Products/Release-iphonesimulator/
-      - name: Install idb
-        run: |
-          brew tap facebook/fb && brew install idb-companion
-          pip3 install --break-system-packages fb-idb || pip3 install fb-idb
+          cd app/ios
+          xcodebuild -project Saytwice.xcodeproj -target SaytwiceKeyboard -sdk iphonesimulator \
+            -configuration Release ARCHS=arm64 ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO \
+            SYMROOT="$PWD/kbuild" build | tail -20
+          cd "$GITHUB_WORKSPACE"
+          APPEX=$(find app/ios/kbuild -name 'SaytwiceKeyboard.appex' -maxdepth 3 | head -1); echo "appex $APPEX"
+          H=host/KbdHost.app; mkdir -p "$H/PlugIns"
+          SDK=$(xcrun --sdk iphonesimulator --show-sdk-path)
+          xcrun -sdk iphonesimulator swiftc -target arm64-apple-ios16.4-simulator -sdk "$SDK" \
+            .github/kbd-host/main.swift -o "$H/Host"
+          cp .github/kbd-host/Info.plist "$H/Info.plist"
+          cp -R "$APPEX" "$H/PlugIns/"
+          /usr/libexec/PlistBuddy -c 'Print' "$H/PlugIns/SaytwiceKeyboard.appex/Info.plist" | head -40
+          codesign --force -s - "$H/PlugIns/SaytwiceKeyboard.appex"
+          codesign --force -s - "$H"
       - name: Run keyboard in simulator
         run: bash .github/scripts/keyboard-sim.sh
       - uses: actions/upload-artifact@v4
