@@ -65,6 +65,16 @@ function showKeyboardSetup(isPro, openPaywall) {
 function hasPro(customerInfo) {
   return !!customerInfo?.entitlements?.active?.[PRO_ENTITLEMENT];
 }
+// True only when Pro came from Apple's test store (TestFlight / sandbox), never for a real App Store buyer.
+function sandboxPro(customerInfo) {
+  return !!customerInfo?.entitlements?.active?.[PRO_ENTITLEMENT]?.isSandbox;
+}
+
+// "Pretend free" (TestFlight only): lets a tester who bought Pro with a test account see the free app again,
+// ads included, e.g. to record it for App Review. Remembered between launches.
+function loadPretendFree() {
+  try { return keyboardStorage && typeof keyboardStorage.get === 'function' && keyboardStorage.get('pretendFree') === '1'; } catch (e) { return false; }
+}
 
 // Pair tones into columns of two for the swipeable two-row strip.
 const COLUMNS = TONES.reduce((cols, t, i) => {
@@ -123,7 +133,13 @@ function Main() {
   const [active, setActive] = useState(TONES[0]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
-  const [isPro, setIsPro] = useState(false);
+  const [realPro, setRealPro] = useState(false); // what the store says
+  const [testPro, setTestPro] = useState(false); // that Pro is a TestFlight/sandbox purchase
+  const [pretendFree, setPretendFree] = useState(loadPretendFree);
+  // Everything in the app uses isPro. Pretend free only ever applies to a sandbox (TestFlight) Pro.
+  const isPro = realPro && !(pretendFree && testPro);
+  const setIsPro = useCallback((v) => setRealPro(v), []);
+  const takeInfo = useCallback((info) => { setRealPro(hasPro(info)); setTestPro(sandboxPro(info)); }, []);
   const [proKnown, setProKnown] = useState(false); // ads wait until we know they're not Pro
   const [userId, setUserId] = useState(null);
   const [copied, setCopied] = useState(false);
@@ -145,9 +161,9 @@ function Main() {
         apiKey: Platform.OS === 'ios' ? REVENUECAT_IOS_KEY : REVENUECAT_ANDROID_KEY,
       });
       Purchases.getAppUserID().then(setUserId).catch(() => {});
-      withTimeout(Purchases.getCustomerInfo()).then((info) => setIsPro(hasPro(info))).catch(() => {})
+      withTimeout(Purchases.getCustomerInfo()).then(takeInfo).catch(() => {})
         .finally(() => setProKnown(true));
-      const listener = (info) => setIsPro(hasPro(info));
+      const listener = takeInfo;
       Purchases.addCustomerInfoUpdateListener(listener);
       return () => Purchases.removeCustomerInfoUpdateListener(listener);
     } catch (e) {
@@ -236,7 +252,18 @@ function Main() {
     lt.t = now;
     if (lt.n < 7) return;
     lt.n = 0;
-    Alert.alert('Status', `${adStatus()}\n\nPro: ${isPro ? 'yes' : 'no'}\nStore: ${getLastStoreError() || 'no problems'}\nUser: ${userId || 'unknown'}`);
+    const buttons = [{ text: 'OK' }];
+    if (testPro) {
+      buttons.push({
+        text: pretendFree ? 'Turn Pro back on' : 'Pretend free (TestFlight)',
+        onPress: () => {
+          const next = !pretendFree;
+          setPretendFree(next);
+          shareWithKeyboard({ pretendFree: next ? '1' : '0' });
+        },
+      });
+    }
+    Alert.alert('Status', `${adStatus()}\n\nPro: ${realPro ? `yes${testPro ? ' (test purchase)' : ''}` : 'no'}${pretendFree && testPro ? ', pretending free' : ''}\nStore: ${getLastStoreError() || 'no problems'}\nUser: ${userId || 'unknown'}`, buttons);
   };
 
   // --- Rewrites left -----------------------------------------------------
@@ -245,12 +272,12 @@ function Main() {
       const res = await fetch(API_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ status: true, userId }),
+        body: JSON.stringify({ status: true, userId, pretendFree: !isPro || undefined }),
       });
       const data = await res.json();
       if (data?.left) setLeft(data.left);
     } catch (e) {}
-  }, [userId]);
+  }, [userId, isPro]);
 
   useEffect(() => { if (userId) refreshLeft(); }, [userId, isPro, refreshLeft]);
 
@@ -299,7 +326,7 @@ function Main() {
         res = await fetch(API_URL, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ message: message.trim(), tone: tone.id, userId }),
+          body: JSON.stringify({ message: message.trim(), tone: tone.id, userId, pretendFree: !pro || undefined }),
           signal: abort.signal,
         });
       } catch (e) {
