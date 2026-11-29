@@ -16,6 +16,7 @@ xcrun simctl spawn "$UDID" defaults write .GlobalPreferences AppleKeyboards -arr
 xcrun simctl spawn "$UDID" defaults write .GlobalPreferences AppleKeyboardsExpanded -int 1
 xcrun simctl spawn "$UDID" defaults read .GlobalPreferences AppleKeyboards
 xcrun simctl install "$UDID" "$APP"
+xcrun simctl spawn "$UDID" pluginkit -m -v -p com.apple.keyboard-service > "$OUT/pluginkit.txt" 2>&1
 # restart so SpringBoard picks up the keyboard list
 xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b
 open -a Simulator --args -CurrentDeviceUDID "$UDID"; sleep 15
@@ -25,7 +26,7 @@ for i in 1 2 3 4 5; do
   xcrun simctl launch "$UDID" com.apple.Preferences; sleep 5
   xcrun simctl launch "$UDID" "$BID"; sleep 8; shot "02-return-$i"
 done
-xcrun simctl spawn "$UDID" log show --last 20m --style compact --predicate 'eventMessage CONTAINS "KBDDIAG"' > "$OUT/kbd-log.txt" 2>&1
+xcrun simctl spawn "$UDID" log show --last 20m --style compact --info --debug --predicate 'eventMessage CONTAINS "KBDDIAG"' > "$OUT/kbd-log.txt" 2>&1
 xcrun simctl spawn "$UDID" log show --last 20m --style compact --predicate 'process CONTAINS[c] "Keyboard" OR eventMessage CONTAINS[c] "simultaneously satisfy"' > "$OUT/kbd-all.txt" 2>&1
 grep -c KBDDIAG "$OUT/kbd-log.txt"
 exit 0
