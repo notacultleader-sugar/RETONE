@@ -1,5 +1,7 @@
-import React, { useEffect, useState } from 'react';
-import { View, Text, TouchableOpacity, Modal, StyleSheet, Linking, Alert, Platform } from 'react-native';
+import React, { useEffect, useRef, useState } from 'react';
+import {
+  View, Text, TouchableOpacity, Pressable, StyleSheet, Linking, Alert, Platform, Animated, Easing, BackHandler,
+} from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import Purchases from 'react-native-purchases';
 import { PRIVACY_URL, TERMS_URL, PRO_ENTITLEMENT } from './config';
@@ -16,9 +18,23 @@ const PRO_TONES = TONES.filter((t) => !t.free);
 
 // "What you get with Pro": shown before the store's paywall, so people see everything
 // Pro includes first. "See plans" opens the RevenueCat paywall (real prices + buy buttons).
+//
+// This is a plain overlay inside the app, NOT a <Modal>. A native modal that is still sliding
+// away when the RevenueCat paywall opens can leave an invisible screen on top that eats every
+// tap (TestFlight build 4). When closed, this renders nothing at all, so it can never block taps.
 export default function ProSheet({ visible, accent, onClose, onSeePlans, onRestored }) {
   const [prices, setPrices] = useState(null); // { month, year } from the store, in the buyer's currency
   const [restoring, setRestoring] = useState(false);
+  const slide = useRef(new Animated.Value(0)).current;
+
+  useEffect(() => {
+    if (!visible) return undefined;
+    slide.setValue(0);
+    Animated.timing(slide, { toValue: 1, duration: 260, easing: Easing.out(Easing.cubic), useNativeDriver: true }).start();
+    // Android back button closes the sheet.
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => { onClose(); return true; });
+    return () => sub.remove();
+  }, [visible]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (!visible || prices) return;
@@ -48,13 +64,20 @@ export default function ProSheet({ visible, accent, onClose, onSeePlans, onResto
     ? [prices.month && `${prices.month}/month`, prices.year && `${prices.year}/year`].filter(Boolean).join(' or ')
     : null;
 
+  if (!visible) return null;
+
   return (
-    <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
-      <TouchableOpacity style={styles.backdrop} activeOpacity={1} onPress={onClose} />
-      <View style={styles.sheet}>
+    <View style={styles.overlay}>
+      <Animated.View style={[StyleSheet.absoluteFill, { opacity: slide }]}>
+        <Pressable style={styles.backdrop} onPress={onClose} accessibilityLabel="Close" />
+      </Animated.View>
+      <Animated.View style={[styles.sheet, { transform: [{ translateY: slide.interpolate({ inputRange: [0, 1], outputRange: [500, 0] }) }] }]}>
         {/* mood-light glow in the current tone's colour */}
         <LinearGradient colors={[`${accent}55`, `${accent}00`]} style={styles.glow} pointerEvents="none" />
         <View style={styles.handle} />
+        <TouchableOpacity style={styles.close} onPress={onClose} hitSlop={14} accessibilityLabel="Close">
+          <Text style={styles.closeText}>✕</Text>
+        </TouchableOpacity>
         <Text style={styles.kicker}>SAYTWICE PRO</Text>
         <Text style={styles.title}>Say it every way.</Text>
 
@@ -83,8 +106,8 @@ export default function ProSheet({ visible, accent, onClose, onSeePlans, onResto
           <Text style={styles.link} onPress={() => Linking.openURL(PRIVACY_URL)}>Privacy</Text>
           <Text style={styles.link} onPress={onClose}>Not now</Text>
         </View>
-      </View>
-    </Modal>
+      </Animated.View>
+    </View>
   );
 }
 
@@ -101,9 +124,15 @@ function Row({ emoji, title, sub }) {
 }
 
 const styles = StyleSheet.create({
+  overlay: { ...StyleSheet.absoluteFillObject, zIndex: 50, elevation: 50, justifyContent: 'flex-end' },
   backdrop: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(0,0,0,0.55)' },
+  close: {
+    position: 'absolute', top: 14, right: 14, zIndex: 2, width: 32, height: 32, borderRadius: 16,
+    alignItems: 'center', justifyContent: 'center', backgroundColor: GLASS, borderWidth: 1, borderColor: EDGE,
+  },
+  closeText: { fontFamily: 'DMSans_700Bold', fontSize: 14, color: TEXT },
   sheet: {
-    width: '100%', maxWidth: 560, alignSelf: 'center', marginTop: 'auto', overflow: 'hidden',
+    width: '100%', maxWidth: 560, alignSelf: 'center', overflow: 'hidden',
     backgroundColor: '#14141d', borderTopLeftRadius: 28, borderTopRightRadius: 28,
     borderWidth: 1, borderColor: EDGE, paddingHorizontal: 18, paddingTop: 10, paddingBottom: 34, gap: 10,
   },
