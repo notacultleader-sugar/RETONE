@@ -174,7 +174,9 @@ async function handle(event) {
     console.error('RevenueCat error', e?.message);
     return { subscriber: null };
   });
-  const isPro = hasPro(subscriber);
+  // pretendFree: the app says to treat this user as free (it only ever sends this for someone who isn't
+  // Pro, or a TestFlight tester using "Pretend free"). It can only take Pro away, never give it.
+  const isPro = hasPro(subscriber) && !body.pretendFree;
   const who = { userId, ip, isPro, subscriber };
 
   if (body.status) {
