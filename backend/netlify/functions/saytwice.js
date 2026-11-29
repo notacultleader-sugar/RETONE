@@ -21,8 +21,10 @@ const SYSTEM = [
   'Keep the original meaning, facts and intent. Do not add new information or promises.',
   'Write it as the sender, in first person, ready to paste into a text.',
   'Match the casualness of a text message unless the tone says otherwise.',
+  'Always reply in the same language the message is written in (and the same dialect or mix of languages, e.g. Spanglish). Never translate it to English.',
+  'Character tones like pirate or Shakespeare: give that flavour in the message\'s own language, using that language\'s equivalent style, not English words.',
   'Return ONLY the rewritten message. No quotes, no explanations, no options.',
-  'If the message asks for something harmful (threats, harassment, illegal acts), reply exactly: Sorry, I can\'t rewrite that one.',
+  'If the message asks for something harmful (threats, harassment, illegal acts), reply only with: Sorry, I can\'t rewrite that one. (written in the message\'s language).',
 ].join(' ');
 
 const headers = {
