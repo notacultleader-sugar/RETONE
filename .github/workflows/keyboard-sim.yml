@@ -1,0 +1,43 @@
+# Runs the Saytwice keyboard in an iPhone simulator and records its height (screenshots + logs).
+# Free on GitHub for this public repo; no signing, no upload, no Codemagic minutes.
+name: Keyboard simulator test
+on:
+  push:
+    branches: ['kbd-sim/**']
+  workflow_dispatch:
+jobs:
+  sim:
+    runs-on: macos-15
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Pick newest Xcode
+        run: |
+          ls -d /Applications/Xcode*.app
+          X=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
+          sudo xcode-select -s "$X/Contents/Developer"
+          xcodebuild -version
+          xcrun simctl list runtimes
+      - run: cd app && npm ci
+      - run: cd app && npx expo prebuild --platform ios
+      - name: Build app + keyboard for simulator (Release, JS bundled)
+        run: |
+          cd app/ios
+          set -o pipefail
+          xcodebuild -workspace Saytwice.xcworkspace -scheme Saytwice -sdk iphonesimulator \
+            -configuration Release -derivedDataPath build -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO build | tail -30
+          ls build/Build/Products/Release-iphonesimulator/
+      - name: Install idb
+        run: |
+          brew tap facebook/fb && brew install idb-companion
+          pip3 install --break-system-packages fb-idb || pip3 install fb-idb
+      - name: Run keyboard in simulator
+        run: bash .github/scripts/keyboard-sim.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: keyboard-sim
+          path: sim-out/

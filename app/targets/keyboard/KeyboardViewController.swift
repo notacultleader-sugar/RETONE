@@ -169,13 +169,31 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     if changed { view.setNeedsLayout() }
   }
 
+
+  // TEMP DIAGNOSTICS (simulator test branch only)
+  func kbdDump(_ tag: String) {
+    var lines: [String] = []
+    lines.append("KBDDIAG \(tag) bounds=\(view.bounds) frame=\(view.frame) tamic=\(view.translatesAutoresizingMaskIntoConstraints) mask=\(view.autoresizingMask.rawValue) viewClass=\(type(of: view!)) super=\(view.superview.map { String(describing: type(of: $0)) } ?? "nil") window=\(view.window.map { "\($0.bounds)" } ?? "nil") safe=\(view.safeAreaInsets)")
+    var cs = view.constraints
+    var v: UIView? = view.superview
+    var depth = 0
+    while let s = v, depth < 4 { cs += s.constraints.filter { $0.firstItem === view || $0.secondItem === view }; lines.append("KBDDIAG \(tag)   ancestor\(depth) \(type(of: s)) frame=\(s.frame) tamic=\(s.translatesAutoresizingMaskIntoConstraints)"); v = s.superview; depth += 1 }
+    for c in cs {
+      lines.append("KBDDIAG \(tag)   c \(type(of: c)) id=\(c.identifier ?? "-") \(c.firstAttribute.rawValue)/\(c.secondAttribute.rawValue) const=\(c.constant) mult=\(c.multiplier) prio=\(c.priority.rawValue) active=\(c.isActive) first=\(c.firstItem.map { String(describing: type(of: $0)) } ?? "nil") second=\(c.secondItem.map { String(describing: type(of: $0)) } ?? "nil")")
+    }
+    for l in lines { NSLog("%@", l) }
+  }
+
   override func updateViewConstraints() {
+    kbdDump("updateViewConstraints")
     applyHeight()
     super.updateViewConstraints()
   }
 
   override func viewDidAppear(_ animated: Bool) {
     super.viewDidAppear(animated)
+    kbdDump("viewDidAppear")
+    DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [weak self] in self?.kbdDump("didAppear+2s") }
     applyHeight()
     view.setNeedsUpdateConstraints()
     // Self-check once iOS has settled: if the keyboard still isn't the height we asked for, the 999
@@ -216,6 +234,7 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
 
   override func viewWillAppear(_ animated: Bool) {
     super.viewWillAppear(animated)
+    kbdDump("viewWillAppear")
     applyHeight()
     lastRewrite = nil
     undoButton.isHidden = true
@@ -237,6 +256,7 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
 
   override func viewDidLayoutSubviews() {
     super.viewDidLayoutSubviews()
+    NSLog("KBDDIAG layout bounds=%@", NSCoder.string(for: view.bounds))
     // Our subviews are placed by hand. Pin them to the bottom with flexible top room, so the frames we set
     // here never turn into constraints that push the keyboard's height up.
     for v in view.subviews where v !== glow { v.autoresizingMask = [.flexibleTopMargin, .flexibleWidth] }
