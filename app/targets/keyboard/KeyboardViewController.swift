@@ -125,8 +125,12 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     status.textColor = MUTED
     status.textAlignment = .center
     status.adjustsFontSizeToFitWidth = true
-    status.minimumScaleFactor = 0.75
+    status.minimumScaleFactor = 0.6
     view.addSubview(status)
+    status.isUserInteractionEnabled = true
+    let triple = UITapGestureRecognizer(target: self, action: #selector(statusTripleTapped))
+    triple.numberOfTapsRequired = 3
+    status.addGestureRecognizer(triple)
 
     // Do NOT turn on allowsSelfSizing: then iOS measures the keyboard from its own subviews, and because
     // those are placed at the bottom of whatever height we got, each measure came out a bit taller and the
@@ -174,6 +178,35 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     super.viewDidAppear(animated)
     applyHeight()
     view.setNeedsUpdateConstraints()
+    // Self-check once iOS has settled: if the keyboard still isn't the height we asked for, the 999
+    // constraint lost to one of iOS's. Step it up to required (the only other thing left to try) and
+    // remember that, so the next build's on-device test tells us which one this iOS honours.
+    DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { [weak self] in self?.checkHeight() }
+  }
+
+  private var heightLog = ""
+  private func checkHeight() {
+    guard let h = heightConstraint else { return }
+    let got = view.bounds.height
+    heightLog = "asked \(Int(totalHeight))@\(Int(h.priority.rawValue)) got \(Int(got))"
+    if abs(got - totalHeight) > 2 && h.priority.rawValue < 1000 {
+      h.isActive = false
+      h.priority = .required
+      h.isActive = true
+      view.setNeedsUpdateConstraints()
+      view.setNeedsLayout()
+      DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { [weak self] in
+        guard let self = self else { return }
+        self.heightLog += ", @1000 got \(Int(self.view.bounds.height))"
+      }
+    }
+  }
+
+  /// Hidden size readout for testing: triple-tap the line under the mood bar.
+  @objc private func statusTripleTapped() {
+    let others = view.constraints.filter { $0.firstAttribute == .height && $0 !== heightConstraint }
+      .map { "\(Int($0.constant))@\(Int($0.priority.rawValue))" }
+    setStatus("\(heightLog.isEmpty ? "not checked" : heightLog) · now \(Int(view.bounds.height)) · other \(others.isEmpty ? "none" : others.joined(separator: ","))")
   }
 
   override func viewWillTransition(to size: CGSize, with coordinator: UIViewControllerTransitionCoordinator) {
@@ -273,14 +306,18 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     CATransaction.commit()
     leftHint.alpha = toneIndex == 0 ? 0.2 : 1
     rightHint.alpha = toneIndex == TONES.count - 1 ? 0.2 : 1
-    for (i, p) in pageViews.enumerated() { p.locked = !Shared.isPro }
+    for p in pageViews { p.locked = !(hasFullAccess && Shared.isPro) }
     for k in keys.joined() where k.kind == .returnKey { k.accent = t.a }
     if !busy { showHint() }
   }
 
   private func showHint() {
     let t = tone
-    if !Shared.isPro {
+    // Without Full Access iOS hides the shared App Group, so the keyboard can't even see that someone is
+    // Pro. Ask for Full Access first, or a paying user would be told to "get Pro".
+    if !hasFullAccess {
+      setStatus("To rewrite, turn on Allow Full Access: Settings › General › Keyboard › Keyboards › Saytwice")
+    } else if !Shared.isPro {
       setStatus("Keyboard rewrites are a Pro feature. Get Pro in the Saytwice app.")
     } else {
       setStatus("SWIPE TO CHANGE MOOD  ·  DOUBLE-TAP TO \(t.headline.uppercased().dropLast())")
@@ -297,19 +334,20 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
   @objc private func moodSingleTapped() {
     guard !busy else { return }
     pageViews[toneIndex].nudge()
-    if Shared.isPro { setStatus("Double-tap the mood to rewrite your message.") } else { showHint() }
+    if hasFullAccess && Shared.isPro { setStatus("Double-tap the mood to rewrite your message.") } else { showHint() }
   }
 
   @objc private func moodTapped() {
     guard !busy else { return }
     let t = tone
-    if !Shared.isPro {
-      setStatus("Keyboard rewrites are a Pro feature. Get Pro in the Saytwice app.", error: true)
+    guard hasFullAccess else {
+      setStatus("Turn on Allow Full Access: Settings › General › Keyboard › Keyboards › Saytwice", error: true)
       pageViews[toneIndex].shake()
       return
     }
-    guard hasFullAccess else {
-      setStatus("Turn on Allow Full Access: Settings › General › Keyboard › Keyboards › Saytwice", error: true)
+    if !Shared.isPro {
+      setStatus("Keyboard rewrites are a Pro feature. Get Pro in the Saytwice app.", error: true)
+      pageViews[toneIndex].shake()
       return
     }
     guard let api = Shared.apiUrl, let url = URL(string: api), api.hasPrefix("https") else {
