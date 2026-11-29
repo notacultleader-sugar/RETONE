@@ -22,6 +22,11 @@ xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatu
 open -a Simulator --args -CurrentDeviceUDID "$UDID"; sleep 15
 shot() { xcrun simctl io "$UDID" screenshot "$OUT/$1.png"; }
 xcrun simctl launch "$UDID" "$BID"; sleep 10; shot 01-first
+idb connect "$UDID" >/dev/null 2>&1 || true
+idb ui describe-all --udid "$UDID" > "$OUT/ui-before.txt" 2>&1
+# tap the globe key to switch to the Saytwice keyboard
+idb ui tap --udid "$UDID" 43 813; sleep 6; shot 01b-after-globe
+idb ui describe-all --udid "$UDID" > "$OUT/ui-after.txt" 2>&1
 for i in 1 2 3 4 5; do
   xcrun simctl launch "$UDID" com.apple.Preferences; sleep 5
   xcrun simctl launch "$UDID" "$BID"; sleep 8; shot "02-return-$i"

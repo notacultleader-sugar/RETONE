@@ -42,6 +42,10 @@ jobs:
           /usr/libexec/PlistBuddy -c 'Print' "$H/PlugIns/SaytwiceKeyboard.appex/Info.plist" | head -40
           codesign --force -s - "$H/PlugIns/SaytwiceKeyboard.appex"
           codesign --force -s - "$H"
+      - name: Install idb (to tap the globe key)
+        run: |
+          brew tap facebook/fb && brew install idb-companion
+          pip3 install --break-system-packages fb-idb || pip3 install fb-idb
       - name: Run keyboard in simulator
         run: bash .github/scripts/keyboard-sim.sh
       - name: Publish results to branch kbd-sim-out
