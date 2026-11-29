@@ -4,7 +4,9 @@ import UIKit
 //
 // Top: one mood bar. Swipe it left or right to pick a mood; the whole keyboard glows in that
 // mood's colours. Double-tap the bar and whatever you typed in the text box is rewritten in that mood
-// (through the Saytwice server, the same as the app, so Pro, daily limits and top-ups all apply).
+// (through the Saytwice server, the same as the app, so daily limits and top-ups all apply).
+// Rewriting from the keyboard is Pro only (the app shows ads to free users; the keyboard can't).
+// Free users can still type with it.
 // Below it: a normal full typing keyboard, so it works every day without rewriting anything.
 //
 // Privacy: nothing you type is sent anywhere until you double-tap the mood bar. Then only the text in
@@ -242,15 +244,15 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     CATransaction.commit()
     leftHint.alpha = toneIndex == 0 ? 0.2 : 1
     rightHint.alpha = toneIndex == TONES.count - 1 ? 0.2 : 1
-    for (i, p) in pageViews.enumerated() { p.locked = !TONES[i].free && !Shared.isPro }
+    for (i, p) in pageViews.enumerated() { p.locked = !Shared.isPro }
     for k in keys.joined() where k.kind == .returnKey { k.accent = t.a }
     if !busy { showHint() }
   }
 
   private func showHint() {
     let t = tone
-    if !t.free && !Shared.isPro {
-      setStatus("\(t.label) is a Pro mood. Unlock it in the Saytwice app.")
+    if !Shared.isPro {
+      setStatus("Keyboard rewrites are a Pro feature. Get Pro in the Saytwice app.")
     } else {
       setStatus("SWIPE TO CHANGE MOOD  ·  DOUBLE-TAP TO \(t.headline.uppercased().dropLast())")
     }
@@ -266,23 +268,23 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
   @objc private func moodSingleTapped() {
     guard !busy else { return }
     pageViews[toneIndex].nudge()
-    if tone.free || Shared.isPro { setStatus("Double-tap the mood to rewrite your message.") } else { showHint() }
+    if Shared.isPro { setStatus("Double-tap the mood to rewrite your message.") } else { showHint() }
   }
 
   @objc private func moodTapped() {
     guard !busy else { return }
     let t = tone
+    if !Shared.isPro {
+      setStatus("Keyboard rewrites are a Pro feature. Get Pro in the Saytwice app.", error: true)
+      pageViews[toneIndex].shake()
+      return
+    }
     guard hasFullAccess else {
       setStatus("Turn on Allow Full Access: Settings › General › Keyboard › Keyboards › Saytwice", error: true)
       return
     }
     guard let api = Shared.apiUrl, let url = URL(string: api), api.hasPrefix("https") else {
       setStatus("Open the Saytwice app once to finish setting up the keyboard.", error: true)
-      return
-    }
-    if !t.free && !Shared.isPro {
-      setStatus("\(t.label) is a Pro mood. Unlock it in the Saytwice app.", error: true)
-      pageViews[toneIndex].shake()
       return
     }
 
