@@ -4,7 +4,9 @@ import UIKit
 //
 // Top: one mood bar. Swipe it left or right to pick a mood; the whole keyboard glows in that
 // mood's colours. Double-tap the bar and whatever you typed in the text box is rewritten in that mood
-// (through the Saytwice server, the same as the app, so Pro, daily limits and top-ups all apply).
+// (through the Saytwice server, the same as the app, so daily limits and top-ups all apply).
+// Rewriting from the keyboard is Pro only (the app shows ads to free users; the keyboard can't).
+// Free users can still type with it.
 // Below it: a normal full typing keyboard, so it works every day without rewriting anything.
 //
 // Privacy: nothing you type is sent anywhere until you double-tap the mood bar. Then only the text in
@@ -53,9 +55,12 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
   private var landscape: Bool { traitCollection.verticalSizeClass == .compact }
   private var barH: CGFloat { landscape ? 38 : 48 }
   private var statusH: CGFloat { landscape ? 14 : 18 }
-  private var keyH: CGFloat { landscape ? 32 : 44 }
+  private var baseKeyH: CGFloat { landscape ? 32 : 44 }
+  /// The key height actually used. Normally baseKeyH; shrinks if iOS gives us less room than we asked for.
+  private var keyH: CGFloat = 44
   private var rowGap: CGFloat { landscape ? 6 : 10 }
-  private var totalHeight: CGFloat { 6 + barH + 3 + statusH + 3 + keyH * 4 + rowGap * 3 + 6 }
+  private var chromeHeight: CGFloat { 6 + barH + 3 + statusH + 3 + rowGap * 3 + 6 }
+  private var totalHeight: CGFloat { chromeHeight + baseKeyH * 4 }
 
   // MARK: Lifecycle
 
@@ -122,18 +127,37 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     status.minimumScaleFactor = 0.75
     view.addSubview(status)
 
-    let h = view.heightAnchor.constraint(equalToConstant: totalHeight)
-    h.priority = UILayoutPriority(999)
-    h.isActive = true
-    heightConstraint = h
+    (view as? UIInputView)?.allowsSelfSizing = true
+    applyHeight()
 
     buildKeys()
     applyTone(animated: false)
     showHint()
   }
 
+  /// Ask iOS for exactly our height. iOS 26 sometimes hands the keyboard a much taller box (even the whole
+  /// screen after rotating), so this is re-asserted every time the keyboard appears or the screen turns,
+  /// and the layout below never assumes it got the height it asked for.
+  private func applyHeight() {
+    if let h = heightConstraint {
+      h.constant = totalHeight
+    } else {
+      let h = view.heightAnchor.constraint(equalToConstant: totalHeight)
+      h.priority = .required
+      h.isActive = true
+      heightConstraint = h
+    }
+    view.setNeedsLayout()
+  }
+
+  override func viewWillTransition(to size: CGSize, with coordinator: UIViewControllerTransitionCoordinator) {
+    super.viewWillTransition(to: size, with: coordinator)
+    coordinator.animate(alongsideTransition: { _ in self.applyHeight() }, completion: { _ in self.applyHeight() })
+  }
+
   override func viewWillAppear(_ animated: Bool) {
     super.viewWillAppear(animated)
+    applyHeight()
     lastRewrite = nil
     undoButton.isHidden = true
     showHint()
@@ -142,8 +166,7 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
 
   override func traitCollectionDidChange(_ previous: UITraitCollection?) {
     super.traitCollectionDidChange(previous)
-    heightConstraint?.constant = totalHeight
-    view.setNeedsLayout()
+    applyHeight()
   }
 
   override func textDidChange(_ textInput: UITextInput?) {
@@ -156,10 +179,20 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
   override func viewDidLayoutSubviews() {
     super.viewDidLayoutSubviews()
     let W = view.bounds.width
+    let H = view.bounds.height
     glow.frame = view.bounds
 
+    // Fit the keys to the room we really got, and sit everything at the bottom of the keyboard, next to
+    // your thumbs. If iOS makes the keyboard taller than we asked, the extra is just glow at the top
+    // instead of the keys being pushed off the top of the screen.
+    let bottomInset = view.safeAreaInsets.bottom
+    let room = H - bottomInset
+    keyH = room >= totalHeight || room <= 0 ? baseKeyH : max(26, (room - chromeHeight) / 4)
+    let contentH = chromeHeight + keyH * 4
+    let top = max(0, room - contentH)
+
     let side: CGFloat = 6
-    var y: CGFloat = 6
+    var y: CGFloat = top + 6
     let undoW: CGFloat = undoButton.isHidden ? 0 : barH + 6
     bar.frame = CGRect(x: side, y: y, width: W - side * 2 - undoW, height: barH)
     undoButton.frame = CGRect(x: W - side - barH, y: y, width: barH, height: barH)
@@ -211,15 +244,15 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     CATransaction.commit()
     leftHint.alpha = toneIndex == 0 ? 0.2 : 1
     rightHint.alpha = toneIndex == TONES.count - 1 ? 0.2 : 1
-    for (i, p) in pageViews.enumerated() { p.locked = !TONES[i].free && !Shared.isPro }
+    for (i, p) in pageViews.enumerated() { p.locked = !Shared.isPro }
     for k in keys.joined() where k.kind == .returnKey { k.accent = t.a }
     if !busy { showHint() }
   }
 
   private func showHint() {
     let t = tone
-    if !t.free && !Shared.isPro {
-      setStatus("\(t.label) is a Pro mood. Unlock it in the Saytwice app.")
+    if !Shared.isPro {
+      setStatus("Keyboard rewrites are a Pro feature. Get Pro in the Saytwice app.")
     } else {
       setStatus("SWIPE TO CHANGE MOOD  ·  DOUBLE-TAP TO \(t.headline.uppercased().dropLast())")
     }
@@ -235,23 +268,23 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
   @objc private func moodSingleTapped() {
     guard !busy else { return }
     pageViews[toneIndex].nudge()
-    if tone.free || Shared.isPro { setStatus("Double-tap the mood to rewrite your message.") } else { showHint() }
+    if Shared.isPro { setStatus("Double-tap the mood to rewrite your message.") } else { showHint() }
   }
 
   @objc private func moodTapped() {
     guard !busy else { return }
     let t = tone
+    if !Shared.isPro {
+      setStatus("Keyboard rewrites are a Pro feature. Get Pro in the Saytwice app.", error: true)
+      pageViews[toneIndex].shake()
+      return
+    }
     guard hasFullAccess else {
       setStatus("Turn on Allow Full Access: Settings › General › Keyboard › Keyboards › Saytwice", error: true)
       return
     }
     guard let api = Shared.apiUrl, let url = URL(string: api), api.hasPrefix("https") else {
       setStatus("Open the Saytwice app once to finish setting up the keyboard.", error: true)
-      return
-    }
-    if !t.free && !Shared.isPro {
-      setStatus("\(t.label) is a Pro mood. Unlock it in the Saytwice app.", error: true)
-      pageViews[toneIndex].shake()
       return
     }
 

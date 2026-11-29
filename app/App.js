@@ -47,14 +47,17 @@ function shareWithKeyboard(values) {
   try { Object.entries(values).forEach(([k, v]) => keyboardStorage.set(k, v)); } catch (e) {}
 }
 
-function showKeyboardSetup() {
+function showKeyboardSetup(isPro, openPaywall) {
+  const buttons = [{ text: 'Later', style: 'cancel' }, { text: 'Open Settings', onPress: () => Linking.openSettings().catch(() => {}) }];
+  if (!isPro) buttons.splice(1, 0, { text: 'Get Pro', onPress: openPaywall });
   Alert.alert(
     'Saytwice keyboard',
     'Type anywhere with your mood keyboard. Swipe the bar on top to change mood, double-tap it to rewrite what you typed.\n\n'
+      + (isPro ? '' : 'Typing is free. Rewriting from the keyboard needs Saytwice Pro.\n\n')
       + 'To turn it on: Settings › General › Keyboard › Keyboards › Add New Keyboard › Saytwice. '
       + 'Then tap Saytwice and turn on Allow Full Access (needed to reach the rewrite server).\n\n'
       + 'Nothing you type is sent until you double-tap the mood bar.',
-    [{ text: 'Later', style: 'cancel' }, { text: 'Open Settings', onPress: () => Linking.openSettings().catch(() => {}) }],
+    buttons,
   );
 }
 
@@ -321,7 +324,7 @@ function Main() {
               <Text onPress={onLogoTap} suppressHighlighting style={[styles.logo, { fontSize: 22 * L.k }]}>SAY<Text style={{ color: active.a }}>TWICE</Text></Text>
               <View style={styles.headerRight}>
               {Platform.OS === 'ios' && (
-                <TouchableOpacity onPress={showKeyboardSetup} style={[styles.pill, styles.pillPro]} accessibilityLabel="Set up the Saytwice keyboard">
+                <TouchableOpacity onPress={() => showKeyboardSetup(isPro, openPaywall)} style={[styles.pill, styles.pillPro]} accessibilityLabel="Set up the Saytwice keyboard">
                   <Text style={styles.pillProText}>{winW < 380 ? '⌨️' : '⌨️ Keyboard'}</Text>
                 </TouchableOpacity>
               )}
