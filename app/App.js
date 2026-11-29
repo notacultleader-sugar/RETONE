@@ -164,9 +164,13 @@ function Main() {
   const [storeBusy, setStoreBusy] = useState(false);
   const busyRef = useRef(false);
   const cancelledRef = useRef(false);
+  const busySince = useRef(0);
   const openPaywall = useCallback(async () => {
-    if (busyRef.current) return false;
+    // Blocks double taps only. While the paywall or "Connecting…" screen is up nobody can tap the
+    // app, so a tap that gets here later means the busy flag is stale: carry on instead of going dead.
+    if (busyRef.current && Date.now() - busySince.current < 2000) return false;
     busyRef.current = true;
+    busySince.current = Date.now();
     cancelledRef.current = false;
     setStoreBusy(true);
     // Make sure RevenueCat has a Current offering with real packages before showing the paywall,
@@ -185,7 +189,7 @@ function Main() {
       ));
     }
     try {
-      const outcome = await RevenueCatUI.presentPaywall({ offering });
+      const outcome = await RevenueCatUI.presentPaywall({ offering, displayCloseButton: true });
       if (outcome === PAYWALL_RESULT.PURCHASED || outcome === PAYWALL_RESULT.RESTORED) {
         const info = await withTimeout(Purchases.getCustomerInfo());
         setIsPro(hasPro(info));
@@ -206,15 +210,21 @@ function Main() {
   const [proSheetOpen, setProSheetOpen] = useState(false);
   const proResolve = useRef(null);
   const finishProSheet = (unlocked) => { const r = proResolve.current; proResolve.current = null; if (r) r(unlocked); };
+  // Never refuses to open: an older unanswered ask is just closed as "not bought", so nothing
+  // can get stuck and leave Unlock all / Pro tones dead.
   const goPro = useCallback(() => {
-    if (busyRef.current || proResolve.current) return Promise.resolve(false);
+    finishProSheet(false);
     return new Promise((resolve) => { proResolve.current = resolve; setProSheetOpen(true); });
   }, []);
   const closeProSheet = () => { setProSheetOpen(false); finishProSheet(false); };
-  // iOS can't show the paywall while this sheet is still sliding away, so wait for it to close.
   const seePlans = () => {
+    const resolve = proResolve.current;
+    proResolve.current = null;
     setProSheetOpen(false);
-    setTimeout(() => { openPaywallRef.current().then(finishProSheet, () => finishProSheet(false)); }, 450);
+    // The sheet is an in-app overlay (no native modal to wait for); a short beat lets it unmount first.
+    setTimeout(() => {
+      openPaywallRef.current().then((ok) => resolve && resolve(!!ok), () => resolve && resolve(false));
+    }, 150);
   };
 
   // Hidden status screen: tap the logo 7 times. Shows why ads or the store might not be working.
