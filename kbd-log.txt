@@ -1,0 +1,532 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-11-30 01:46:21.321 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:46:21.452 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:46:21.975 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:46:54.998 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:46:54.998 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:46:54.998 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:46:54.998 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:46:54.998 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:46:54.998 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:54.998 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:54.998 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:54.998 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:54.999 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:46:55.047 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:46:55.165 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:46:55.165 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:46:55.165 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:46:55.165 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:46:55.165 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:46:55.166 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:55.166 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:55.166 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:55.166 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.166 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=852.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.166 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.166 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.166 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.172 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:46:55.172 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:46:55.172 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:46:55.172 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:46:55.172 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:46:55.173 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:55.173 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:55.173 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:55.173 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.173 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.173 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.174 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.174 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:46:55.192 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 461}}
+2026-11-30 01:46:55.193 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 461}}
+2026-11-30 01:46:55.194 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 461.0) frame=(0.0, 0.0, 393.0, 461.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 461.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:46:55.194 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:46:55.195 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:46:55.195 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:46:55.195 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:46:55.195 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:55.195 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:55.195 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:55.195 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.195 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=461.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.196 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.196 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.196 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.196 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 461.0) frame=(0.0, 0.0, 393.0, 461.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 461.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:46:55.196 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:46:55.197 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:46:55.197 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:46:55.197 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:46:55.197 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:55.197 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:55.197 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:55.197 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.197 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.198 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.198 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:55.200 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 461}}
+2026-11-30 01:46:55.209 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 290}}
+2026-11-30 01:46:55.210 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 290}}
+2026-11-30 01:46:57.324 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 290.0) frame=(0.0, 0.0, 393.0, 290.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 290.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:46:57.324 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor0 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:46:57.324 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor1 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:46:57.324 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor2 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:46:57.325 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:46:57.325 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:57.325 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:57.325 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:46:57.325 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:57.325 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=290.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:57.325 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:57.325 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:46:57.325 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:07.667 Df log[25042:0] [com.apple.log:] log run noninteractively, parent: 9357 (launchd_sim), args: 'log' 'show' '--last' '2m' '--style' 'compact' '--predicate' 'eventMessage CONTAINS "KBDDIAG viewDidAppear"'
+2026-11-30 01:47:18.509 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:18.513 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:18.520 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:19.539 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:22.142 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:22.165 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:25.132 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:25.136 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:25.410 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:47:25.411 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:25.411 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:25.411 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:25.411 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:25.411 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.411 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.411 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.411 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.411 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:47:25.446 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:47:25.479 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:47:25.481 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:25.481 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:25.481 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:25.481 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:25.482 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.482 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.482 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.483 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.483 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=852.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.484 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.484 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.484 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.491 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:47:25.492 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:25.492 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:25.492 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:25.492 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:25.492 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.493 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.493 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.493 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.493 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.494 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.494 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.495 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:47:25.502 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:47:25.520 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:47:25.521 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:47:25.524 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 518.0) frame=(0.0, 0.0, 393.0, 518.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 518.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:47:25.524 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:25.524 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:25.524 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:25.525 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:25.525 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.525 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.525 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.525 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.525 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=518.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.525 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.526 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.526 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.526 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 518.0) frame=(0.0, 0.0, 393.0, 518.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 518.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:47:25.527 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:25.527 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:25.527 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:25.527 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:25.527 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.528 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.528 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:25.528 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.528 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.529 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.529 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:25.535 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:47:25.545 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 290}}
+2026-11-30 01:47:25.547 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 290}}
+2026-11-30 01:47:27.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 290.0) frame=(0.0, 0.0, 393.0, 290.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 290.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:47:27.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor0 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:47:27.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor1 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:47:27.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor2 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:47:27.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:47:27.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:27.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:27.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:27.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:27.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=290.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:27.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:27.625 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:27.625 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:38.193 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:38.195 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:38.207 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:38.460 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:38.781 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:38.792 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:43.264 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:43.306 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:43.562 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:47:43.563 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:43.563 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:43.563 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:43.564 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:43.564 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.564 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.565 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.565 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.565 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:47:43.605 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:47:43.673 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:47:43.673 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:43.675 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:43.675 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:43.676 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:43.676 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.676 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.676 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.676 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.676 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=852.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.676 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.677 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.677 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.683 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:47:43.684 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:43.685 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:43.685 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:43.686 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:47:43.686 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.686 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.686 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.687 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.687 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.687 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.688 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.689 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:47:43.705 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:47:43.714 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:47:43.716 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:47:43.724 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 518.0) frame=(0.0, 0.0, 393.0, 518.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 518.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:47:43.725 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:43.725 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:43.725 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:43.725 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:43.725 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.725 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.726 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.726 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.726 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=518.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.726 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.726 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.727 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.727 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 518.0) frame=(0.0, 0.0, 393.0, 518.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 518.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:47:43.727 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:43.728 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:43.728 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:43.729 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:47:43.729 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.729 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.730 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:43.730 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.731 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.731 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.733 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:43.736 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:47:43.752 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 290}}
+2026-11-30 01:47:43.754 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 290}}
+2026-11-30 01:47:45.819 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 290.0) frame=(0.0, 0.0, 393.0, 290.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 290.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:47:45.820 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor0 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:47:45.820 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor1 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:47:45.820 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor2 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:47:45.820 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:47:45.821 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:45.821 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:45.821 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:47:45.821 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:45.821 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=290.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:45.821 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:45.821 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:45.822 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:47:59.344 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:59.357 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:59.371 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:59.806 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:59.929 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:47:59.947 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:07.947 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:07.956 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:08.478 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:08.478 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:08.478 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:08.479 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:08.479 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:08.479 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.479 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.480 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.480 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.481 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:48:08.545 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:48:08.623 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:08.623 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:08.623 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:08.623 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:08.623 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:08.623 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.623 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.623 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.623 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=852.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.624 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.630 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:08.630 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:08.630 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:08.631 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:08.631 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:08.631 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.631 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.631 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.631 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.631 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.631 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.631 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.631 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:48:08.637 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:48:08.644 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:48:08.668 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:48:08.671 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 518.0) frame=(0.0, 0.0, 393.0, 518.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 518.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:08.671 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:08.671 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:08.671 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:08.671 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:08.672 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.674 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.684 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.684 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.684 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=518.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.684 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.684 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.687 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.687 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 518.0) frame=(0.0, 0.0, 393.0, 518.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 518.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:08.687 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:08.687 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:08.687 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:08.688 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:08.688 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.688 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.688 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:08.688 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.688 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.689 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.689 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:08.692 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:48:08.698 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 290}}
+2026-11-30 01:48:08.698 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 290}}
+2026-11-30 01:48:10.770 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 290.0) frame=(0.0, 0.0, 393.0, 290.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 290.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:10.771 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor0 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:48:10.771 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor1 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:48:10.771 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor2 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:48:10.771 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:48:10.771 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:10.771 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:10.771 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:10.771 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:10.771 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=290.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:10.771 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:10.771 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:10.771 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:21.475 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:21.482 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:21.493 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:21.967 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:22.099 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:22.115 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:26.920 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:26.927 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:27.072 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:27.072 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:27.072 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:27.072 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:27.072 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:27.072 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.072 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.073 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.073 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.073 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:48:27.114 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:48:27.249 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:27.252 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:27.253 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:27.253 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:27.254 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:27.254 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.254 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.255 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.257 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.257 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=852.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.258 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.258 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.258 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.262 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:27.263 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:27.264 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:27.264 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:27.264 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:27.265 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.265 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.265 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.266 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.266 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.266 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.266 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.268 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:48:27.290 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:48:27.305 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:48:27.306 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:48:27.314 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 518.0) frame=(0.0, 0.0, 393.0, 518.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 518.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:27.317 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:27.317 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:27.317 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:27.317 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:27.317 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.317 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.317 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.317 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.318 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=518.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.318 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.318 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.318 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.319 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 518.0) frame=(0.0, 0.0, 393.0, 518.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 518.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:27.319 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:27.319 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:27.319 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:27.320 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:27.320 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.320 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.320 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:27.320 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.320 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.320 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.320 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:27.325 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:48:27.340 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 290}}
+2026-11-30 01:48:27.341 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 290}}
+2026-11-30 01:48:29.417 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 290.0) frame=(0.0, 0.0, 393.0, 290.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 290.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:29.417 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor0 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:48:29.417 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor1 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:48:29.417 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor2 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:48:29.417 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:48:29.417 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:29.417 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:29.417 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:29.418 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:29.418 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=290.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:29.418 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:29.418 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:29.418 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:39.859 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:39.867 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:39.886 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:40.099 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:40.240 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:40.247 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:46.041 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:46.051 Df Host[23199:12136] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:48:46.204 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:46.205 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:46.205 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:46.205 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:46.209 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:46.209 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.210 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.210 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.210 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.210 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:48:46.311 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:48:46.420 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:46.423 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:46.423 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:46.423 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:46.423 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:46.423 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.423 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.423 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.424 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.424 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=852.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.424 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.424 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.425 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewWillAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.432 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:46.433 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:46.434 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:46.435 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:46.435 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:48:46.435 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.436 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.436 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.436 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.436 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.436 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.437 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.438 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:48:46.447 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:48:46.455 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:48:46.456 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:48:46.460 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 518.0) frame=(0.0, 0.0, 393.0, 518.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 518.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:46.461 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:46.461 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:46.461 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:46.461 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:46.461 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.461 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.461 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.462 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.462 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=518.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.462 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.462 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.462 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG viewDidAppear   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.462 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 518.0) frame=(0.0, 0.0, 393.0, 518.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 518.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:46.463 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:46.463 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:46.463 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:46.463 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 518.0) tamic=true
+2026-11-30 01:48:46.463 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.463 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.464 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:46.464 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.464 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.465 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.465 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG updateViewConstraints   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:46.479 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 518}}
+2026-11-30 01:48:46.487 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 290}}
+2026-11-30 01:48:46.487 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 290}}
+2026-11-30 01:48:48.564 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 290.0) frame=(0.0, 0.0, 393.0, 290.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 290.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:48:48.565 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor0 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:48:48.574 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor1 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:48:48.575 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor2 UIView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:48:48.575 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 290.0) tamic=true
+2026-11-30 01:48:48.575 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 3/3 const=0.0 mult=1.0 prio=999.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:48.575 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 4/4 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:48.575 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=- 5/5 const=0.0 mult=1.0 prio=1000.0 active=true first=UIView second=UIInputView
+2026-11-30 01:48:48.578 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=saytwice-keyboard-height 8/0 const=290.0 mult=1.0 prio=999.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:48.578 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=290.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:48.578 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:48.579 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:48.580 Df SaytwiceKeyboard[24642:12ffc] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:48:57.027 Df log[28985:0] [com.apple.log:] log run noninteractively, parent: 9357 (launchd_sim), args: 'log' 'show' '--last' '20m' '--style' 'compact' '--info' '--debug' '--predicate' 'eventMessage CONTAINS "KBDDIAG"'
