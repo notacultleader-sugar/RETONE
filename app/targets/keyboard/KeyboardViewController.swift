@@ -48,7 +48,9 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
   private let undoButton = UIButton(type: .system)
   private let status = UILabel()
   private var keys: [[KeyButton]] = []
-  private var heightConstraint: NSLayoutConstraint?
+  /// Invisible auto-layout view that tells iOS how tall the keyboard is (see setUpSizer).
+  private let sizer = UIView()
+  private var sizerHeight: NSLayoutConstraint?
   private let tapFeedback = UIImpactFeedbackGenerator(style: .light)
   private let moodFeedback = UISelectionFeedbackGenerator()
 
@@ -132,81 +134,47 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     triple.numberOfTapsRequired = 3
     status.addGestureRecognizer(triple)
 
-    // Do NOT turn on allowsSelfSizing: then iOS measures the keyboard from its own subviews, and because
-    // those are placed at the bottom of whatever height we got, each measure came out a bit taller and the
-    // keyboard kept growing while you typed. The single height constraint below is the only size source.
-    applyHeight()
+    setUpSizer()
 
     buildKeys()
     applyTone(animated: false)
     showHint()
   }
 
-  /// Ask iOS for exactly our height.
-  /// The constraint is priority 999, not required: iOS adds its own required height for the keyboard while
-  /// it settles, and a required constraint of ours clashed with it. iOS then threw ours away and kept its own
-  /// much taller default (about 480pt on a 6.1" iPhone), leaving a big empty gradient above the mood bar.
-  /// At 999 iOS sizes the keyboard to our height instead. It is re-asserted in updateViewConstraints (runs
-  /// before every layout), on appear, and on rotate, and any stray height constraint on the view is removed.
+  /// How the keyboard gets its height.
+  /// iOS (26+) sizes a keyboard by measuring the auto-layout content of its view. Our keys are placed by
+  /// hand, so iOS found nothing to measure: it fell back to a tall default and then added to the previous
+  /// height every time the keyboard came back (461, 689, 917... on an iPhone 16), which is what Ian saw.
+  /// A height constraint on the view itself does not help (iOS overrides it). What works, checked in the
+  /// iPhone simulator over repeated leave-and-return: one invisible view pinned to the bottom with a fixed
+  /// height, so iOS measures exactly that height every time. Never add allowsSelfSizing or a view-level
+  /// height constraint back.
+  private func setUpSizer() {
+    sizer.translatesAutoresizingMaskIntoConstraints = false
+    sizer.isUserInteractionEnabled = false
+    view.addSubview(sizer)
+    let top = sizer.topAnchor.constraint(equalTo: view.topAnchor)
+    top.priority = UILayoutPriority(999)
+    let h = sizer.heightAnchor.constraint(equalToConstant: totalHeight)
+    sizerHeight = h
+    NSLayoutConstraint.activate([
+      top, h,
+      sizer.bottomAnchor.constraint(equalTo: view.bottomAnchor),
+      sizer.leadingAnchor.constraint(equalTo: view.leadingAnchor),
+      sizer.widthAnchor.constraint(equalToConstant: 1),
+    ])
+  }
+
+  /// Keep the sizer at our height (it changes between portrait and landscape).
   private func applyHeight() {
-    let h: NSLayoutConstraint
-    if let existing = heightConstraint {
-      h = existing
-    } else {
-      h = view.heightAnchor.constraint(equalToConstant: totalHeight)
-      h.priority = UILayoutPriority(999)
-      h.identifier = "saytwice-keyboard-height"
-      heightConstraint = h
-    }
-    // Drop any other plain height constraint on the view (never iOS's own special constraint types).
-    for c in view.constraints where c !== h && c.firstAttribute == .height && c.secondItem == nil
-      && c.firstItem === view && type(of: c) == NSLayoutConstraint.self {
-      c.isActive = false
-    }
-    var changed = false
-    if h.constant != totalHeight { h.constant = totalHeight; changed = true }
-    if !h.isActive { h.isActive = true; changed = true }
-    if changed { view.setNeedsLayout() }
-  }
-
-  override func updateViewConstraints() {
-    applyHeight()
-    super.updateViewConstraints()
-  }
-
-  override func viewDidAppear(_ animated: Bool) {
-    super.viewDidAppear(animated)
-    applyHeight()
-    view.setNeedsUpdateConstraints()
-    // Self-check once iOS has settled: if the keyboard still isn't the height we asked for, the 999
-    // constraint lost to one of iOS's. Step it up to required (the only other thing left to try) and
-    // remember that, so the next build's on-device test tells us which one this iOS honours.
-    DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { [weak self] in self?.checkHeight() }
-  }
-
-  private var heightLog = ""
-  private func checkHeight() {
-    guard let h = heightConstraint else { return }
-    let got = view.bounds.height
-    heightLog = "asked \(Int(totalHeight))@\(Int(h.priority.rawValue)) got \(Int(got))"
-    if abs(got - totalHeight) > 2 && h.priority.rawValue < 1000 {
-      h.isActive = false
-      h.priority = .required
-      h.isActive = true
-      view.setNeedsUpdateConstraints()
-      view.setNeedsLayout()
-      DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { [weak self] in
-        guard let self = self else { return }
-        self.heightLog += ", @1000 got \(Int(self.view.bounds.height))"
-      }
-    }
+    guard let h = sizerHeight, h.constant != totalHeight else { return }
+    h.constant = totalHeight
+    view.setNeedsLayout()
   }
 
   /// Hidden size readout for testing: triple-tap the line under the mood bar.
   @objc private func statusTripleTapped() {
-    let others = view.constraints.filter { $0.firstAttribute == .height && $0 !== heightConstraint }
-      .map { "\(Int($0.constant))@\(Int($0.priority.rawValue))" }
-    setStatus("\(heightLog.isEmpty ? "not checked" : heightLog) · now \(Int(view.bounds.height)) · other \(others.isEmpty ? "none" : others.joined(separator: ","))")
+    setStatus("size: asked \(Int(totalHeight)) · now \(Int(view.bounds.height)) · screen \(Int(UIScreen.main.bounds.height))")
   }
 
   override func viewWillTransition(to size: CGSize, with coordinator: UIViewControllerTransitionCoordinator) {
@@ -239,7 +207,7 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     super.viewDidLayoutSubviews()
     // Our subviews are placed by hand. Pin them to the bottom with flexible top room, so the frames we set
     // here never turn into constraints that push the keyboard's height up.
-    for v in view.subviews where v !== glow { v.autoresizingMask = [.flexibleTopMargin, .flexibleWidth] }
+    for v in view.subviews where v !== glow && v !== sizer { v.autoresizingMask = [.flexibleTopMargin, .flexibleWidth] }
     let W = view.bounds.width
     let H = view.bounds.height
     glow.frame = view.bounds
