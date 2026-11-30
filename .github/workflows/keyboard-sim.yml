@@ -10,6 +10,10 @@ permissions:
 jobs:
   sim:
     runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: ['', 'KV_PREF', 'KV_SELFSIZE', 'KV_PREF KV_SELFSIZE', 'KV_PREF KV_NOESCALATE']
     timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
@@ -30,7 +34,7 @@ jobs:
           cd app/ios
           xcodebuild -project Saytwice.xcodeproj -target SaytwiceKeyboard -sdk iphonesimulator \
             -configuration Release ARCHS=arm64 ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO \
-            SYMROOT="$PWD/kbuild" build | tail -20
+            SWIFT_ACTIVE_COMPILATION_CONDITIONS="${{ matrix.variant }}" SYMROOT="$PWD/kbuild" build | tail -20
           cd "$GITHUB_WORKSPACE"
           APPEX=$(find app/ios/kbuild -name 'SaytwiceKeyboard.appex' -maxdepth 3 | head -1); echo "appex $APPEX"
           H=host/KbdHost.app; mkdir -p "$H/PlugIns"
@@ -56,4 +60,4 @@ jobs:
           git init -q . && git checkout -q -b kbd-sim-out
           git config user.name ci && git config user.email ci@users.noreply.github.com
           git add -A && git commit -qm "run $GITHUB_RUN_ID"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" kbd-sim-out
+          V=$(echo "v-${{ matrix.variant }}" | tr " " "_"); git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "kbd-sim-out:kbd-out/$V"

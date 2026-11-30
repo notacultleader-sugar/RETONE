@@ -135,6 +135,12 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     // Do NOT turn on allowsSelfSizing: then iOS measures the keyboard from its own subviews, and because
     // those are placed at the bottom of whatever height we got, each measure came out a bit taller and the
     // keyboard kept growing while you typed. The single height constraint below is the only size source.
+    #if KV_SELFSIZE
+    (view as? UIInputView)?.allowsSelfSizing = true
+    #endif
+    #if KV_PREF
+    preferredContentSize = CGSize(width: UIScreen.main.bounds.width, height: totalHeight)
+    #endif
     applyHeight()
 
     buildKeys()
@@ -186,6 +192,9 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
 
   override func updateViewConstraints() {
     kbdDump("updateViewConstraints")
+    #if KV_PREF
+    if preferredContentSize.height != totalHeight { preferredContentSize = CGSize(width: view.bounds.width, height: totalHeight) }
+    #endif
     applyHeight()
     super.updateViewConstraints()
   }
@@ -199,7 +208,9 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     // Self-check once iOS has settled: if the keyboard still isn't the height we asked for, the 999
     // constraint lost to one of iOS's. Step it up to required (the only other thing left to try) and
     // remember that, so the next build's on-device test tells us which one this iOS honours.
+    #if !KV_NOESCALATE
     DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { [weak self] in self?.checkHeight() }
+    #endif
   }
 
   private var heightLog = ""
