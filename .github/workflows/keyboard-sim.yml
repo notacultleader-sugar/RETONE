@@ -13,7 +13,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        variant: ['KV_BLANK', 'KV_BLANK KV_NOHEIGHT', 'KV_NOHEIGHT', 'KV_TAMIC KV_PIN', 'KV_TAMIC KV_PIN KV_NOESCALATE']
+        include:
+          - { variant: 'KV_BLANK', tpl: '' }
+          - { variant: '', tpl: 'plain' }
+          - { variant: '', tpl: 'openaccess' }
+          - { variant: '', tpl: 'ipad' }
+          - { variant: '', tpl: 'min26' }
     timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
@@ -42,7 +47,11 @@ jobs:
           xcrun -sdk iphonesimulator swiftc -target arm64-apple-ios16.4-simulator -sdk "$SDK" \
             .github/kbd-host/main.swift -o "$H/Host"
           cp .github/kbd-host/Info.plist "$H/Info.plist"
-          cp -R "$APPEX" "$H/PlugIns/"
+          if [ -n "${{ matrix.tpl }}" ]; then
+            bash .github/kbd-template/make.sh "$H/PlugIns/SaytwiceKeyboard.appex" ${{ matrix.tpl }}
+          else
+            cp -R "$APPEX" "$H/PlugIns/"
+          fi
           /usr/libexec/PlistBuddy -c 'Print' "$H/PlugIns/SaytwiceKeyboard.appex/Info.plist" | head -40
           codesign --force -s - "$H/PlugIns/SaytwiceKeyboard.appex"
           codesign --force -s - "$H"
@@ -60,4 +69,4 @@ jobs:
           git init -q . && git checkout -q -b kbd-sim-out
           git config user.name ci && git config user.email ci@users.noreply.github.com
           git add -A && git commit -qm "run $GITHUB_RUN_ID"
-          V=$(echo "v-${{ matrix.variant }}" | tr " " "_"); git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "kbd-sim-out:kbd-out/$V"
+          V=$(echo "v-${{ matrix.variant }}-t-${{ matrix.tpl }}" | tr " " "_"); git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "kbd-sim-out:kbd-out/$V"
