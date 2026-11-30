@@ -67,6 +67,13 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
   override func viewDidLoad() {
     super.viewDidLoad()
     view.backgroundColor = INK
+    #if KV_TAMIC
+    view.translatesAutoresizingMaskIntoConstraints = false
+    #endif
+    #if KV_BLANK
+    applyHeight()
+    return
+    #endif
     glow.autoresizingMask = [.flexibleWidth, .flexibleHeight]
     view.addSubview(glow)
 
@@ -155,6 +162,9 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
   /// At 999 iOS sizes the keyboard to our height instead. It is re-asserted in updateViewConstraints (runs
   /// before every layout), on appear, and on rotate, and any stray height constraint on the view is removed.
   private func applyHeight() {
+    #if KV_NOHEIGHT
+    return
+    #endif
     let h: NSLayoutConstraint
     if let existing = heightConstraint {
       h = existing
@@ -247,6 +257,9 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     super.viewWillAppear(animated)
     kbdDump("viewWillAppear")
     applyHeight()
+    #if KV_BLANK
+    return
+    #endif
     lastRewrite = nil
     undoButton.isHidden = true
     showHint()
@@ -268,6 +281,9 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
   override func viewDidLayoutSubviews() {
     super.viewDidLayoutSubviews()
     NSLog("KBDDIAG layout bounds=%@", NSCoder.string(for: view.bounds))
+    #if KV_BLANK
+    return
+    #endif
     // Our subviews are placed by hand. Pin them to the bottom with flexible top room, so the frames we set
     // here never turn into constraints that push the keyboard's height up.
     for v in view.subviews where v !== glow { v.autoresizingMask = [.flexibleTopMargin, .flexibleWidth] }

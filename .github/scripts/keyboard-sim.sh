@@ -33,5 +33,5 @@ for i in 1 2 3 4 5; do
 done
 xcrun simctl spawn "$UDID" log show --last 20m --style compact --info --debug --predicate 'eventMessage CONTAINS "KBDDIAG"' > "$OUT/kbd-log.txt" 2>&1
 xcrun simctl spawn "$UDID" log show --last 20m --style compact --predicate 'process CONTAINS[c] "Keyboard" OR eventMessage CONTAINS[c] "simultaneously satisfy"' > "$OUT/kbd-all.txt" 2>&1
-grep -c KBDDIAG "$OUT/kbd-log.txt"
+grep -o "KBDDIAG \(viewDidAppear\|didAppear+2s\) bounds=([^)]*)" "$OUT/kbd-log.txt" | tee "$OUT/summary.txt"
 exit 0
