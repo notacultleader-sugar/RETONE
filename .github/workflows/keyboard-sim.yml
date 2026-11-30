@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        variant: ['KV_BLANK', 'KV_BLANK KV_NOHEIGHT', 'KV_TAMIC', 'KV_NOHEIGHT', 'KV_TAMIC KV_NOESCALATE']
+        variant: ['KV_BLANK', 'KV_BLANK KV_NOHEIGHT', 'KV_NOHEIGHT', 'KV_TAMIC KV_PIN', 'KV_TAMIC KV_PIN KV_NOESCALATE']
     timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4

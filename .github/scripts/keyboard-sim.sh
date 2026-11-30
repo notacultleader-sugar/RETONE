@@ -26,6 +26,12 @@ idb connect "$UDID" >/dev/null 2>&1 || true
 idb ui describe-all --udid "$UDID" > "$OUT/ui-before.txt" 2>&1
 # tap the globe key to switch to the Saytwice keyboard
 idb ui tap --udid "$UDID" 43 813; sleep 6; shot 01b-after-globe
+# dismiss the one-time "slide to type" card if it appeared, then make sure our keyboard is up
+idb ui tap --udid "$UDID" 197 808; sleep 3
+if ! xcrun simctl spawn "$UDID" log show --last 2m --style compact --predicate 'eventMessage CONTAINS "KBDDIAG viewDidAppear"' | grep -q viewDidAppear; then
+  idb ui tap --udid "$UDID" 43 813; sleep 6
+fi
+shot 01c-ready
 idb ui describe-all --udid "$UDID" > "$OUT/ui-after.txt" 2>&1
 for i in 1 2 3 4 5; do
   xcrun simctl launch "$UDID" com.apple.Preferences; sleep 5

@@ -224,6 +224,7 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
   }
 
   private var heightLog = ""
+  private var pinned = false
   private func checkHeight() {
     guard let h = heightConstraint else { return }
     let got = view.bounds.height
@@ -257,6 +258,16 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
     super.viewWillAppear(animated)
     kbdDump("viewWillAppear")
     applyHeight()
+    #if KV_PIN
+    if let sv = view.superview, !pinned {
+      pinned = true
+      NSLayoutConstraint.activate([
+        view.leadingAnchor.constraint(equalTo: sv.leadingAnchor),
+        view.trailingAnchor.constraint(equalTo: sv.trailingAnchor),
+        view.bottomAnchor.constraint(equalTo: sv.bottomAnchor),
+      ])
+    }
+    #endif
     #if KV_BLANK
     return
     #endif
