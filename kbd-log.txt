@@ -1,0 +1,60 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-11-30 02:25:34.569 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:25:34.764 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:25:35.288 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:12.060 Df log[29746:0] [com.apple.log:] log run noninteractively, parent: 12987 (launchd_sim), args: 'log' 'show' '--last' '3m' '--style' 'compact' '--predicate' 'process == "SaytwiceKeyboard" AND eventMessage CONTAINS "KBDDIAG"'
+2026-11-30 02:26:16.153 Df SaytwiceKeyboard[29831:16308] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 852.0)
+2026-11-30 02:26:18.254 Df SaytwiceKeyboard[29831:16308] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 290.0)
+2026-11-30 02:26:24.833 Df log[30185:0] [com.apple.log:] log run noninteractively, parent: 12987 (launchd_sim), args: 'log' 'show' '--last' '3m' '--style' 'compact' '--predicate' 'process == "SaytwiceKeyboard" AND eventMessage CONTAINS "KBDDIAG"'
+2026-11-30 02:26:32.147 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:32.149 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:32.156 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:32.826 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:33.365 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:33.386 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:35.812 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:35.817 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:36.096 Df SaytwiceKeyboard[29831:16308] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 852.0)
+2026-11-30 02:26:38.187 Df SaytwiceKeyboard[29831:16308] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 290.0)
+2026-11-30 02:26:47.175 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:47.193 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:47.217 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:47.442 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:47.553 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:47.562 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:52.894 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:52.902 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:26:53.158 Df SaytwiceKeyboard[29831:16308] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 852.0)
+2026-11-30 02:26:55.249 Df SaytwiceKeyboard[29831:16308] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 290.0)
+2026-11-30 02:27:03.848 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:03.851 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:03.858 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:04.008 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:04.104 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:04.113 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:09.011 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:09.016 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:09.360 Df SaytwiceKeyboard[29831:16308] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 852.0)
+2026-11-30 02:27:11.460 Df SaytwiceKeyboard[29831:16308] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 290.0)
+2026-11-30 02:27:19.903 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:19.906 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:19.910 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:20.042 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:20.171 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:20.179 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:25.919 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:25.925 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:26.094 Df SaytwiceKeyboard[29831:16308] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 852.0)
+2026-11-30 02:27:28.191 Df SaytwiceKeyboard[29831:16308] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 290.0)
+2026-11-30 02:27:36.670 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:36.674 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:36.680 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:36.798 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:36.922 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:36.928 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:42.027 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:42.037 Df Host[27830:14f1f] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 02:27:42.453 Df SaytwiceKeyboard[29831:16308] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 852.0)
+2026-11-30 02:27:44.547 Df SaytwiceKeyboard[29831:16308] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 290.0)
+2026-11-30 02:27:52.096 Df log[34427:0] [com.apple.log:] log run noninteractively, parent: 12987 (launchd_sim), args: 'log' 'show' '--last' '20m' '--style' 'compact' '--info' '--debug' '--predicate' 'eventMessage CONTAINS "KBDDIAG"'
