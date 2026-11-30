@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
-  View, Text, TouchableOpacity, Pressable, StyleSheet, Animated, Easing, BackHandler, PanResponder,
+  View, Text, TouchableOpacity, Pressable, StyleSheet, Animated, Easing, BackHandler, PanResponder, Keyboard,
 } from 'react-native';
 
 const TEXT = '#f6f4ff';
@@ -22,6 +22,8 @@ export default function Sheet({ visible, onClose, children, style, before }) {
 
   useEffect(() => {
     if (visible) {
+      // Put the phone keyboard away first, or it covers the bottom of the sheet (its buttons).
+      Keyboard.dismiss();
       setMounted(true);
       y.setValue(OFF);
       Animated.timing(y, { toValue: 0, duration: 280, easing: Easing.out(Easing.cubic), useNativeDriver: true }).start();
