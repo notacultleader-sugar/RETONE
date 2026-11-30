@@ -1,0 +1,2 @@
+     ca.notacult.apps.saytwice.keyboard(1.0.0)	16B2B9E9-F15A-48F9-A382-01564AAAF98C	2026-11-30 00:55:41 +0000	/Users/runner/Library/Developer/CoreSimulator/Devices/A7693813-8477-44D7-ABDD-213163EF4160/data/Containers/Bundle/Application/ABC70DBA-B623-49E2-A9E9-8C0CBB4D8446/KbdHost.app/PlugIns/SaytwiceKeyboard.appex
+ (1 plug-in)

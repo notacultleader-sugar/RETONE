@@ -1,0 +1,999 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-11-30 01:10:07.301 Df SaytwiceKeyboard[37428:1a128] [com.apple.extensionkit:default] Extension `/Users/runner/Library/Developer/CoreSimulator/Devices/A7693813-8477-44D7-ABDD-213163EF4160/data/Containers/Bundle/Application/ABC70DBA-B623-49E2-A9E9-8C0CBB4D8446/KbdHost.app/PlugIns/SaytwiceKeyboard.appex/SaytwiceKeyboard` of type: `` launched.
+2026-11-30 01:10:07.302 Df SaytwiceKeyboard[37428:1a128] [com.apple.PlugInKit:lifecycle] Hello, I'm launching as euid = 501, uid = 501, (persona not available)
+2026-11-30 01:10:07.315 Df SaytwiceKeyboard[37428:1a128] [com.apple.xpc:connection] [0x100b05640] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-11-30 01:10:07.330 Df SaytwiceKeyboard[37428:1a128] [com.apple.runningboard:connection] Initializing connection
+2026-11-30 01:10:07.330 Df SaytwiceKeyboard[37428:1a128] [com.apple.runningboard:process] Removing all cached process handles
+2026-11-30 01:10:07.330 Df SaytwiceKeyboard[37428:1a155] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-11-30 01:10:07.330 Df SaytwiceKeyboard[37428:1a155] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-11-30 01:10:07.330 Df SaytwiceKeyboard[37428:1a155] [com.apple.xpc:connection] [0x100c060e0] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-11-30 01:10:07.332 Df SaytwiceKeyboard[37428:1a155] [com.apple.runningboard:connection] Handshake succeeded
+2026-11-30 01:10:07.332 Df SaytwiceKeyboard[37428:1a155] [com.apple.runningboard:connection] Identity resolved as xpcservice<ca.notacult.apps.saytwice.keyboard(no host)>{vt hash: 0}{definition:ca.notacult.apps.saytwice.keyboard[extension][system]}
+2026-11-30 01:10:07.333 Df SaytwiceKeyboard[37428:1a128] [com.apple.PlugInKit:lifecycle] Bootstrapping; Bootstrap complete. Ready for handshake from host.
+2026-11-30 01:10:07.344 Df SaytwiceKeyboard[37428:1a128] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-11-30 01:10:07.344 Df SaytwiceKeyboard[37428:1a157] [com.apple.xpc:connection] [0x100d04e10] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-11-30 01:10:07.346 Df SaytwiceKeyboard[37428:1a159] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-11-30 01:10:07.347 Df SaytwiceKeyboard[37428:1a159] [com.apple.xpc:connection] [0x100b05ba0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-11-30 01:10:07.365 Df SaytwiceKeyboard[37428:1a157] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:10:07.365 Df SaytwiceKeyboard[37428:1a157] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:10:07.366 Df SaytwiceKeyboard[37428:1a157] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002102cb0>
+2026-11-30 01:10:07.367 Df SaytwiceKeyboard[37428:1a157] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002102cb0>
+2026-11-30 01:10:07.367 Df SaytwiceKeyboard[37428:1a157] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000170c180>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1331 (elapsed = 0).
+2026-11-30 01:10:07.368 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+2026-11-30 01:10:07.372 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+2026-11-30 01:10:07.374 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+2026-11-30 01:10:07.375 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+2026-11-30 01:10:07.376 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+2026-11-30 01:10:07.377 A  SaytwiceKeyboard[37428:1a155] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-11-30 01:10:07.380 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+2026-11-30 01:10:07.382 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+2026-11-30 01:10:07.382 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+2026-11-30 01:10:07.385 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+2026-11-30 01:10:07.385 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+2026-11-30 01:10:07.385 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+2026-11-30 01:10:07.386 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+2026-11-30 01:10:07.386 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+2026-11-30 01:10:07.387 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+2026-11-30 01:10:07.387 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+2026-11-30 01:10:07.388 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+2026-11-30 01:10:07.388 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+2026-11-30 01:10:07.389 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+2026-11-30 01:10:07.390 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+2026-11-30 01:10:07.390 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+2026-11-30 01:10:07.393 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+2026-11-30 01:10:07.395 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+2026-11-30 01:10:07.396 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+2026-11-30 01:10:07.396 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+2026-11-30 01:10:07.411 E  SaytwiceKeyboard[37428:0] [com.apple.os_debug_log:] assertion failed: 24H232 23C54: libxpc.dylib + 79512 [5D3B42DD-89E9-36F1-8E20-F4BBF2B7644E]: 0x7d
+2026-11-30 01:10:07.443 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
+2026-11-30 01:10:07.444 Df SaytwiceKeyboard[37428:1a128] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
+2026-11-30 01:10:07.445 Df SaytwiceKeyboard[37428:1a128] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+2026-11-30 01:10:07.448 Df SaytwiceKeyboard[37428:1a128] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+2026-11-30 01:10:07.451 Df SaytwiceKeyboard[37428:1a128] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x6000002108a0; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+2026-11-30 01:10:07.452 Df SaytwiceKeyboard[37428:1a128] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600003000000 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+2026-11-30 01:10:07.452 Df SaytwiceKeyboard[37428:1a128] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600003000000 com.apple.frontboard.systemappservices> sent handshake
+2026-11-30 01:10:07.453 Df SaytwiceKeyboard[37428:1a128] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x600000213aa0>
+2026-11-30 01:10:08.389 Df SaytwiceKeyboard[37428:1a157] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-11-30 01:10:08.446 Df SaytwiceKeyboard[37428:1a157] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x60000170c180>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1331 (elapsed = 2), _expireHandler: (null)
+2026-11-30 01:10:08.447 Df SaytwiceKeyboard[37428:1a157] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002102cb0> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x60000170c180>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1331 (elapsed = 2))
+2026-11-30 01:10:08.447 Df SaytwiceKeyboard[37428:1a157] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002102cb0> for task identifier: 1
+2026-11-30 01:10:08.786 A  SaytwiceKeyboard[37428:1a158] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-11-30 01:10:08.808 Df SaytwiceKeyboard[37428:1a128] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-11-30 01:10:08.808 Df SaytwiceKeyboard[37428:1a128] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-11-30 01:10:08.808 Df SaytwiceKeyboard[37428:1a128] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-11-30 01:10:08.808 Df SaytwiceKeyboard[37428:1a128] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-11-30 01:10:08.812 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x100c0e4d0> for initial
+2026-11-30 01:10:08.812 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x100c0e4d0> for CADisplay KVO
+2026-11-30 01:10:08.814 Df SaytwiceKeyboard[37428:1a128] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-11-30 01:10:08.815 Df SaytwiceKeyboard[37428:1a128] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-11-30 01:10:08.892 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 1024 -> 0; animating application lifecycle event: 0
+2026-11-30 01:10:08.900 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-11-30 01:10:08.900 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-11-30 01:10:08.900 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-11-30 01:10:08.900 Df SaytwiceKeyboard[37428:1a128] [com.apple.xpc:connection] [0x100d047b0] activating connection: mach=false listener=true peer=false name=ca.notacult.apps.saytwice.keyboard
+2026-11-30 01:10:08.956 Df SaytwiceKeyboard[37428:1a15b] [com.apple.xpc:connection] [0x100c0a470] activating connection: mach=false listener=false peer=true name=ca.notacult.apps.saytwice.keyboard.peer[36053].0x100c0a470
+2026-11-30 01:10:08.957 Df SaytwiceKeyboard[37428:1a15b] [com.apple.PlugInKit:lifecycle] [u 16B2B9E9-F15A-48F9-A382-01564AAAF98C] [(null)((null))] Prepare received as euid = 501, uid = 501, (persona not available)
+2026-11-30 01:10:08.959 Df SaytwiceKeyboard[37428:1a15b] [com.apple.PlugInKit:lifecycle] [u E96E976F-84C5-4344-BA70-316DA045A717] [ca.notacult.apps.saytwice.keyboard(1.0.0)] Set sole personality.
+2026-11-30 01:10:08.960 Df SaytwiceKeyboard[37428:1a15b] [com.apple.extensionkit:NSExtension] Class EXGetExtensionClass(void) returning EXConcreteExtension
+2026-11-30 01:10:08.965 Df SaytwiceKeyboard[37428:1a159] [com.apple.xpc:connection] [0x100c11de0] readying connection: mach=true listener=true peer=false name=ca.notacult.apps.saytwice.keyboard.viewservice
+2026-11-30 01:10:08.966 Df SaytwiceKeyboard[37428:1a159] [com.apple.UIKit:ViewServiceSessionManager] Starting connection listener with name ca.notacult.apps.saytwice.keyboard.viewservice
+2026-11-30 01:10:08.966 Df SaytwiceKeyboard[37428:1a157] [com.apple.PlugInKit:lifecycle] [u E96E976F-84C5-4344-BA70-316DA045A717] [ca.notacult.apps.saytwice.keyboard(1.0.0)] Begin using received as euid = 501, uid = 501, (persona not available)
+2026-11-30 01:10:08.970 Df SaytwiceKeyboard[37428:1a159] [com.apple.FrontBoard:ProcessWorkspace] This process will acquire finish-task workspace self-assertions.
+2026-11-30 01:10:08.971 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:Common] no previous workspace connections state - initializing
+2026-11-30 01:10:08.972 Df SaytwiceKeyboard[37428:1a159] [com.apple.FrontBoard:ProcessWorkspace] Registering Source for 37428 : <FBWorkspaceEventDispatcherSource: 0x600000c1fe10>
+2026-11-30 01:10:08.973 Df SaytwiceKeyboard[37428:1a159] [com.apple.FrontBoard:ProcessWorkspace] [xpcservice<ca.notacult.apps.saytwice.keyboard>:37428] Registering event dispatcher at init
+2026-11-30 01:10:08.990 Df SaytwiceKeyboard[37428:1a159] [com.apple.FrontBoard:ProcessWorkspace] Created <FBWorkspace: 0x600003000900; <FBApplicationProcess: 0x100b2aed0; xpcservice<ca.notacult.apps.saytwice.keyboard>:37428(v12981)>>
+2026-11-30 01:10:08.993 Df SaytwiceKeyboard[37428:1a159] [com.apple.FrontBoard:Process] Bootstrapping xpcservice<ca.notacult.apps.saytwice.keyboard>
+2026-11-30 01:10:08.996 Df SaytwiceKeyboard[37428:1a159] [com.apple.FrontBoard:Process] [xpcservice<ca.notacult.apps.saytwice.keyboard>:37428] Bootstrap success!
+2026-11-30 01:10:09.008 Df SaytwiceKeyboard[37428:1a159] [com.apple.runningboard:connection] Creating side-channel connection to com.apple.runningboard
+2026-11-30 01:10:09.008 Df SaytwiceKeyboard[37428:1a159] [com.apple.xpc:connection] [0x100b07860] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-11-30 01:10:09.011 Df SaytwiceKeyboard[37428:1a159] [com.apple.runningboard:process] Hit the server for a process handle 1ba0481100009234 that resolved to: [xpcservice<ca.notacult.apps.saytwice.keyboard(no host)>{vt hash: 0}{definition:ca.notacult.apps.saytwice.keyboard[extension][system]}:37428]
+2026-11-30 01:10:09.011 Df SaytwiceKeyboard[37428:1a159] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-11-30 01:10:09.014 Df SaytwiceKeyboard[37428:1a159] [com.apple.FrontBoard:ProcessWorkspace] [xpcservice<ca.notacult.apps.saytwice.keyboard>:37428] Skipping workspace endpoint injector.
+2026-11-30 01:10:09.014 Df SaytwiceKeyboard[37428:1a15b] [com.apple.FrontBoard:Process] [xpcservice<ca.notacult.apps.saytwice.keyboard>:37428] Connection to remote process established!
+2026-11-30 01:10:09.014 Df SaytwiceKeyboard[37428:1a159] [com.apple.runningboard:process] Starting death monitoring for handle [xpcservice<ca.notacult.apps.saytwice.keyboard(no host)>{vt hash: 0}{definition:ca.notacult.apps.saytwice.keyboard[extension][system]}:37428]
+2026-11-30 01:10:09.015 Df SaytwiceKeyboard[37428:1a159] [com.apple.runningboard:monitor] Updating configuration of monitor M37428-1
+2026-11-30 01:10:09.022 Df SaytwiceKeyboard[37428:1a159] [com.apple.BoardServices:Bootstrap] initializing view-service domain com.apple.uikit.viewservice
+2026-11-30 01:10:09.022 Df SaytwiceKeyboard[37428:1a159] [com.apple.xpc:connection] [0x100c11de0] activating connection: mach=true listener=true peer=false name=ca.notacult.apps.saytwice.keyboard.viewservice
+2026-11-30 01:10:09.023 Df SaytwiceKeyboard[37428:1a159] [com.apple.extensionkit:NSExtension] Class EXGetExtensionContextVendorClass(void) returning EXConcreteExtensionContextVendor
+2026-11-30 01:10:09.023 Df SaytwiceKeyboard[37428:1a159] [com.apple.xpc:connection] [0x100b26ed0] activating connection: mach=true listener=true peer=false name=ca.notacult.apps.saytwice.keyboard.apple-extension-service
+2026-11-30 01:10:09.025 Df SaytwiceKeyboard[37428:1a159] [com.apple.extensionkit:NSExtension] Scheduling launchd after initial event
+2026-11-30 01:10:09.027 Df SaytwiceKeyboard[37428:1a158] [com.apple.xpc:connection] [0x100d08740] activating connection: mach=false listener=false peer=true name=ca.notacult.apps.saytwice.keyboard.apple-extension-service.peer[36053].0x100d08740
+2026-11-30 01:10:09.028 A  SaytwiceKeyboard[37428:1a158] (ExtensionFoundation) beginning extension request
+2026-11-30 01:10:09.028 Df SaytwiceKeyboard[37428:1a159] [com.apple.extensionkit:NSExtension] Class EXGetExtensionContextInternalClass(void) returning EXExtensionContextImplementation
+2026-11-30 01:10:09.028 Df SaytwiceKeyboard[37428:1a159] [com.apple.xpc:connection] [0x100b585a0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-11-30 01:10:09.029 Df SaytwiceKeyboard[37428:1a15c] [com.apple.extensionkit:NSExtension] in _willPerformHostCallback: block ( UUID: 266A2170-4BE0-45DF-BF59-9E18C37D9A32 error: (null) )
+2026-11-30 01:10:09.031 Df SaytwiceKeyboard[37428:1a128] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-11-30 01:10:09.125 Df SaytwiceKeyboard[37428:1a15c] [com.apple.BoardServices:XPCErrors] [S:2] Alloc ca.notacult.apps.saytwice.keyboard.viewservice
+2026-11-30 01:10:09.125 Df SaytwiceKeyboard[37428:1a15c] [com.apple.xpc:connection] [0x100d10410] activating connection: mach=false listener=false peer=true name=ca.notacult.apps.saytwice.keyboard.viewservice.peer[36053].0x100d10410
+2026-11-30 01:10:09.128 Df SaytwiceKeyboard[37428:1a15c] [com.apple.UIKit:ViewServiceSessionManager] Configuring connection on service ca.notacult.apps.saytwice.keyboard.viewservice to host pid 36053 for session DF9D7330-52F2-4635-932B-ED026F03ED9A
+2026-11-30 01:10:09.131 Df SaytwiceKeyboard[37428:1a157] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=1
+2026-11-30 01:10:09.131 Df SaytwiceKeyboard[37428:1a157] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=2
+2026-11-30 01:10:09.131 Df SaytwiceKeyboard[37428:1a157] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=3
+2026-11-30 01:10:09.131 Df SaytwiceKeyboard[37428:1a157] (UIKitCore) Failed to inherit CoreMedia permissions from 36053: (null)
+2026-11-30 01:10:09.132 Df SaytwiceKeyboard[37428:1a157] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-11-30 01:10:09.175 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Received request to create view controller: self: <_UIViewServiceViewControllerOperator: 0x10203c200>; class: SaytwiceKeyboard.KeyboardViewController; contextToken: 266A2170-4BE0-45DF-BF59-9E18C37D9A32
+2026-11-30 01:10:09.175 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyboardSceneDelegate] Interface Orientation: Setting cached interface orientation to: UIInterfaceOrientationPortrait
+2026-11-30 01:10:09.213 Df SaytwiceKeyboard[37428:1a157] [com.apple.xpc:connection] [0x100d19b70] activating connection: mach=true listener=false peer=false name=com.apple.fontservicesd
+2026-11-30 01:10:09.230 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-11-30 01:10:09.230 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-11-30 01:10:09.230 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Note: no default visual style class registered as fallback for stylable class UIActivityIndicatorView
+2026-11-30 01:10:09.230 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Note: no default visual style class registered as fallback for stylable class UIActivityIndicatorView
+2026-11-30 01:10:09.256 Df SaytwiceKeyboard[37428:1a128] [com.apple.FrontBoard:SceneExtension] UIApplicationSceneSettings setting counterpart class: UIMutableApplicationSceneSettings
+2026-11-30 01:10:09.257 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <_UIScreenBasedWindowScene: 0x100b42350> (E71E65E7-BF52-4902-AD71-2D9ADC2787D4)
+2026-11-30 01:10:09.257 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <_UIScreenBasedWindowScene: 0x100b42350> (E71E65E7-BF52-4902-AD71-2D9ADC2787D4)
+2026-11-30 01:10:09.261 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x60000290a920>; with scene: <_UIScreenBasedWindowScene: 0x100b42350>
+2026-11-30 01:10:09.262 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000290a840] Initialized with scene: <_UIScreenBasedWindowScene: 0x100b42350>; behavior: <_UIEventDeferringBehavior_iOS: 0x600000267200>; availableForProcess: 1, systemShellManagesKeyboardFocus: 0
+2026-11-30 01:10:09.262 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+2026-11-30 01:10:09.312 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-11-30 01:10:09.312 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] _UIScreenBasedWindowScene: 0x100b42350: Window became key in scene: _UIHostedWindow: 0x100b0a7c0; contextId: 0x2E047DC1: reason: _UIScreenBasedWindowScene: 0x100b42350: Window requested to become key in scene: 0x100b0a7c0
+2026-11-30 01:10:09.313 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x100b42350; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x100b0a7c0; reason: _UIScreenBasedWindowScene: 0x100b42350: Window requested to become key in scene: 0x100b0a7c0
+2026-11-30 01:10:09.313 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window did become application key: _UIHostedWindow: 0x100b0a7c0; contextId: 0x2E047DC1; scene identity: (nil)
+2026-11-30 01:10:09.313 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000290a840] Begin local event deferring requested for token: 0x600002605aa0; environments: 1; reason: _UIScreenBasedWindowScene: 0x100b42350: Begin event deferring in keyboardFocus for window: 0x100b0a7c0
+2026-11-30 01:10:09.313 Df SaytwiceKeyboard[37428:1a128] [com.apple.BoardServices:XPCErrors] [C:3] Alloc com.apple.backboard.hid-services.xpc
+2026-11-30 01:10:09.313 Df SaytwiceKeyboard[37428:1a128] [com.apple.xpc:connection] [0x100d29820] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-11-30 01:10:09.315 Df SaytwiceKeyboard[37428:1a157] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-11-30 01:10:09.317 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x600003305360] Arbiter: set viewServices strategy; most active view service session: (null)
+2026-11-30 01:10:09.317 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x600003305360] Arbiter: registered view service observer: <_UIViewServiceViewControllerOperator: 0x10203c200> with registrationToken: <BSSimpleAssertion: 0x600000c40990; Registering view service observer with: <_UIPhysicalButtonInteractionArbiter: 0x600003305360>; identifier: _UIViewServiceViewControllerOperator-0x10203c200-1; state: active>
+2026-11-30 01:10:09.317 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: connection; window: <_UIHostedWindow: 0x100b0a7c0>; provider: <_UIViewServiceViewControllerOperator: 0x10203c200>; session: DF9D7330-52F2-4635-932B-ED026F03ED9A
+2026-11-30 01:10:09.317 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x600003305360] Arbiter: received new most active view service session: <_UIViewServiceSessionActivityRecord: 0x600002117de0; sessionIdentifier: DF9D7330-52F2-4635-932B-ED026F03ED9A; tracker: <_UIActiveViewServiceSessionTracker: 0x600000267180>; primaryHostedWindow: <_UIHostedWindow: 0x100b0a7c0>>
+2026-11-30 01:10:09.339 E  SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:External] -[UIInputViewController needsInputModeSwitchKey] was called before a connection was established to the host application. This will produce an inaccurate result. Please make sure to call this after your primary view controller has been initialized.
+2026-11-30 01:10:09.345 Df SaytwiceKeyboard[37428:1a128] [com.apple.xpc:connection] [0x100d38eb0] activating connection: mach=true listener=false peer=false name=com.apple.pluginkit.pkd
+2026-11-30 01:10:09.345 Df SaytwiceKeyboard[37428:1a128] [com.apple.PlugInKit:discovery] [d D2921BE3-0AE4-43FE-B412-7CCF475A2613] <PKHost:0x60000173f180> Beginning discovery for flags: 1024, point: com.apple.keyboard-service
+2026-11-30 01:10:09.354 Df SaytwiceKeyboard[37428:1a128] [com.apple.PlugInKit:discovery] [d D2921BE3-0AE4-43FE-B412-7CCF475A2613] <PKHost:0x60000173f180> Completed discovery. Final # of matches: 1
+2026-11-30 01:10:09.356 Df SaytwiceKeyboard[37428:1a128] (UIKitCore) Successfully load keyboard extensions
+2026-11-30 01:10:09.358 A  SaytwiceKeyboard[37428:1a128] (libsystem_containermanager.dylib) container_system_group_path_for_identifier
+2026-11-30 01:10:09.358 Df SaytwiceKeyboard[37428:1a128] [com.apple.containermanager:xpc] Requesting container lookup; class = 13, identifier = (null), group_identifier = systemgroup.com.apple.configurationprofiles, create = 1, temp = 0, euid = 501, uid = 501
+2026-11-30 01:10:09.358 A  SaytwiceKeyboard[37428:1a128] (libsystem_containermanager.dylib) container_query_t
+2026-11-30 01:10:09.359 Df SaytwiceKeyboard[37428:1a128] [com.apple.containermanager:xpc] Query; euid = 501, uid = 501, class = 13, identifier = [(null)](0), flags = 900000003
+2026-11-30 01:10:09.366 Df SaytwiceKeyboard[37428:1a128] [com.apple.containermanager:unspecified] _container_query_get_result_at_index: success
+2026-11-30 01:10:09.366 A  SaytwiceKeyboard[37428:1a128] (libsystem_containermanager.dylib) container_copy_object
+2026-11-30 01:10:09.366 Df SaytwiceKeyboard[37428:1a128] [com.apple.containermanager:unspecified] container_system_group_path_for_identifier: success
+2026-11-30 01:10:09.366 Df SaytwiceKeyboard[37428:1a128] [com.apple.ManagedConfiguration:MC] Got system group container path from MCM for systemgroup.com.apple.configurationprofiles: /Users/runner/Library/Developer/CoreSimulator/Devices/A7693813-8477-44D7-ABDD-213163EF4160/data/Containers/Shared/SystemGroup/systemgroup.com.apple.configurationprofiles
+2026-11-30 01:10:09.379 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.380 Df SaytwiceKeyboard[37428:1a128] [com.apple.xpc:connection] [0x100c2b5b0] activating connection: mach=true listener=false peer=false name=com.apple.tccd
+2026-11-30 01:10:09.404 Df SaytwiceKeyboard[37428:1a128] [com.apple.xpc:connection] [0x100c2b5b0] invalidated after the last release of the connection object
+2026-11-30 01:10:09.404 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.404 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.405 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.405 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.405 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.405 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.405 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.405 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.406 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.406 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.406 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.406 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.406 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.407 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.407 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.411 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-11-30 01:10:09.412 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:10:09.414 Df SaytwiceKeyboard[37428:1a128] [PrototypeTools:domain] Not observing PTDefaults on customer install.
+2026-11-30 01:10:09.749 A  SaytwiceKeyboard[37428:1a155] (RunningBoardServices) didChangeInheritances
+2026-11-30 01:10:09.752 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:10:09.753 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:10:09.753 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:10:09.753 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:10:09.753 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:10:09.753 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:09.763 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:10:09.778 Df SaytwiceKeyboard[37428:1a128] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-11-30 01:10:09.797 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 461}}
+2026-11-30 01:10:09.802 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 461.0) frame=(0.0, 0.0, 393.0, 461.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 461.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:10:09.802 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:10:09.802 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:10:09.802 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:10:09.802 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:10:09.803 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: viewControllerAppearance; appearState: appeared; window: <_UIHostedWindow: 0x100b0a7c0>; provider: <_UIViewServiceViewControllerOperator: 0x10203c200>; session: DF9D7330-52F2-4635-932B-ED026F03ED9A
+2026-11-30 01:10:09.804 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 461.0) frame=(0.0, 0.0, 393.0, 461.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 461.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:10:09.805 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:10:09.805 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:10:09.805 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:10:09.806 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:10:09.806 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 461}}
+2026-11-30 01:10:09.808 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 461}}
+2026-11-30 01:10:11.182 Df SaytwiceKeyboard[37428:1a128] [com.apple.BackBoard:Display] [FBSDisplaySource 1-1] silently connecting raw configuration: <FBSDisplayConfiguration: 0x600003d170c0; Main; mode: "393x852@3x 60Hz p3 SDR">
+2026-11-30 01:10:11.947 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 461.0) frame=(0.0, 0.0, 393.0, 461.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 461.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:10:11.951 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor0 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:10:11.951 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor1 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:10:11.951 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor2 UIView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:10:11.952 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 461.0) tamic=true
+2026-11-30 01:10:11.952 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=461.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:10:11.952 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:10:11.952 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:10:11.952 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:10:31.029 A  SaytwiceKeyboard[37428:1a1c4] (RunningBoardServices) didChangeInheritances
+2026-11-30 01:10:37.766 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: viewControllerAppearance; appearState: disappearing; window: <_UIHostedWindow: 0x100b0a7c0>; provider: <_UIViewServiceViewControllerOperator: 0x10203c200>; session: DF9D7330-52F2-4635-932B-ED026F03ED9A
+2026-11-30 01:10:37.940 Df SaytwiceKeyboard[37428:1aa57] [com.apple.extensionkit:NSExtension] preparing to call _completeRequestReturningItems:forExtensionContextWithUUID: UUID: 266A2170-4BE0-45DF-BF59-9E18C37D9A32
+2026-11-30 01:10:37.940 A  SaytwiceKeyboard[37428:1aa57] (ExtensionFoundation) completing request
+2026-11-30 01:10:37.940 A  SaytwiceKeyboard[37428:1aa57] (ExtensionFoundation) completing request - consume items
+2026-11-30 01:10:37.940 A  SaytwiceKeyboard[37428:1aa57] (ExtensionFoundation) completing request - completion part 1
+2026-11-30 01:10:37.940 A  SaytwiceKeyboard[37428:1aa57] (ExtensionFoundation) completing request - completion part 2
+2026-11-30 01:10:37.940 Df SaytwiceKeyboard[37428:1aa57] [com.apple.extensionkit:NSExtension] call _completeRequestReturningItems:forExtensionContextWithUUID:
+2026-11-30 01:10:37.945 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000c86b50>
+2026-11-30 01:10:37.946 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:10:37.946 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:10:37.947 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000021407d0>
+2026-11-30 01:10:37.957 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000021407d0>
+2026-11-30 01:10:37.957 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000017078c0>: taskID = 2, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1362 (elapsed = 0).
+2026-11-30 01:10:37.957 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-11-30 01:10:37.957 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x6000017078c0>: taskID = 2, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1362 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000c88ea0>
+2026-11-30 01:10:37.957 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000021407d0> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x6000017078c0>: taskID = 2, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1362 (elapsed = 0))
+2026-11-30 01:10:37.958 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000021407d0> for task identifier: 2
+2026-11-30 01:10:37.958 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000c86ee0>
+2026-11-30 01:10:37.959 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:10:37.959 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:10:37.959 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002139d60>
+2026-11-30 01:10:37.960 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002139d60>
+2026-11-30 01:10:37.960 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001741e40>: taskID = 3, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1362 (elapsed = 0).
+2026-11-30 01:10:37.961 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 3
+2026-11-30 01:10:37.961 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 3 and description: <_UIBackgroundTaskInfo: 0x600001741e40>: taskID = 3, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1362 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000c86e80>
+2026-11-30 01:10:37.961 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002139d60> (used by background task with identifier 3: <_UIBackgroundTaskInfo: 0x600001741e40>: taskID = 3, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1362 (elapsed = 0))
+2026-11-30 01:10:37.961 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002139d60> for task identifier: 3
+2026-11-30 01:10:37.962 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000c88990>
+2026-11-30 01:10:37.962 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:10:37.962 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:10:37.962 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002139e50>
+2026-11-30 01:10:37.964 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002139e50>
+2026-11-30 01:10:37.965 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001738d40>: taskID = 4, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1362 (elapsed = 0).
+2026-11-30 01:10:37.965 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 4
+2026-11-30 01:10:37.965 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 4 and description: <_UIBackgroundTaskInfo: 0x600001738d40>: taskID = 4, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1362 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000c8cff0>
+2026-11-30 01:10:37.966 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002139e50> (used by background task with identifier 4: <_UIBackgroundTaskInfo: 0x600001738d40>: taskID = 4, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1362 (elapsed = 0))
+2026-11-30 01:10:37.967 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002139e50> for task identifier: 4
+2026-11-30 01:10:37.975 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000c86f40>
+2026-11-30 01:10:37.975 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:10:37.975 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:10:37.975 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002139d10>
+2026-11-30 01:10:37.976 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002139d10>
+2026-11-30 01:10:37.976 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001738d40>: taskID = 5, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1362 (elapsed = 0).
+2026-11-30 01:10:37.976 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 5
+2026-11-30 01:10:37.977 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 5 and description: <_UIBackgroundTaskInfo: 0x600001738d40>: taskID = 5, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1362 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000c8cff0>
+2026-11-30 01:10:37.977 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002139d10> (used by background task with identifier 5: <_UIBackgroundTaskInfo: 0x600001738d40>: taskID = 5, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1362 (elapsed = 0))
+2026-11-30 01:10:37.977 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002139d10> for task identifier: 5
+2026-11-30 01:10:38.017 Df SaytwiceKeyboard[37428:1a157] [com.apple.extensionkit:NSExtension] calling out to _completeRequestReturningItemsSecondHalf
+2026-11-30 01:10:38.039 Df SaytwiceKeyboard[37428:1a1c3] [com.apple.xpc:connection] [0x100b585a0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-11-30 01:10:38.121 Df SaytwiceKeyboard[37428:1a157] [com.apple.extensionkit:NSExtension] in _NSExtensionCompleteRequestReturningItemsContinuation
+2026-11-30 01:10:38.124 A  SaytwiceKeyboard[37428:1aa57] (ExtensionFoundation) tearing down extension context
+2026-11-30 01:10:38.125 Df SaytwiceKeyboard[37428:1aa57] [com.apple.xpc:connection] [0x100b585a0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-11-30 01:10:38.125 Df SaytwiceKeyboard[37428:1aa57] [com.apple.xpc:connection] [0x100d08740] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-11-30 01:10:40.731 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Received request to prepare operator for disconnection: <_UIViewServiceViewControllerOperator: 0x10203c200>
+2026-11-30 01:10:40.806 Df SaytwiceKeyboard[37428:1a1c3] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, expirationHandler: (null)
+2026-11-30 01:10:40.806 Df SaytwiceKeyboard[37428:1a1c3] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:10:40.806 Df SaytwiceKeyboard[37428:1a1c3] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:10:40.806 Df SaytwiceKeyboard[37428:1a1c3] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002140780>
+2026-11-30 01:10:40.808 Df SaytwiceKeyboard[37428:1a1c3] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002140780>
+2026-11-30 01:10:40.808 Df SaytwiceKeyboard[37428:1a1c3] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001704f00>: taskID = 6, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1365 (elapsed = 0).
+2026-11-30 01:10:40.808 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Prepare for disconnection of operator: <_UIViewServiceViewControllerOperator: 0x10203c200>
+2026-11-30 01:10:40.809 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Removing session: <_UIViewServiceSessionActivityRecord: 0x600002117de0; sessionIdentifier: DF9D7330-52F2-4635-932B-ED026F03ED9A; tracker: <_UIActiveViewServiceSessionTracker: 0x600000267180>; primaryHostedWindow: <_UIHostedWindow: 0x100b0a7c0>>
+2026-11-30 01:10:40.809 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x600003305360] Arbiter: received new most active view service session: (null)
+2026-11-30 01:10:40.810 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x600003305360] Arbiter: unregistering view service observer: <_UIViewServiceViewControllerOperator: 0x10203c200>; with registrationToken: <BSSimpleAssertion: 0x600000c40990; Registering view service observer with: <_UIPhysicalButtonInteractionArbiter: 0x600003305360>; identifier: _UIViewServiceViewControllerOperator-0x10203c200-1; state: invalidated>
+2026-11-30 01:10:40.810 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000290a840] Removing all event deferring rules for deallocating window: 0x100b0a7c0; contextId: 0x0
+2026-11-30 01:10:40.812 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] _UIScreenBasedWindowScene: 0x100b42350: Window became key in scene: (nil): 0x0; contextId: 0x0: reason: <_UIScreenBasedWindowScene: 0x100b42350>: Key window changed visibility: 0x100b0a7c0
+2026-11-30 01:10:40.813 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x100b42350; evaluatedKeyWindowScene: 0x100b42350; currentApplicationKeyWindow: 0x100b0a7c0; evaluatedApplicationKeyWindow: 0x0; reason: <_UIScreenBasedWindowScene: 0x100b42350>: Key window changed visibility: 0x100b0a7c0
+2026-11-30 01:10:40.813 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window did become application key: (nil): 0x0; contextId: 0x0; scene identity: (nil)
+2026-11-30 01:10:40.813 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window resigning application key: _UIHostedWindow: 0x100b0a7c0; contextId: 0x0; scene identity: (nil)
+2026-11-30 01:10:40.814 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:SceneAutoInvalidation] Marking scene as needing invalidation: <_UIScreenBasedWindowScene: 0x100b42350>
+2026-11-30 01:10:40.814 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:SceneAutoInvalidation] Performing invalidation for scene: <_UIScreenBasedWindowScene: 0x100b42350; role: _UIScreenBasedSceneSession; persistentIdentifier: E71E65E7-BF52-4902-AD71-2D9ADC2787D4; activationState: UISceneActivationStateForegroundActive>
+2026-11-30 01:10:40.814 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000290a840] End local event deferring requested for token: 0x600002605aa0; environments: 1; reason: _UIScreenBasedWindowScene: 0x100b42350: end event deferring for scene invalidation
+2026-11-30 01:10:40.814 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000290a840] No existing records found, invalidating token for all environments: 0x600002605aa0
+2026-11-30 01:10:40.815 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000290a840] Removing all event deferring rules for reason: _UIEventDeferringManager: 0x60000290a840: removing all deferring rules due to scene invalidation: 0x100b42350
+2026-11-30 01:10:40.815 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Scene will invalidate: _UIScreenBasedWindowScene: 0x100b42350; scene identity: (nil)
+2026-11-30 01:10:40.815 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: _UIScreenBasedWindowScene: 0x100b42350: Window scene was invalidated
+2026-11-30 01:10:40.815 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:HomeAffordanceObservation] Resetting home affordance notifier: <_UIHomeAffordanceSceneNotifier: 0x60000290a920; observers.count: 0>; for invalidating scene: <_UIScreenBasedWindowScene: 0x100b42350>
+2026-11-30 01:10:40.815 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:UpdateScheduler] Target list changed:
+2026-11-30 01:10:40.816 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 6
+2026-11-30 01:10:40.816 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 6 and description: <_UIBackgroundTaskInfo: 0x600001704f00>: taskID = 6, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1365 (elapsed = 0), _expireHandler: (null)
+2026-11-30 01:10:40.816 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002140780> (used by background task with identifier 6: <_UIBackgroundTaskInfo: 0x600001704f00>: taskID = 6, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1365 (elapsed = 0))
+2026-11-30 01:10:40.816 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002140780> for task identifier: 6
+2026-11-30 01:10:46.234 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Initiating deallocation for operator: <_UIViewServiceViewControllerOperator: 0x10203c200>
+2026-11-30 01:10:46.341 Df SaytwiceKeyboard[37428:1aafb] [com.apple.PlugInKit:lifecycle] [u E96E976F-84C5-4344-BA70-316DA045A717] [ca.notacult.apps.saytwice.keyboard(1.0.0)] Removed sole personality.
+2026-11-30 01:10:46.383 Df SaytwiceKeyboard[37428:1aafb] [com.apple.xpc:connection] [0x100c0a470] invalidated because the client process (pid 36053) either cancelled the connection or exited
+2026-11-30 01:10:46.383 Df SaytwiceKeyboard[37428:1aafb] [com.apple.PlugInKit:xpc] [u E96E976F-84C5-4344-BA70-316DA045A717] [ca.notacult.apps.saytwice.keyboard(1.0.0)] host connection from pid 36053 invalidated
+2026-11-30 01:10:46.428 Df SaytwiceKeyboard[37428:1aa59] [com.apple.xpc:connection] [0x100d1a580] activating connection: mach=false listener=false peer=true name=ca.notacult.apps.saytwice.keyboard.peer[36053].0x100d1a580
+2026-11-30 01:10:46.429 Df SaytwiceKeyboard[37428:1aa59] [com.apple.PlugInKit:lifecycle] [u 16B2B9E9-F15A-48F9-A382-01564AAAF98C] [(null)((null))] Prepare received as euid = 501, uid = 501, (persona not available)
+2026-11-30 01:10:46.434 Df SaytwiceKeyboard[37428:1aa59] [com.apple.PlugInKit:lifecycle] [u 832FFFBA-B2C2-4CEF-A96E-EF54C145640B] [ca.notacult.apps.saytwice.keyboard(1.0.0)] Set sole personality.
+2026-11-30 01:10:46.437 Df SaytwiceKeyboard[37428:1aa59] [com.apple.PlugInKit:lifecycle] [u 832FFFBA-B2C2-4CEF-A96E-EF54C145640B] [ca.notacult.apps.saytwice.keyboard(1.0.0)] Begin using received as euid = 501, uid = 501, (persona not available)
+2026-11-30 01:10:46.501 Df SaytwiceKeyboard[37428:1aafb] [com.apple.xpc:connection] [0x100c0f6c0] activating connection: mach=false listener=false peer=true name=ca.notacult.apps.saytwice.keyboard.apple-extension-service.peer[36053].0x100c0f6c0
+2026-11-30 01:10:46.502 A  SaytwiceKeyboard[37428:1aafb] (ExtensionFoundation) beginning extension request
+2026-11-30 01:10:46.502 Df SaytwiceKeyboard[37428:1aafb] [com.apple.xpc:connection] [0x100b42550] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-11-30 01:10:46.519 Df SaytwiceKeyboard[37428:1a157] [com.apple.extensionkit:NSExtension] in _willPerformHostCallback: block ( UUID: E5D73D7F-4347-4D67-8882-71AC1779EE55 error: (null) )
+2026-11-30 01:10:46.553 Df SaytwiceKeyboard[37428:1a157] [com.apple.UIKit:ViewServiceSessionManager] Configuring connection on service ca.notacult.apps.saytwice.keyboard.viewservice to host pid 36053 for session 089A8B47-34CF-4318-B19F-77C5497EED0F
+2026-11-30 01:10:46.558 Df SaytwiceKeyboard[37428:1aafb] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=1
+2026-11-30 01:10:46.558 Df SaytwiceKeyboard[37428:1aafb] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=2
+2026-11-30 01:10:46.559 Df SaytwiceKeyboard[37428:1aafb] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=3
+2026-11-30 01:10:46.560 Df SaytwiceKeyboard[37428:1aafb] (UIKitCore) Failed to inherit CoreMedia permissions from 36053: (null)
+2026-11-30 01:10:46.567 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Received request to create view controller: self: <_UIViewServiceViewControllerOperator: 0x10205ea00>; class: SaytwiceKeyboard.KeyboardViewController; contextToken: E5D73D7F-4347-4D67-8882-71AC1779EE55
+2026-11-30 01:10:46.575 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-11-30 01:10:46.575 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-11-30 01:10:46.576 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Note: no default visual style class registered as fallback for stylable class UIActivityIndicatorView
+2026-11-30 01:10:46.576 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Note: no default visual style class registered as fallback for stylable class UIActivityIndicatorView
+2026-11-30 01:10:46.581 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <_UIScreenBasedWindowScene: 0x100bc56b0> (A4BABD55-1E23-4788-92AB-64EC04221DF1)
+2026-11-30 01:10:46.582 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <_UIScreenBasedWindowScene: 0x100bc56b0> (A4BABD55-1E23-4788-92AB-64EC04221DF1)
+2026-11-30 01:10:46.586 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x6000029278e0>; with scene: <_UIScreenBasedWindowScene: 0x100bc56b0>
+2026-11-30 01:10:46.587 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000293c770] Initialized with scene: <_UIScreenBasedWindowScene: 0x100bc56b0>; behavior: <_UIEventDeferringBehavior_iOS: 0x6000002d3140>; availableForProcess: 1, systemShellManagesKeyboardFocus: 0
+2026-11-30 01:10:46.636 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] _UIScreenBasedWindowScene: 0x100bc56b0: Window became key in scene: _UIHostedWindow: 0x100c50cb0; contextId: 0xB29D4D1F: reason: _UIScreenBasedWindowScene: 0x100bc56b0: Window requested to become key in scene: 0x100c50cb0
+2026-11-30 01:10:46.636 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x100bc56b0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x100c50cb0; reason: _UIScreenBasedWindowScene: 0x100bc56b0: Window requested to become key in scene: 0x100c50cb0
+2026-11-30 01:10:46.636 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window did become application key: _UIHostedWindow: 0x100c50cb0; contextId: 0xB29D4D1F; scene identity: (nil)
+2026-11-30 01:10:46.636 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000293c770] Begin local event deferring requested for token: 0x60000261b9c0; environments: 1; reason: _UIScreenBasedWindowScene: 0x100bc56b0: Begin event deferring in keyboardFocus for window: 0x100c50cb0
+2026-11-30 01:10:46.637 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x600003310aa0] Arbiter: set viewServices strategy; most active view service session: (null)
+2026-11-30 01:10:46.637 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x600003310aa0] Arbiter: registered view service observer: <_UIViewServiceViewControllerOperator: 0x10205ea00> with registrationToken: <BSSimpleAssertion: 0x600000c8e100; Registering view service observer with: <_UIPhysicalButtonInteractionArbiter: 0x600003310aa0>; identifier: _UIViewServiceViewControllerOperator-0x10205ea00-2; state: active>
+2026-11-30 01:10:46.638 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: connection; window: <_UIHostedWindow: 0x100c50cb0>; provider: <_UIViewServiceViewControllerOperator: 0x10205ea00>; session: 089A8B47-34CF-4318-B19F-77C5497EED0F
+2026-11-30 01:10:46.638 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x600003310aa0] Arbiter: received new most active view service session: <_UIViewServiceSessionActivityRecord: 0x60000213a2b0; sessionIdentifier: 089A8B47-34CF-4318-B19F-77C5497EED0F; tracker: <_UIActiveViewServiceSessionTracker: 0x600000267180>; primaryHostedWindow: <_UIHostedWindow: 0x100c50cb0>>
+2026-11-30 01:10:46.656 E  SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:External] -[UIInputViewController needsInputModeSwitchKey] was called before a connection was established to the host application. This will produce an inaccurate result. Please make sure to call this after your primary view controller has been initialized.
+2026-11-30 01:10:46.674 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.675 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.675 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.675 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.675 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.675 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.675 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.675 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.675 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.675 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.675 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.675 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.675 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.676 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.676 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.676 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.679 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-11-30 01:10:46.680 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:10:46.803 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:10:46.804 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:10:46.804 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:10:46.804 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:10:46.805 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:10:46.805 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:10:46.808 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:10:46.833 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 689}}
+2026-11-30 01:10:46.839 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 689.0) frame=(0.0, 0.0, 393.0, 689.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 689.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:10:46.840 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 689.0) tamic=true
+2026-11-30 01:10:46.841 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 689.0) tamic=true
+2026-11-30 01:10:46.841 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 689.0) tamic=true
+2026-11-30 01:10:46.842 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 689.0) tamic=true
+2026-11-30 01:10:46.842 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: viewControllerAppearance; appearState: appeared; window: <_UIHostedWindow: 0x100c50cb0>; provider: <_UIViewServiceViewControllerOperator: 0x10205ea00>; session: 089A8B47-34CF-4318-B19F-77C5497EED0F
+2026-11-30 01:10:46.860 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 689.0) frame=(0.0, 0.0, 393.0, 689.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 689.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:10:46.861 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 689.0) tamic=true
+2026-11-30 01:10:46.862 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 689.0) tamic=true
+2026-11-30 01:10:46.862 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 689.0) tamic=true
+2026-11-30 01:10:46.862 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 689.0) tamic=true
+2026-11-30 01:10:46.863 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 689}}
+2026-11-30 01:10:46.863 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 689}}
+2026-11-30 01:10:46.886 A  SaytwiceKeyboard[37428:1aa59] (RunningBoardServices) didChangeInheritances
+2026-11-30 01:10:48.938 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 689.0) frame=(0.0, 0.0, 393.0, 689.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 689.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:10:48.938 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor0 UIView frame=(0.0, 0.0, 393.0, 689.0) tamic=true
+2026-11-30 01:10:48.938 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor1 UIView frame=(0.0, 0.0, 393.0, 689.0) tamic=true
+2026-11-30 01:10:48.938 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor2 UIView frame=(0.0, 0.0, 393.0, 689.0) tamic=true
+2026-11-30 01:10:48.939 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 689.0) tamic=true
+2026-11-30 01:10:48.939 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=689.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:10:48.939 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:10:48.939 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:10:48.939 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:10:59.239 A  SaytwiceKeyboard[37428:1aafb] (RunningBoardServices) didChangeInheritances
+2026-11-30 01:10:59.807 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: viewControllerAppearance; appearState: disappearing; window: <_UIHostedWindow: 0x100c50cb0>; provider: <_UIViewServiceViewControllerOperator: 0x10205ea00>; session: 089A8B47-34CF-4318-B19F-77C5497EED0F
+2026-11-30 01:10:59.864 Df SaytwiceKeyboard[37428:1afea] [com.apple.extensionkit:NSExtension] preparing to call _completeRequestReturningItems:forExtensionContextWithUUID: UUID: E5D73D7F-4347-4D67-8882-71AC1779EE55
+2026-11-30 01:10:59.864 A  SaytwiceKeyboard[37428:1afea] (ExtensionFoundation) completing request
+2026-11-30 01:10:59.864 A  SaytwiceKeyboard[37428:1afea] (ExtensionFoundation) completing request - consume items
+2026-11-30 01:10:59.864 A  SaytwiceKeyboard[37428:1afea] (ExtensionFoundation) completing request - completion part 1
+2026-11-30 01:10:59.864 A  SaytwiceKeyboard[37428:1afea] (ExtensionFoundation) completing request - completion part 2
+2026-11-30 01:10:59.864 Df SaytwiceKeyboard[37428:1afea] [com.apple.extensionkit:NSExtension] call _completeRequestReturningItems:forExtensionContextWithUUID:
+2026-11-30 01:10:59.866 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000c904b0>
+2026-11-30 01:10:59.867 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:10:59.868 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:10:59.868 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002144910>
+2026-11-30 01:10:59.871 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002144910>
+2026-11-30 01:10:59.871 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001727540>: taskID = 7, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1384 (elapsed = 0).
+2026-11-30 01:10:59.871 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 7
+2026-11-30 01:10:59.871 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 7 and description: <_UIBackgroundTaskInfo: 0x600001727540>: taskID = 7, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1384 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000c987b0>
+2026-11-30 01:10:59.872 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002144910> (used by background task with identifier 7: <_UIBackgroundTaskInfo: 0x600001727540>: taskID = 7, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1384 (elapsed = 0))
+2026-11-30 01:10:59.872 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002144910> for task identifier: 7
+2026-11-30 01:10:59.879 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000c987b0>
+2026-11-30 01:10:59.879 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:10:59.879 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:10:59.880 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002144190>
+2026-11-30 01:10:59.886 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002144190>
+2026-11-30 01:10:59.887 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001726ec0>: taskID = 8, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1384 (elapsed = 0).
+2026-11-30 01:10:59.888 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 8
+2026-11-30 01:10:59.889 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 8 and description: <_UIBackgroundTaskInfo: 0x600001726ec0>: taskID = 8, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1384 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000c981b0>
+2026-11-30 01:10:59.890 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002144190> (used by background task with identifier 8: <_UIBackgroundTaskInfo: 0x600001726ec0>: taskID = 8, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1384 (elapsed = 0))
+2026-11-30 01:10:59.890 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002144190> for task identifier: 8
+2026-11-30 01:10:59.893 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000c93e40>
+2026-11-30 01:10:59.894 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:10:59.894 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:10:59.894 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002145a90>
+2026-11-30 01:10:59.897 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002145a90>
+2026-11-30 01:10:59.897 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001731a00>: taskID = 9, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1384 (elapsed = 0).
+2026-11-30 01:10:59.897 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 9
+2026-11-30 01:10:59.898 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 9 and description: <_UIBackgroundTaskInfo: 0x600001731a00>: taskID = 9, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1384 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000c946c0>
+2026-11-30 01:10:59.899 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002145a90> (used by background task with identifier 9: <_UIBackgroundTaskInfo: 0x600001731a00>: taskID = 9, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1384 (elapsed = 0))
+2026-11-30 01:10:59.899 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002145a90> for task identifier: 9
+2026-11-30 01:10:59.899 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000c946c0>
+2026-11-30 01:10:59.899 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:10:59.899 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:10:59.899 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x60000214c500>
+2026-11-30 01:10:59.902 Df SaytwiceKeyboard[37428:1ab00] [com.apple.extensionkit:NSExtension] calling out to _completeRequestReturningItemsSecondHalf
+2026-11-30 01:10:59.905 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000214c500>
+2026-11-30 01:10:59.906 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000171f340>: taskID = 10, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1384 (elapsed = 0).
+2026-11-30 01:10:59.906 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 10
+2026-11-30 01:10:59.906 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 10 and description: <_UIBackgroundTaskInfo: 0x60000171f340>: taskID = 10, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1384 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000c93e40>
+2026-11-30 01:10:59.910 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000214c500> (used by background task with identifier 10: <_UIBackgroundTaskInfo: 0x60000171f340>: taskID = 10, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1384 (elapsed = 0))
+2026-11-30 01:10:59.910 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x60000214c500> for task identifier: 10
+2026-11-30 01:10:59.916 Df SaytwiceKeyboard[37428:1ab00] [com.apple.extensionkit:NSExtension] in _NSExtensionCompleteRequestReturningItemsContinuation
+2026-11-30 01:10:59.916 A  SaytwiceKeyboard[37428:1ab00] (ExtensionFoundation) tearing down extension context
+2026-11-30 01:10:59.916 Df SaytwiceKeyboard[37428:1ab00] [com.apple.xpc:connection] [0x100b42550] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-11-30 01:10:59.916 Df SaytwiceKeyboard[37428:1ab00] [com.apple.xpc:connection] [0x100c0f6c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-11-30 01:11:00.879 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Received request to prepare operator for disconnection: <_UIViewServiceViewControllerOperator: 0x10205ea00>
+2026-11-30 01:11:00.882 Df SaytwiceKeyboard[37428:1afea] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, expirationHandler: (null)
+2026-11-30 01:11:00.882 Df SaytwiceKeyboard[37428:1afea] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:11:00.882 Df SaytwiceKeyboard[37428:1afea] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:11:00.882 Df SaytwiceKeyboard[37428:1afea] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x60000214dc70>
+2026-11-30 01:11:00.882 Df SaytwiceKeyboard[37428:1afea] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000214dc70>
+2026-11-30 01:11:00.883 Df SaytwiceKeyboard[37428:1afea] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001726ec0>: taskID = 11, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1385 (elapsed = 0).
+2026-11-30 01:11:00.883 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Prepare for disconnection of operator: <_UIViewServiceViewControllerOperator: 0x10205ea00>
+2026-11-30 01:11:00.883 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Removing session: <_UIViewServiceSessionActivityRecord: 0x60000213a2b0; sessionIdentifier: 089A8B47-34CF-4318-B19F-77C5497EED0F; tracker: <_UIActiveViewServiceSessionTracker: 0x600000267180>; primaryHostedWindow: <_UIHostedWindow: 0x100c50cb0>>
+2026-11-30 01:11:00.883 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x600003310aa0] Arbiter: received new most active view service session: (null)
+2026-11-30 01:11:00.883 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x600003310aa0] Arbiter: unregistering view service observer: <_UIViewServiceViewControllerOperator: 0x10205ea00>; with registrationToken: <BSSimpleAssertion: 0x600000c8e100; Registering view service observer with: <_UIPhysicalButtonInteractionArbiter: 0x600003310aa0>; identifier: _UIViewServiceViewControllerOperator-0x10205ea00-2; state: invalidated>
+2026-11-30 01:11:00.883 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000293c770] Removing all event deferring rules for deallocating window: 0x100c50cb0; contextId: 0x0
+2026-11-30 01:11:00.884 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] _UIScreenBasedWindowScene: 0x100bc56b0: Window became key in scene: (nil): 0x0; contextId: 0x0: reason: <_UIScreenBasedWindowScene: 0x100bc56b0>: Key window changed visibility: 0x100c50cb0
+2026-11-30 01:11:00.884 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x100bc56b0; evaluatedKeyWindowScene: 0x100bc56b0; currentApplicationKeyWindow: 0x100c50cb0; evaluatedApplicationKeyWindow: 0x0; reason: <_UIScreenBasedWindowScene: 0x100bc56b0>: Key window changed visibility: 0x100c50cb0
+2026-11-30 01:11:00.884 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window did become application key: (nil): 0x0; contextId: 0x0; scene identity: (nil)
+2026-11-30 01:11:00.884 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window resigning application key: _UIHostedWindow: 0x100c50cb0; contextId: 0x0; scene identity: (nil)
+2026-11-30 01:11:00.885 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:SceneAutoInvalidation] Marking scene as needing invalidation: <_UIScreenBasedWindowScene: 0x100bc56b0>
+2026-11-30 01:11:00.885 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:SceneAutoInvalidation] Performing invalidation for scene: <_UIScreenBasedWindowScene: 0x100bc56b0; role: _UIScreenBasedSceneSession; persistentIdentifier: A4BABD55-1E23-4788-92AB-64EC04221DF1; activationState: UISceneActivationStateForegroundActive>
+2026-11-30 01:11:00.885 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000293c770] End local event deferring requested for token: 0x60000261b9c0; environments: 1; reason: _UIScreenBasedWindowScene: 0x100bc56b0: end event deferring for scene invalidation
+2026-11-30 01:11:00.885 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000293c770] No existing records found, invalidating token for all environments: 0x60000261b9c0
+2026-11-30 01:11:00.885 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000293c770] Removing all event deferring rules for reason: _UIEventDeferringManager: 0x60000293c770: removing all deferring rules due to scene invalidation: 0x100bc56b0
+2026-11-30 01:11:00.885 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Scene will invalidate: _UIScreenBasedWindowScene: 0x100bc56b0; scene identity: (nil)
+2026-11-30 01:11:00.885 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: _UIScreenBasedWindowScene: 0x100bc56b0: Window scene was invalidated
+2026-11-30 01:11:00.885 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:HomeAffordanceObservation] Resetting home affordance notifier: <_UIHomeAffordanceSceneNotifier: 0x6000029278e0; observers.count: 0>; for invalidating scene: <_UIScreenBasedWindowScene: 0x100bc56b0>
+2026-11-30 01:11:00.886 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:UpdateScheduler] Target list changed:
+2026-11-30 01:11:00.886 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 11
+2026-11-30 01:11:00.886 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 11 and description: <_UIBackgroundTaskInfo: 0x600001726ec0>: taskID = 11, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1385 (elapsed = 0), _expireHandler: (null)
+2026-11-30 01:11:00.886 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000214dc70> (used by background task with identifier 11: <_UIBackgroundTaskInfo: 0x600001726ec0>: taskID = 11, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1385 (elapsed = 0))
+2026-11-30 01:11:00.886 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x60000214dc70> for task identifier: 11
+2026-11-30 01:11:07.788 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Initiating deallocation for operator: <_UIViewServiceViewControllerOperator: 0x10205ea00>
+2026-11-30 01:11:08.124 Df SaytwiceKeyboard[37428:1aafb] [com.apple.PlugInKit:lifecycle] [u 832FFFBA-B2C2-4CEF-A96E-EF54C145640B] [ca.notacult.apps.saytwice.keyboard(1.0.0)] Removed sole personality.
+2026-11-30 01:11:08.260 Df SaytwiceKeyboard[37428:1aafb] [com.apple.xpc:connection] [0x100d1a580] invalidated because the client process (pid 36053) either cancelled the connection or exited
+2026-11-30 01:11:08.312 Df SaytwiceKeyboard[37428:1aafb] [com.apple.PlugInKit:xpc] [u 832FFFBA-B2C2-4CEF-A96E-EF54C145640B] [ca.notacult.apps.saytwice.keyboard(1.0.0)] host connection from pid 36053 invalidated
+2026-11-30 01:11:08.383 Df SaytwiceKeyboard[37428:1b00a] [com.apple.xpc:connection] [0x100c0f6c0] activating connection: mach=false listener=false peer=true name=ca.notacult.apps.saytwice.keyboard.peer[36053].0x100c0f6c0
+2026-11-30 01:11:08.384 Df SaytwiceKeyboard[37428:1aafb] [com.apple.PlugInKit:lifecycle] [u 16B2B9E9-F15A-48F9-A382-01564AAAF98C] [(null)((null))] Prepare received as euid = 501, uid = 501, (persona not available)
+2026-11-30 01:11:08.385 Df SaytwiceKeyboard[37428:1aafb] [com.apple.PlugInKit:lifecycle] [u 0BA127BE-CAEE-4B63-9508-297439AB447E] [ca.notacult.apps.saytwice.keyboard(1.0.0)] Set sole personality.
+2026-11-30 01:11:08.387 Df SaytwiceKeyboard[37428:1aafb] [com.apple.PlugInKit:lifecycle] [u 0BA127BE-CAEE-4B63-9508-297439AB447E] [ca.notacult.apps.saytwice.keyboard(1.0.0)] Begin using received as euid = 501, uid = 501, (persona not available)
+2026-11-30 01:11:08.389 Df SaytwiceKeyboard[37428:1aafb] [com.apple.xpc:connection] [0x100d5b500] activating connection: mach=false listener=false peer=true name=ca.notacult.apps.saytwice.keyboard.apple-extension-service.peer[36053].0x100d5b500
+2026-11-30 01:11:08.389 A  SaytwiceKeyboard[37428:1aafb] (ExtensionFoundation) beginning extension request
+2026-11-30 01:11:08.390 Df SaytwiceKeyboard[37428:1aafb] [com.apple.xpc:connection] [0x100d899a0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-11-30 01:11:08.392 Df SaytwiceKeyboard[37428:1b00a] [com.apple.extensionkit:NSExtension] in _willPerformHostCallback: block ( UUID: 9DACD1EA-31C2-40F3-9BD4-C6ABD4A7B5F8 error: (null) )
+2026-11-30 01:11:08.405 Df SaytwiceKeyboard[37428:1b00a] [com.apple.UIKit:ViewServiceSessionManager] Configuring connection on service ca.notacult.apps.saytwice.keyboard.viewservice to host pid 36053 for session A6CF8335-6B84-4B02-A5FA-CC7DFADA2459
+2026-11-30 01:11:08.406 Df SaytwiceKeyboard[37428:1b00a] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=1
+2026-11-30 01:11:08.407 Df SaytwiceKeyboard[37428:1b00a] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=2
+2026-11-30 01:11:08.407 Df SaytwiceKeyboard[37428:1b00a] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=3
+2026-11-30 01:11:08.407 Df SaytwiceKeyboard[37428:1b00a] (UIKitCore) Failed to inherit CoreMedia permissions from 36053: (null)
+2026-11-30 01:11:08.413 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Received request to create view controller: self: <_UIViewServiceViewControllerOperator: 0x101117000>; class: SaytwiceKeyboard.KeyboardViewController; contextToken: 9DACD1EA-31C2-40F3-9BD4-C6ABD4A7B5F8
+2026-11-30 01:11:08.414 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-11-30 01:11:08.414 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-11-30 01:11:08.414 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Note: no default visual style class registered as fallback for stylable class UIActivityIndicatorView
+2026-11-30 01:11:08.414 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Note: no default visual style class registered as fallback for stylable class UIActivityIndicatorView
+2026-11-30 01:11:08.419 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <_UIScreenBasedWindowScene: 0x100c8c640> (B1D1BD5D-EB91-43FC-B1DF-1081709B570B)
+2026-11-30 01:11:08.419 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <_UIScreenBasedWindowScene: 0x100c8c640> (B1D1BD5D-EB91-43FC-B1DF-1081709B570B)
+2026-11-30 01:11:08.420 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x60000293cb60>; with scene: <_UIScreenBasedWindowScene: 0x100c8c640>
+2026-11-30 01:11:08.421 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000293c700] Initialized with scene: <_UIScreenBasedWindowScene: 0x100c8c640>; behavior: <_UIEventDeferringBehavior_iOS: 0x6000002d61c0>; availableForProcess: 1, systemShellManagesKeyboardFocus: 0
+2026-11-30 01:11:08.438 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] _UIScreenBasedWindowScene: 0x100c8c640: Window became key in scene: _UIHostedWindow: 0x100c89570; contextId: 0x99FE78DB: reason: _UIScreenBasedWindowScene: 0x100c8c640: Window requested to become key in scene: 0x100c89570
+2026-11-30 01:11:08.438 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x100c8c640; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x100c89570; reason: _UIScreenBasedWindowScene: 0x100c8c640: Window requested to become key in scene: 0x100c89570
+2026-11-30 01:11:08.438 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window did become application key: _UIHostedWindow: 0x100c89570; contextId: 0x99FE78DB; scene identity: (nil)
+2026-11-30 01:11:08.439 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000293c700] Begin local event deferring requested for token: 0x6000026269a0; environments: 1; reason: _UIScreenBasedWindowScene: 0x100c8c640: Begin event deferring in keyboardFocus for window: 0x100c89570
+2026-11-30 01:11:08.443 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000331c820] Arbiter: set viewServices strategy; most active view service session: (null)
+2026-11-30 01:11:08.444 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000331c820] Arbiter: registered view service observer: <_UIViewServiceViewControllerOperator: 0x101117000> with registrationToken: <BSSimpleAssertion: 0x600000c95920; Registering view service observer with: <_UIPhysicalButtonInteractionArbiter: 0x60000331c820>; identifier: _UIViewServiceViewControllerOperator-0x101117000-3; state: active>
+2026-11-30 01:11:08.444 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: connection; window: <_UIHostedWindow: 0x100c89570>; provider: <_UIViewServiceViewControllerOperator: 0x101117000>; session: A6CF8335-6B84-4B02-A5FA-CC7DFADA2459
+2026-11-30 01:11:08.445 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000331c820] Arbiter: received new most active view service session: <_UIViewServiceSessionActivityRecord: 0x60000214e580; sessionIdentifier: A6CF8335-6B84-4B02-A5FA-CC7DFADA2459; tracker: <_UIActiveViewServiceSessionTracker: 0x600000267180>; primaryHostedWindow: <_UIHostedWindow: 0x100c89570>>
+2026-11-30 01:11:08.472 E  SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:External] -[UIInputViewController needsInputModeSwitchKey] was called before a connection was established to the host application. This will produce an inaccurate result. Please make sure to call this after your primary view controller has been initialized.
+2026-11-30 01:11:08.479 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.480 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.480 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.480 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.480 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.480 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.480 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.480 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.480 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.480 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.480 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.480 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.480 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.481 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.481 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.481 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.487 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-11-30 01:11:08.490 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:11:08.724 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:11:08.724 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:11:08.724 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:11:08.724 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:11:08.724 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:11:08.724 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:08.814 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:11:08.835 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 917}}
+2026-11-30 01:11:08.840 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 917}}
+2026-11-30 01:11:08.842 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 917.0) frame=(0.0, 0.0, 393.0, 917.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 917.0) safe=UIEdgeInsets(top: 44.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:11:08.842 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 917.0) tamic=true
+2026-11-30 01:11:08.842 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 917.0) tamic=true
+2026-11-30 01:11:08.842 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 917.0) tamic=true
+2026-11-30 01:11:08.842 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 917.0) tamic=true
+2026-11-30 01:11:08.842 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: viewControllerAppearance; appearState: appeared; window: <_UIHostedWindow: 0x100c89570>; provider: <_UIViewServiceViewControllerOperator: 0x101117000>; session: A6CF8335-6B84-4B02-A5FA-CC7DFADA2459
+2026-11-30 01:11:08.856 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 917.0) frame=(0.0, 0.0, 393.0, 917.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 917.0) safe=UIEdgeInsets(top: 44.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:11:08.856 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 917.0) tamic=true
+2026-11-30 01:11:08.857 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 917.0) tamic=true
+2026-11-30 01:11:08.857 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 917.0) tamic=true
+2026-11-30 01:11:08.857 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 917.0) tamic=true
+2026-11-30 01:11:08.857 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 917}}
+2026-11-30 01:11:08.857 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 917}}
+2026-11-30 01:11:09.093 A  SaytwiceKeyboard[37428:1afea] (RunningBoardServices) didChangeInheritances
+2026-11-30 01:11:10.939 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 917.0) frame=(0.0, 0.0, 393.0, 917.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 917.0) safe=UIEdgeInsets(top: 44.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:11:10.939 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor0 UIView frame=(0.0, 0.0, 393.0, 917.0) tamic=true
+2026-11-30 01:11:10.940 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor1 UIView frame=(0.0, 0.0, 393.0, 917.0) tamic=true
+2026-11-30 01:11:10.940 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor2 UIView frame=(0.0, 0.0, 393.0, 917.0) tamic=true
+2026-11-30 01:11:10.940 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 917.0) tamic=true
+2026-11-30 01:11:10.940 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=917.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:11:10.940 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:11:10.941 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:11:10.941 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:11:21.298 A  SaytwiceKeyboard[37428:1b00a] (RunningBoardServices) didChangeInheritances
+2026-11-30 01:11:21.921 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: viewControllerAppearance; appearState: disappearing; window: <_UIHostedWindow: 0x100c89570>; provider: <_UIViewServiceViewControllerOperator: 0x101117000>; session: A6CF8335-6B84-4B02-A5FA-CC7DFADA2459
+2026-11-30 01:11:22.015 Df SaytwiceKeyboard[37428:1b732] [com.apple.extensionkit:NSExtension] preparing to call _completeRequestReturningItems:forExtensionContextWithUUID: UUID: 9DACD1EA-31C2-40F3-9BD4-C6ABD4A7B5F8
+2026-11-30 01:11:22.016 A  SaytwiceKeyboard[37428:1b732] (ExtensionFoundation) completing request
+2026-11-30 01:11:22.016 A  SaytwiceKeyboard[37428:1b732] (ExtensionFoundation) completing request - consume items
+2026-11-30 01:11:22.016 A  SaytwiceKeyboard[37428:1b732] (ExtensionFoundation) completing request - completion part 1
+2026-11-30 01:11:22.016 A  SaytwiceKeyboard[37428:1b732] (ExtensionFoundation) completing request - completion part 2
+2026-11-30 01:11:22.016 Df SaytwiceKeyboard[37428:1b732] [com.apple.extensionkit:NSExtension] call _completeRequestReturningItems:forExtensionContextWithUUID:
+2026-11-30 01:11:22.021 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000c96160>
+2026-11-30 01:11:22.022 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:11:22.022 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:11:22.023 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x60000215de50>
+2026-11-30 01:11:22.035 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000215de50>
+2026-11-30 01:11:22.036 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000174c980>: taskID = 12, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1406 (elapsed = 0).
+2026-11-30 01:11:22.036 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 12
+2026-11-30 01:11:22.036 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 12 and description: <_UIBackgroundTaskInfo: 0x60000174c980>: taskID = 12, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1406 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000c964c0>
+2026-11-30 01:11:22.036 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000215de50> (used by background task with identifier 12: <_UIBackgroundTaskInfo: 0x60000174c980>: taskID = 12, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1406 (elapsed = 0))
+2026-11-30 01:11:22.036 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x60000215de50> for task identifier: 12
+2026-11-30 01:11:22.037 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000c964c0>
+2026-11-30 01:11:22.037 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:11:22.037 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:11:22.037 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x60000215c9b0>
+2026-11-30 01:11:22.042 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000215c9b0>
+2026-11-30 01:11:22.042 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000174c980>: taskID = 13, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1406 (elapsed = 0).
+2026-11-30 01:11:22.042 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 13
+2026-11-30 01:11:22.042 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 13 and description: <_UIBackgroundTaskInfo: 0x60000174c980>: taskID = 13, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1406 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000c96160>
+2026-11-30 01:11:22.042 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000215c9b0> (used by background task with identifier 13: <_UIBackgroundTaskInfo: 0x60000174c980>: taskID = 13, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1406 (elapsed = 0))
+2026-11-30 01:11:22.043 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x60000215c9b0> for task identifier: 13
+2026-11-30 01:11:22.044 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000c96160>
+2026-11-30 01:11:22.044 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:11:22.044 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:11:22.044 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002161360>
+2026-11-30 01:11:22.049 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002161360>
+2026-11-30 01:11:22.051 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001726bc0>: taskID = 14, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1406 (elapsed = 0).
+2026-11-30 01:11:22.051 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 14
+2026-11-30 01:11:22.051 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 14 and description: <_UIBackgroundTaskInfo: 0x600001726bc0>: taskID = 14, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1406 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000c93720>
+2026-11-30 01:11:22.051 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002161360> (used by background task with identifier 14: <_UIBackgroundTaskInfo: 0x600001726bc0>: taskID = 14, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1406 (elapsed = 0))
+2026-11-30 01:11:22.051 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002161360> for task identifier: 14
+2026-11-30 01:11:22.051 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000c93720>
+2026-11-30 01:11:22.052 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:11:22.052 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:11:22.052 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x60000215cff0>
+2026-11-30 01:11:22.062 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000215cff0>
+2026-11-30 01:11:22.062 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000017267c0>: taskID = 15, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1406 (elapsed = 0).
+2026-11-30 01:11:22.062 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 15
+2026-11-30 01:11:22.062 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 15 and description: <_UIBackgroundTaskInfo: 0x6000017267c0>: taskID = 15, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1406 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000c926a0>
+2026-11-30 01:11:22.062 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000215cff0> (used by background task with identifier 15: <_UIBackgroundTaskInfo: 0x6000017267c0>: taskID = 15, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1406 (elapsed = 0))
+2026-11-30 01:11:22.063 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x60000215cff0> for task identifier: 15
+2026-11-30 01:11:22.080 Df SaytwiceKeyboard[37428:1b432] [com.apple.extensionkit:NSExtension] calling out to _completeRequestReturningItemsSecondHalf
+2026-11-30 01:11:22.081 Df SaytwiceKeyboard[37428:1b432] [com.apple.extensionkit:NSExtension] in _NSExtensionCompleteRequestReturningItemsContinuation
+2026-11-30 01:11:22.088 Df SaytwiceKeyboard[37428:1b732] [com.apple.xpc:connection] [0x100d899a0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-11-30 01:11:22.098 A  SaytwiceKeyboard[37428:1b432] (ExtensionFoundation) tearing down extension context
+2026-11-30 01:11:22.103 Df SaytwiceKeyboard[37428:1b432] [com.apple.xpc:connection] [0x100d899a0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-11-30 01:11:22.103 Df SaytwiceKeyboard[37428:1b432] [com.apple.xpc:connection] [0x100d5b500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-11-30 01:11:22.599 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Received request to prepare operator for disconnection: <_UIViewServiceViewControllerOperator: 0x101117000>
+2026-11-30 01:11:22.606 Df SaytwiceKeyboard[37428:1b732] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, expirationHandler: (null)
+2026-11-30 01:11:22.606 Df SaytwiceKeyboard[37428:1b732] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:11:22.606 Df SaytwiceKeyboard[37428:1b732] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:11:22.606 Df SaytwiceKeyboard[37428:1b732] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002159310>
+2026-11-30 01:11:22.607 Df SaytwiceKeyboard[37428:1b732] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002159310>
+2026-11-30 01:11:22.608 Df SaytwiceKeyboard[37428:1b732] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001749d80>: taskID = 16, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1407 (elapsed = 0).
+2026-11-30 01:11:22.608 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Prepare for disconnection of operator: <_UIViewServiceViewControllerOperator: 0x101117000>
+2026-11-30 01:11:22.609 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Removing session: <_UIViewServiceSessionActivityRecord: 0x60000214e580; sessionIdentifier: A6CF8335-6B84-4B02-A5FA-CC7DFADA2459; tracker: <_UIActiveViewServiceSessionTracker: 0x600000267180>; primaryHostedWindow: <_UIHostedWindow: 0x100c89570>>
+2026-11-30 01:11:22.609 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000331c820] Arbiter: received new most active view service session: (null)
+2026-11-30 01:11:22.610 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000331c820] Arbiter: unregistering view service observer: <_UIViewServiceViewControllerOperator: 0x101117000>; with registrationToken: <BSSimpleAssertion: 0x600000c95920; Registering view service observer with: <_UIPhysicalButtonInteractionArbiter: 0x60000331c820>; identifier: _UIViewServiceViewControllerOperator-0x101117000-3; state: invalidated>
+2026-11-30 01:11:22.610 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000293c700] Removing all event deferring rules for deallocating window: 0x100c89570; contextId: 0x0
+2026-11-30 01:11:22.611 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] _UIScreenBasedWindowScene: 0x100c8c640: Window became key in scene: (nil): 0x0; contextId: 0x0: reason: <_UIScreenBasedWindowScene: 0x100c8c640>: Key window changed visibility: 0x100c89570
+2026-11-30 01:11:22.611 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x100c8c640; evaluatedKeyWindowScene: 0x100c8c640; currentApplicationKeyWindow: 0x100c89570; evaluatedApplicationKeyWindow: 0x0; reason: <_UIScreenBasedWindowScene: 0x100c8c640>: Key window changed visibility: 0x100c89570
+2026-11-30 01:11:22.611 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window did become application key: (nil): 0x0; contextId: 0x0; scene identity: (nil)
+2026-11-30 01:11:22.611 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window resigning application key: _UIHostedWindow: 0x100c89570; contextId: 0x0; scene identity: (nil)
+2026-11-30 01:11:22.612 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:SceneAutoInvalidation] Marking scene as needing invalidation: <_UIScreenBasedWindowScene: 0x100c8c640>
+2026-11-30 01:11:22.612 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:SceneAutoInvalidation] Performing invalidation for scene: <_UIScreenBasedWindowScene: 0x100c8c640; role: _UIScreenBasedSceneSession; persistentIdentifier: B1D1BD5D-EB91-43FC-B1DF-1081709B570B; activationState: UISceneActivationStateForegroundActive>
+2026-11-30 01:11:22.612 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000293c700] End local event deferring requested for token: 0x6000026269a0; environments: 1; reason: _UIScreenBasedWindowScene: 0x100c8c640: end event deferring for scene invalidation
+2026-11-30 01:11:22.612 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000293c700] No existing records found, invalidating token for all environments: 0x6000026269a0
+2026-11-30 01:11:22.612 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000293c700] Removing all event deferring rules for reason: _UIEventDeferringManager: 0x60000293c700: removing all deferring rules due to scene invalidation: 0x100c8c640
+2026-11-30 01:11:22.613 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Scene will invalidate: _UIScreenBasedWindowScene: 0x100c8c640; scene identity: (nil)
+2026-11-30 01:11:22.613 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: _UIScreenBasedWindowScene: 0x100c8c640: Window scene was invalidated
+2026-11-30 01:11:22.613 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:HomeAffordanceObservation] Resetting home affordance notifier: <_UIHomeAffordanceSceneNotifier: 0x60000293cb60; observers.count: 0>; for invalidating scene: <_UIScreenBasedWindowScene: 0x100c8c640>
+2026-11-30 01:11:22.614 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:UpdateScheduler] Target list changed:
+2026-11-30 01:11:22.614 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 16
+2026-11-30 01:11:22.615 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 16 and description: <_UIBackgroundTaskInfo: 0x600001749d80>: taskID = 16, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1407 (elapsed = 0), _expireHandler: (null)
+2026-11-30 01:11:22.615 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002159310> (used by background task with identifier 16: <_UIBackgroundTaskInfo: 0x600001749d80>: taskID = 16, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1407 (elapsed = 0))
+2026-11-30 01:11:22.615 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002159310> for task identifier: 16
+2026-11-30 01:11:27.682 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Initiating deallocation for operator: <_UIViewServiceViewControllerOperator: 0x101117000>
+2026-11-30 01:11:28.741 Df SaytwiceKeyboard[37428:1b00a] [com.apple.PlugInKit:lifecycle] [u 0BA127BE-CAEE-4B63-9508-297439AB447E] [ca.notacult.apps.saytwice.keyboard(1.0.0)] Removed sole personality.
+2026-11-30 01:11:28.808 Df SaytwiceKeyboard[37428:1b00a] [com.apple.xpc:connection] [0x100c0f6c0] invalidated because the client process (pid 36053) either cancelled the connection or exited
+2026-11-30 01:11:28.808 Df SaytwiceKeyboard[37428:1b00a] [com.apple.PlugInKit:xpc] [u 0BA127BE-CAEE-4B63-9508-297439AB447E] [ca.notacult.apps.saytwice.keyboard(1.0.0)] host connection from pid 36053 invalidated
+2026-11-30 01:11:29.080 Df SaytwiceKeyboard[37428:1b758] [com.apple.xpc:connection] [0x100d1a580] activating connection: mach=false listener=false peer=true name=ca.notacult.apps.saytwice.keyboard.peer[36053].0x100d1a580
+2026-11-30 01:11:29.080 Df SaytwiceKeyboard[37428:1b758] [com.apple.PlugInKit:lifecycle] [u 16B2B9E9-F15A-48F9-A382-01564AAAF98C] [(null)((null))] Prepare received as euid = 501, uid = 501, (persona not available)
+2026-11-30 01:11:29.081 Df SaytwiceKeyboard[37428:1b758] [com.apple.PlugInKit:lifecycle] [u F2154A13-A524-4D27-8120-9C6146959731] [ca.notacult.apps.saytwice.keyboard(1.0.0)] Set sole personality.
+2026-11-30 01:11:29.082 Df SaytwiceKeyboard[37428:1b758] [com.apple.PlugInKit:lifecycle] [u F2154A13-A524-4D27-8120-9C6146959731] [ca.notacult.apps.saytwice.keyboard(1.0.0)] Begin using received as euid = 501, uid = 501, (persona not available)
+2026-11-30 01:11:29.118 Df SaytwiceKeyboard[37428:1b00a] [com.apple.xpc:connection] [0x100b88ba0] activating connection: mach=false listener=false peer=true name=ca.notacult.apps.saytwice.keyboard.apple-extension-service.peer[36053].0x100b88ba0
+2026-11-30 01:11:29.119 A  SaytwiceKeyboard[37428:1b00a] (ExtensionFoundation) beginning extension request
+2026-11-30 01:11:29.119 Df SaytwiceKeyboard[37428:1b00a] [com.apple.xpc:connection] [0x100b87710] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-11-30 01:11:29.120 Df SaytwiceKeyboard[37428:1b432] [com.apple.extensionkit:NSExtension] in _willPerformHostCallback: block ( UUID: DC1A9BC9-4567-4E7B-8366-A4C5E2741644 error: (null) )
+2026-11-30 01:11:29.293 Df SaytwiceKeyboard[37428:1b00a] [com.apple.UIKit:ViewServiceSessionManager] Configuring connection on service ca.notacult.apps.saytwice.keyboard.viewservice to host pid 36053 for session 2E8B4303-2C1E-40AD-A696-231A24A3CC1E
+2026-11-30 01:11:29.294 Df SaytwiceKeyboard[37428:1b00a] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=1
+2026-11-30 01:11:29.295 Df SaytwiceKeyboard[37428:1b00a] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=2
+2026-11-30 01:11:29.295 Df SaytwiceKeyboard[37428:1b00a] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=3
+2026-11-30 01:11:29.295 Df SaytwiceKeyboard[37428:1b00a] (UIKitCore) Failed to inherit CoreMedia permissions from 36053: (null)
+2026-11-30 01:11:29.301 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Received request to create view controller: self: <_UIViewServiceViewControllerOperator: 0x102141800>; class: SaytwiceKeyboard.KeyboardViewController; contextToken: DC1A9BC9-4567-4E7B-8366-A4C5E2741644
+2026-11-30 01:11:29.303 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-11-30 01:11:29.303 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-11-30 01:11:29.303 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Note: no default visual style class registered as fallback for stylable class UIActivityIndicatorView
+2026-11-30 01:11:29.306 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Note: no default visual style class registered as fallback for stylable class UIActivityIndicatorView
+2026-11-30 01:11:29.309 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <_UIScreenBasedWindowScene: 0x100db4440> (37C2FB96-272D-435B-A5D3-7D06F5EDB27B)
+2026-11-30 01:11:29.311 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <_UIScreenBasedWindowScene: 0x100db4440> (37C2FB96-272D-435B-A5D3-7D06F5EDB27B)
+2026-11-30 01:11:29.318 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x600002945030>; with scene: <_UIScreenBasedWindowScene: 0x100db4440>
+2026-11-30 01:11:29.319 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000294abc0] Initialized with scene: <_UIScreenBasedWindowScene: 0x100db4440>; behavior: <_UIEventDeferringBehavior_iOS: 0x6000002ddd00>; availableForProcess: 1, systemShellManagesKeyboardFocus: 0
+2026-11-30 01:11:29.336 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] _UIScreenBasedWindowScene: 0x100db4440: Window became key in scene: _UIHostedWindow: 0x100dadb20; contextId: 0x9CF7C72A: reason: _UIScreenBasedWindowScene: 0x100db4440: Window requested to become key in scene: 0x100dadb20
+2026-11-30 01:11:29.336 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x100db4440; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x100dadb20; reason: _UIScreenBasedWindowScene: 0x100db4440: Window requested to become key in scene: 0x100dadb20
+2026-11-30 01:11:29.336 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window did become application key: _UIHostedWindow: 0x100dadb20; contextId: 0x9CF7C72A; scene identity: (nil)
+2026-11-30 01:11:29.336 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000294abc0] Begin local event deferring requested for token: 0x600002627ba0; environments: 1; reason: _UIScreenBasedWindowScene: 0x100db4440: Begin event deferring in keyboardFocus for window: 0x100dadb20
+2026-11-30 01:11:29.337 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000331d540] Arbiter: set viewServices strategy; most active view service session: (null)
+2026-11-30 01:11:29.337 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000331d540] Arbiter: registered view service observer: <_UIViewServiceViewControllerOperator: 0x102141800> with registrationToken: <BSSimpleAssertion: 0x600000c9d200; Registering view service observer with: <_UIPhysicalButtonInteractionArbiter: 0x60000331d540>; identifier: _UIViewServiceViewControllerOperator-0x102141800-4; state: active>
+2026-11-30 01:11:29.337 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: connection; window: <_UIHostedWindow: 0x100dadb20>; provider: <_UIViewServiceViewControllerOperator: 0x102141800>; session: 2E8B4303-2C1E-40AD-A696-231A24A3CC1E
+2026-11-30 01:11:29.337 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000331d540] Arbiter: received new most active view service session: <_UIViewServiceSessionActivityRecord: 0x600002154280; sessionIdentifier: 2E8B4303-2C1E-40AD-A696-231A24A3CC1E; tracker: <_UIActiveViewServiceSessionTracker: 0x600000267180>; primaryHostedWindow: <_UIHostedWindow: 0x100dadb20>>
+2026-11-30 01:11:29.353 E  SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:External] -[UIInputViewController needsInputModeSwitchKey] was called before a connection was established to the host application. This will produce an inaccurate result. Please make sure to call this after your primary view controller has been initialized.
+2026-11-30 01:11:29.364 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.364 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.364 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.364 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.364 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.364 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.364 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.364 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.365 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.366 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.367 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.367 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.367 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.367 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.368 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.368 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.374 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-11-30 01:11:29.377 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:11:29.524 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:11:29.525 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:11:29.525 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:11:29.525 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:11:29.525 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:11:29.525 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:29.534 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:11:29.558 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:11:29.577 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 1145}}
+2026-11-30 01:11:29.586 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 1145.0) frame=(0.0, 0.0, 393.0, 1145.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 1145.0) safe=UIEdgeInsets(top: 44.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:11:29.586 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 1145.0) tamic=true
+2026-11-30 01:11:29.586 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 1145.0) tamic=true
+2026-11-30 01:11:29.618 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 1145.0) tamic=true
+2026-11-30 01:11:29.618 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 1145.0) tamic=true
+2026-11-30 01:11:29.621 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: viewControllerAppearance; appearState: appeared; window: <_UIHostedWindow: 0x100dadb20>; provider: <_UIViewServiceViewControllerOperator: 0x102141800>; session: 2E8B4303-2C1E-40AD-A696-231A24A3CC1E
+2026-11-30 01:11:29.622 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 1145.0) frame=(0.0, 0.0, 393.0, 1145.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 1145.0) safe=UIEdgeInsets(top: 44.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:11:29.623 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 1145.0) tamic=true
+2026-11-30 01:11:29.623 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 1145.0) tamic=true
+2026-11-30 01:11:29.623 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 1145.0) tamic=true
+2026-11-30 01:11:29.623 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 1145.0) tamic=true
+2026-11-30 01:11:29.623 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 1145}}
+2026-11-30 01:11:29.623 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 1145}}
+2026-11-30 01:11:29.694 A  SaytwiceKeyboard[37428:1b432] (RunningBoardServices) didChangeInheritances
+2026-11-30 01:11:31.722 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 1145.0) frame=(0.0, 0.0, 393.0, 1145.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 1145.0) safe=UIEdgeInsets(top: 44.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:11:31.723 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor0 UIView frame=(0.0, 0.0, 393.0, 1145.0) tamic=true
+2026-11-30 01:11:31.723 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor1 UIView frame=(0.0, 0.0, 393.0, 1145.0) tamic=true
+2026-11-30 01:11:31.723 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor2 UIView frame=(0.0, 0.0, 393.0, 1145.0) tamic=true
+2026-11-30 01:11:31.723 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 1145.0) tamic=true
+2026-11-30 01:11:31.723 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=1145.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:11:31.724 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:11:31.724 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:11:31.725 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:11:41.767 A  SaytwiceKeyboard[37428:1b00a] (RunningBoardServices) didChangeInheritances
+2026-11-30 01:11:42.311 Df SaytwiceKeyboard[37428:1b00a] [com.apple.extensionkit:NSExtension] preparing to call _completeRequestReturningItems:forExtensionContextWithUUID: UUID: DC1A9BC9-4567-4E7B-8366-A4C5E2741644
+2026-11-30 01:11:42.312 A  SaytwiceKeyboard[37428:1b00a] (ExtensionFoundation) completing request
+2026-11-30 01:11:42.312 A  SaytwiceKeyboard[37428:1b00a] (ExtensionFoundation) completing request - consume items
+2026-11-30 01:11:42.312 A  SaytwiceKeyboard[37428:1b00a] (ExtensionFoundation) completing request - completion part 1
+2026-11-30 01:11:42.312 A  SaytwiceKeyboard[37428:1b00a] (ExtensionFoundation) completing request - completion part 2
+2026-11-30 01:11:42.312 Df SaytwiceKeyboard[37428:1b00a] [com.apple.extensionkit:NSExtension] call _completeRequestReturningItems:forExtensionContextWithUUID:
+2026-11-30 01:11:42.315 Df SaytwiceKeyboard[37428:1b00a] [com.apple.extensionkit:NSExtension] calling out to _completeRequestReturningItemsSecondHalf
+2026-11-30 01:11:42.315 Df SaytwiceKeyboard[37428:1b00a] [com.apple.extensionkit:NSExtension] in _NSExtensionCompleteRequestReturningItemsContinuation
+2026-11-30 01:11:42.317 A  SaytwiceKeyboard[37428:1b00a] (ExtensionFoundation) tearing down extension context
+2026-11-30 01:11:42.318 Df SaytwiceKeyboard[37428:1b00a] [com.apple.xpc:connection] [0x100b87710] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-11-30 01:11:42.318 Df SaytwiceKeyboard[37428:1b00a] [com.apple.xpc:connection] [0x100b88ba0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-11-30 01:11:42.389 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: viewControllerAppearance; appearState: disappearing; window: <_UIHostedWindow: 0x100dadb20>; provider: <_UIViewServiceViewControllerOperator: 0x102141800>; session: 2E8B4303-2C1E-40AD-A696-231A24A3CC1E
+2026-11-30 01:11:43.096 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Received request to prepare operator for disconnection: <_UIViewServiceViewControllerOperator: 0x102141800>
+2026-11-30 01:11:43.100 Df SaytwiceKeyboard[37428:1b432] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, expirationHandler: (null)
+2026-11-30 01:11:43.100 Df SaytwiceKeyboard[37428:1b432] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:11:43.100 Df SaytwiceKeyboard[37428:1b432] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:11:43.100 Df SaytwiceKeyboard[37428:1b432] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000021665d0>
+2026-11-30 01:11:43.101 Df SaytwiceKeyboard[37428:1b432] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000021665d0>
+2026-11-30 01:11:43.101 Df SaytwiceKeyboard[37428:1b432] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000017501c0>: taskID = 17, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1427 (elapsed = 0).
+2026-11-30 01:11:43.102 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Prepare for disconnection of operator: <_UIViewServiceViewControllerOperator: 0x102141800>
+2026-11-30 01:11:43.103 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Removing session: <_UIViewServiceSessionActivityRecord: 0x600002154280; sessionIdentifier: 2E8B4303-2C1E-40AD-A696-231A24A3CC1E; tracker: <_UIActiveViewServiceSessionTracker: 0x600000267180>; primaryHostedWindow: <_UIHostedWindow: 0x100dadb20>>
+2026-11-30 01:11:43.106 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000331d540] Arbiter: received new most active view service session: (null)
+2026-11-30 01:11:43.106 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000331d540] Arbiter: unregistering view service observer: <_UIViewServiceViewControllerOperator: 0x102141800>; with registrationToken: <BSSimpleAssertion: 0x600000c9d200; Registering view service observer with: <_UIPhysicalButtonInteractionArbiter: 0x60000331d540>; identifier: _UIViewServiceViewControllerOperator-0x102141800-4; state: invalidated>
+2026-11-30 01:11:43.107 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000294abc0] Removing all event deferring rules for deallocating window: 0x100dadb20; contextId: 0x0
+2026-11-30 01:11:43.109 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] _UIScreenBasedWindowScene: 0x100db4440: Window became key in scene: (nil): 0x0; contextId: 0x0: reason: <_UIScreenBasedWindowScene: 0x100db4440>: Key window changed visibility: 0x100dadb20
+2026-11-30 01:11:43.109 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x100db4440; evaluatedKeyWindowScene: 0x100db4440; currentApplicationKeyWindow: 0x100dadb20; evaluatedApplicationKeyWindow: 0x0; reason: <_UIScreenBasedWindowScene: 0x100db4440>: Key window changed visibility: 0x100dadb20
+2026-11-30 01:11:43.109 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window did become application key: (nil): 0x0; contextId: 0x0; scene identity: (nil)
+2026-11-30 01:11:43.110 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window resigning application key: _UIHostedWindow: 0x100dadb20; contextId: 0x0; scene identity: (nil)
+2026-11-30 01:11:43.111 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:SceneAutoInvalidation] Marking scene as needing invalidation: <_UIScreenBasedWindowScene: 0x100db4440>
+2026-11-30 01:11:43.111 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:SceneAutoInvalidation] Performing invalidation for scene: <_UIScreenBasedWindowScene: 0x100db4440; role: _UIScreenBasedSceneSession; persistentIdentifier: 37C2FB96-272D-435B-A5D3-7D06F5EDB27B; activationState: UISceneActivationStateForegroundActive>
+2026-11-30 01:11:43.111 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000294abc0] End local event deferring requested for token: 0x600002627ba0; environments: 1; reason: _UIScreenBasedWindowScene: 0x100db4440: end event deferring for scene invalidation
+2026-11-30 01:11:43.111 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000294abc0] No existing records found, invalidating token for all environments: 0x600002627ba0
+2026-11-30 01:11:43.111 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000294abc0] Removing all event deferring rules for reason: _UIEventDeferringManager: 0x60000294abc0: removing all deferring rules due to scene invalidation: 0x100db4440
+2026-11-30 01:11:43.111 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Scene will invalidate: _UIScreenBasedWindowScene: 0x100db4440; scene identity: (nil)
+2026-11-30 01:11:43.111 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: _UIScreenBasedWindowScene: 0x100db4440: Window scene was invalidated
+2026-11-30 01:11:43.112 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:HomeAffordanceObservation] Resetting home affordance notifier: <_UIHomeAffordanceSceneNotifier: 0x600002945030; observers.count: 0>; for invalidating scene: <_UIScreenBasedWindowScene: 0x100db4440>
+2026-11-30 01:11:43.113 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:UpdateScheduler] Target list changed:
+2026-11-30 01:11:43.113 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 17
+2026-11-30 01:11:43.113 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 17 and description: <_UIBackgroundTaskInfo: 0x6000017501c0>: taskID = 17, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1427 (elapsed = 0), _expireHandler: (null)
+2026-11-30 01:11:43.113 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000021665d0> (used by background task with identifier 17: <_UIBackgroundTaskInfo: 0x6000017501c0>: taskID = 17, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1427 (elapsed = 0))
+2026-11-30 01:11:43.113 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000021665d0> for task identifier: 17
+2026-11-30 01:11:50.133 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Initiating deallocation for operator: <_UIViewServiceViewControllerOperator: 0x102141800>
+2026-11-30 01:11:50.232 Df SaytwiceKeyboard[37428:1bd81] [com.apple.PlugInKit:lifecycle] [u F2154A13-A524-4D27-8120-9C6146959731] [ca.notacult.apps.saytwice.keyboard(1.0.0)] Removed sole personality.
+2026-11-30 01:11:50.491 Df SaytwiceKeyboard[37428:1bd81] [com.apple.xpc:connection] [0x100d1a580] invalidated because the client process (pid 36053) either cancelled the connection or exited
+2026-11-30 01:11:50.491 Df SaytwiceKeyboard[37428:1bd81] [com.apple.PlugInKit:xpc] [u F2154A13-A524-4D27-8120-9C6146959731] [ca.notacult.apps.saytwice.keyboard(1.0.0)] host connection from pid 36053 invalidated
+2026-11-30 01:11:50.877 Df SaytwiceKeyboard[37428:1bd80] [com.apple.xpc:connection] [0x100be6c40] activating connection: mach=false listener=false peer=true name=ca.notacult.apps.saytwice.keyboard.peer[36053].0x100be6c40
+2026-11-30 01:11:50.879 Df SaytwiceKeyboard[37428:1bd80] [com.apple.PlugInKit:lifecycle] [u 16B2B9E9-F15A-48F9-A382-01564AAAF98C] [(null)((null))] Prepare received as euid = 501, uid = 501, (persona not available)
+2026-11-30 01:11:50.881 Df SaytwiceKeyboard[37428:1bd80] [com.apple.PlugInKit:lifecycle] [u A160A628-68B4-417A-999F-AD2E133F8D26] [ca.notacult.apps.saytwice.keyboard(1.0.0)] Set sole personality.
+2026-11-30 01:11:50.884 Df SaytwiceKeyboard[37428:1bd80] [com.apple.PlugInKit:lifecycle] [u A160A628-68B4-417A-999F-AD2E133F8D26] [ca.notacult.apps.saytwice.keyboard(1.0.0)] Begin using received as euid = 501, uid = 501, (persona not available)
+2026-11-30 01:11:50.890 Df SaytwiceKeyboard[37428:1bd81] [com.apple.xpc:connection] [0x100b8fcc0] activating connection: mach=false listener=false peer=true name=ca.notacult.apps.saytwice.keyboard.apple-extension-service.peer[36053].0x100b8fcc0
+2026-11-30 01:11:50.891 A  SaytwiceKeyboard[37428:1bd81] (ExtensionFoundation) beginning extension request
+2026-11-30 01:11:50.891 Df SaytwiceKeyboard[37428:1b00a] [com.apple.xpc:connection] [0x100d7faa0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-11-30 01:11:50.893 Df SaytwiceKeyboard[37428:1bd81] [com.apple.extensionkit:NSExtension] in _willPerformHostCallback: block ( UUID: A26A0A52-E546-47FD-BE17-CC1A863D9F44 error: (null) )
+2026-11-30 01:11:50.917 Df SaytwiceKeyboard[37428:1bd81] [com.apple.UIKit:ViewServiceSessionManager] Configuring connection on service ca.notacult.apps.saytwice.keyboard.viewservice to host pid 36053 for session C641BD26-838A-4B47-BC7D-91E1EBAABC96
+2026-11-30 01:11:50.918 Df SaytwiceKeyboard[37428:1bd81] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=1
+2026-11-30 01:11:50.918 Df SaytwiceKeyboard[37428:1bd81] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=2
+2026-11-30 01:11:50.918 Df SaytwiceKeyboard[37428:1bd81] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=3
+2026-11-30 01:11:50.919 Df SaytwiceKeyboard[37428:1bd81] (UIKitCore) Failed to inherit CoreMedia permissions from 36053: (null)
+2026-11-30 01:11:50.926 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Received request to create view controller: self: <_UIViewServiceViewControllerOperator: 0x101197a00>; class: SaytwiceKeyboard.KeyboardViewController; contextToken: A26A0A52-E546-47FD-BE17-CC1A863D9F44
+2026-11-30 01:11:50.934 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-11-30 01:11:50.934 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-11-30 01:11:50.935 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Note: no default visual style class registered as fallback for stylable class UIActivityIndicatorView
+2026-11-30 01:11:50.935 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Note: no default visual style class registered as fallback for stylable class UIActivityIndicatorView
+2026-11-30 01:11:50.942 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <_UIScreenBasedWindowScene: 0x100bf60f0> (D6E95EAF-B0E4-4156-AF7D-801DEA65A0F7)
+2026-11-30 01:11:50.944 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <_UIScreenBasedWindowScene: 0x100bf60f0> (D6E95EAF-B0E4-4156-AF7D-801DEA65A0F7)
+2026-11-30 01:11:50.947 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x60000294cd20>; with scene: <_UIScreenBasedWindowScene: 0x100bf60f0>
+2026-11-30 01:11:50.949 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000294d2d0] Initialized with scene: <_UIScreenBasedWindowScene: 0x100bf60f0>; behavior: <_UIEventDeferringBehavior_iOS: 0x6000002e7280>; availableForProcess: 1, systemShellManagesKeyboardFocus: 0
+2026-11-30 01:11:50.965 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] _UIScreenBasedWindowScene: 0x100bf60f0: Window became key in scene: _UIHostedWindow: 0x100cbce00; contextId: 0x20406FA2: reason: _UIScreenBasedWindowScene: 0x100bf60f0: Window requested to become key in scene: 0x100cbce00
+2026-11-30 01:11:50.966 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x100bf60f0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x100cbce00; reason: _UIScreenBasedWindowScene: 0x100bf60f0: Window requested to become key in scene: 0x100cbce00
+2026-11-30 01:11:50.966 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window did become application key: _UIHostedWindow: 0x100cbce00; contextId: 0x20406FA2; scene identity: (nil)
+2026-11-30 01:11:50.966 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000294d2d0] Begin local event deferring requested for token: 0x600002626be0; environments: 1; reason: _UIScreenBasedWindowScene: 0x100bf60f0: Begin event deferring in keyboardFocus for window: 0x100cbce00
+2026-11-30 01:11:50.968 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000332cfa0] Arbiter: set viewServices strategy; most active view service session: (null)
+2026-11-30 01:11:50.969 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000332cfa0] Arbiter: registered view service observer: <_UIViewServiceViewControllerOperator: 0x101197a00> with registrationToken: <BSSimpleAssertion: 0x600000ca5770; Registering view service observer with: <_UIPhysicalButtonInteractionArbiter: 0x60000332cfa0>; identifier: _UIViewServiceViewControllerOperator-0x101197a00-5; state: active>
+2026-11-30 01:11:50.970 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: connection; window: <_UIHostedWindow: 0x100cbce00>; provider: <_UIViewServiceViewControllerOperator: 0x101197a00>; session: C641BD26-838A-4B47-BC7D-91E1EBAABC96
+2026-11-30 01:11:50.970 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000332cfa0] Arbiter: received new most active view service session: <_UIViewServiceSessionActivityRecord: 0x600002171130; sessionIdentifier: C641BD26-838A-4B47-BC7D-91E1EBAABC96; tracker: <_UIActiveViewServiceSessionTracker: 0x600000267180>; primaryHostedWindow: <_UIHostedWindow: 0x100cbce00>>
+2026-11-30 01:11:50.996 E  SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:External] -[UIInputViewController needsInputModeSwitchKey] was called before a connection was established to the host application. This will produce an inaccurate result. Please make sure to call this after your primary view controller has been initialized.
+2026-11-30 01:11:51.006 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.006 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.006 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.006 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.006 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.027 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.027 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.027 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.027 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.027 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.028 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.028 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.028 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.028 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.029 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.029 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.041 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-11-30 01:11:51.042 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:11:51.206 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:11:51.207 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:11:51.207 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:11:51.208 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:11:51.208 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:11:51.208 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:11:51.214 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:11:51.229 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:11:51.255 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 1373}}
+2026-11-30 01:11:51.258 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 1373.0) frame=(0.0, 0.0, 393.0, 1373.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 1373.0) safe=UIEdgeInsets(top: 44.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:11:51.259 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 1373.0) tamic=true
+2026-11-30 01:11:51.259 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 1373.0) tamic=true
+2026-11-30 01:11:51.259 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 1373.0) tamic=true
+2026-11-30 01:11:51.259 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 1373.0) tamic=true
+2026-11-30 01:11:51.259 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: viewControllerAppearance; appearState: appeared; window: <_UIHostedWindow: 0x100cbce00>; provider: <_UIViewServiceViewControllerOperator: 0x101197a00>; session: C641BD26-838A-4B47-BC7D-91E1EBAABC96
+2026-11-30 01:11:51.273 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 1373.0) frame=(0.0, 0.0, 393.0, 1373.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 1373.0) safe=UIEdgeInsets(top: 44.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:11:51.275 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 1373.0) tamic=true
+2026-11-30 01:11:51.275 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 1373.0) tamic=true
+2026-11-30 01:11:51.275 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 1373.0) tamic=true
+2026-11-30 01:11:51.275 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 1373.0) tamic=true
+2026-11-30 01:11:51.275 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 1373}}
+2026-11-30 01:11:51.275 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 1373}}
+2026-11-30 01:11:51.310 A  SaytwiceKeyboard[37428:1b00a] (RunningBoardServices) didChangeInheritances
+2026-11-30 01:11:53.334 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 1373.0) frame=(0.0, 0.0, 393.0, 1373.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 1373.0) safe=UIEdgeInsets(top: 44.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:11:53.335 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor0 UIView frame=(0.0, 0.0, 393.0, 1373.0) tamic=true
+2026-11-30 01:11:53.335 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor1 UIView frame=(0.0, 0.0, 393.0, 1373.0) tamic=true
+2026-11-30 01:11:53.335 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor2 UIView frame=(0.0, 0.0, 393.0, 1373.0) tamic=true
+2026-11-30 01:11:53.335 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 1373.0) tamic=true
+2026-11-30 01:11:53.335 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=1373.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:11:53.335 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:11:53.335 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:11:53.335 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:12:03.166 A  SaytwiceKeyboard[37428:1bd80] (RunningBoardServices) didChangeInheritances
+2026-11-30 01:12:03.887 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: viewControllerAppearance; appearState: disappearing; window: <_UIHostedWindow: 0x100cbce00>; provider: <_UIViewServiceViewControllerOperator: 0x101197a00>; session: C641BD26-838A-4B47-BC7D-91E1EBAABC96
+2026-11-30 01:12:04.035 Df SaytwiceKeyboard[37428:1cc80] [com.apple.extensionkit:NSExtension] preparing to call _completeRequestReturningItems:forExtensionContextWithUUID: UUID: A26A0A52-E546-47FD-BE17-CC1A863D9F44
+2026-11-30 01:12:04.035 A  SaytwiceKeyboard[37428:1cc80] (ExtensionFoundation) completing request
+2026-11-30 01:12:04.035 A  SaytwiceKeyboard[37428:1cc80] (ExtensionFoundation) completing request - consume items
+2026-11-30 01:12:04.035 A  SaytwiceKeyboard[37428:1cc80] (ExtensionFoundation) completing request - completion part 1
+2026-11-30 01:12:04.035 A  SaytwiceKeyboard[37428:1cc80] (ExtensionFoundation) completing request - completion part 2
+2026-11-30 01:12:04.035 Df SaytwiceKeyboard[37428:1cc80] [com.apple.extensionkit:NSExtension] call _completeRequestReturningItems:forExtensionContextWithUUID:
+2026-11-30 01:12:04.044 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000ca4b70>
+2026-11-30 01:12:04.044 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:12:04.044 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:12:04.045 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002180230>
+2026-11-30 01:12:04.052 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002180230>
+2026-11-30 01:12:04.053 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000174a800>: taskID = 18, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1448 (elapsed = 0).
+2026-11-30 01:12:04.053 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 18
+2026-11-30 01:12:04.053 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 18 and description: <_UIBackgroundTaskInfo: 0x60000174a800>: taskID = 18, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1448 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000ca5fb0>
+2026-11-30 01:12:04.053 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002180230> (used by background task with identifier 18: <_UIBackgroundTaskInfo: 0x60000174a800>: taskID = 18, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1448 (elapsed = 0))
+2026-11-30 01:12:04.054 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002180230> for task identifier: 18
+2026-11-30 01:12:04.055 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000ca5fb0>
+2026-11-30 01:12:04.055 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:12:04.055 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:12:04.056 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002174f00>
+2026-11-30 01:12:04.058 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002174f00>
+2026-11-30 01:12:04.058 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001752f40>: taskID = 19, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1448 (elapsed = 0).
+2026-11-30 01:12:04.058 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 19
+2026-11-30 01:12:04.058 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 19 and description: <_UIBackgroundTaskInfo: 0x600001752f40>: taskID = 19, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1448 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000c95fe0>
+2026-11-30 01:12:04.058 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002174f00> (used by background task with identifier 19: <_UIBackgroundTaskInfo: 0x600001752f40>: taskID = 19, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1448 (elapsed = 0))
+2026-11-30 01:12:04.058 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002174f00> for task identifier: 19
+2026-11-30 01:12:04.059 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000c95fe0>
+2026-11-30 01:12:04.059 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:12:04.059 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:12:04.059 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x60000217e120>
+2026-11-30 01:12:04.065 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000217e120>
+2026-11-30 01:12:04.065 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001751a00>: taskID = 20, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1448 (elapsed = 0).
+2026-11-30 01:12:04.066 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 20
+2026-11-30 01:12:04.066 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 20 and description: <_UIBackgroundTaskInfo: 0x600001751a00>: taskID = 20, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1448 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000c94540>
+2026-11-30 01:12:04.066 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000217e120> (used by background task with identifier 20: <_UIBackgroundTaskInfo: 0x600001751a00>: taskID = 20, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1448 (elapsed = 0))
+2026-11-30 01:12:04.066 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x60000217e120> for task identifier: 20
+2026-11-30 01:12:04.067 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.apple.asset_manager.cache_resource_cleanup, expirationHandler: <__NSMallocBlock__: 0x600000ca48d0>
+2026-11-30 01:12:04.067 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:12:04.067 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:12:04.067 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002174f50>
+2026-11-30 01:12:04.073 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002174f50>
+2026-11-30 01:12:04.074 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000174c780>: taskID = 21, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1448 (elapsed = 0).
+2026-11-30 01:12:04.074 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 21
+2026-11-30 01:12:04.074 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 21 and description: <_UIBackgroundTaskInfo: 0x60000174c780>: taskID = 21, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1448 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600000caa040>
+2026-11-30 01:12:04.075 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002174f50> (used by background task with identifier 21: <_UIBackgroundTaskInfo: 0x60000174c780>: taskID = 21, taskName = com.apple.asset_manager.cache_resource_cleanup, creationTime = 1448 (elapsed = 0))
+2026-11-30 01:12:04.075 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002174f50> for task identifier: 21
+2026-11-30 01:12:04.083 Df SaytwiceKeyboard[37428:1bd80] [com.apple.extensionkit:NSExtension] calling out to _completeRequestReturningItemsSecondHalf
+2026-11-30 01:12:04.091 Df SaytwiceKeyboard[37428:1bd80] [com.apple.extensionkit:NSExtension] in _NSExtensionCompleteRequestReturningItemsContinuation
+2026-11-30 01:12:04.092 A  SaytwiceKeyboard[37428:1bd80] (ExtensionFoundation) tearing down extension context
+2026-11-30 01:12:04.092 Df SaytwiceKeyboard[37428:1bd80] [com.apple.xpc:connection] [0x100d7faa0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-11-30 01:12:04.092 Df SaytwiceKeyboard[37428:1bd80] [com.apple.xpc:connection] [0x100b8fcc0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-11-30 01:12:04.537 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Received request to prepare operator for disconnection: <_UIViewServiceViewControllerOperator: 0x101197a00>
+2026-11-30 01:12:04.543 Df SaytwiceKeyboard[37428:1cc80] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, expirationHandler: (null)
+2026-11-30 01:12:04.544 Df SaytwiceKeyboard[37428:1cc80] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-30 01:12:04.544 Df SaytwiceKeyboard[37428:1cc80] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-30 01:12:04.544 Df SaytwiceKeyboard[37428:1cc80] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002180230>
+2026-11-30 01:12:04.544 Df SaytwiceKeyboard[37428:1cc80] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002180230>
+2026-11-30 01:12:04.544 Df SaytwiceKeyboard[37428:1cc80] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000174eec0>: taskID = 22, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1449 (elapsed = 0).
+2026-11-30 01:12:04.544 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Prepare for disconnection of operator: <_UIViewServiceViewControllerOperator: 0x101197a00>
+2026-11-30 01:12:04.544 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Removing session: <_UIViewServiceSessionActivityRecord: 0x600002171130; sessionIdentifier: C641BD26-838A-4B47-BC7D-91E1EBAABC96; tracker: <_UIActiveViewServiceSessionTracker: 0x600000267180>; primaryHostedWindow: <_UIHostedWindow: 0x100cbce00>>
+2026-11-30 01:12:04.545 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000332cfa0] Arbiter: received new most active view service session: (null)
+2026-11-30 01:12:04.545 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x60000332cfa0] Arbiter: unregistering view service observer: <_UIViewServiceViewControllerOperator: 0x101197a00>; with registrationToken: <BSSimpleAssertion: 0x600000ca5770; Registering view service observer with: <_UIPhysicalButtonInteractionArbiter: 0x60000332cfa0>; identifier: _UIViewServiceViewControllerOperator-0x101197a00-5; state: invalidated>
+2026-11-30 01:12:04.545 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000294d2d0] Removing all event deferring rules for deallocating window: 0x100cbce00; contextId: 0x0
+2026-11-30 01:12:04.546 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] _UIScreenBasedWindowScene: 0x100bf60f0: Window became key in scene: (nil): 0x0; contextId: 0x0: reason: <_UIScreenBasedWindowScene: 0x100bf60f0>: Key window changed visibility: 0x100cbce00
+2026-11-30 01:12:04.547 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x100bf60f0; evaluatedKeyWindowScene: 0x100bf60f0; currentApplicationKeyWindow: 0x100cbce00; evaluatedApplicationKeyWindow: 0x0; reason: <_UIScreenBasedWindowScene: 0x100bf60f0>: Key window changed visibility: 0x100cbce00
+2026-11-30 01:12:04.547 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window did become application key: (nil): 0x0; contextId: 0x0; scene identity: (nil)
+2026-11-30 01:12:04.547 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window resigning application key: _UIHostedWindow: 0x100cbce00; contextId: 0x0; scene identity: (nil)
+2026-11-30 01:12:04.547 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:SceneAutoInvalidation] Marking scene as needing invalidation: <_UIScreenBasedWindowScene: 0x100bf60f0>
+2026-11-30 01:12:04.547 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:SceneAutoInvalidation] Performing invalidation for scene: <_UIScreenBasedWindowScene: 0x100bf60f0; role: _UIScreenBasedSceneSession; persistentIdentifier: D6E95EAF-B0E4-4156-AF7D-801DEA65A0F7; activationState: UISceneActivationStateForegroundActive>
+2026-11-30 01:12:04.548 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000294d2d0] End local event deferring requested for token: 0x600002626be0; environments: 1; reason: _UIScreenBasedWindowScene: 0x100bf60f0: end event deferring for scene invalidation
+2026-11-30 01:12:04.548 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000294d2d0] No existing records found, invalidating token for all environments: 0x600002626be0
+2026-11-30 01:12:04.548 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000294d2d0] Removing all event deferring rules for reason: _UIEventDeferringManager: 0x60000294d2d0: removing all deferring rules due to scene invalidation: 0x100bf60f0
+2026-11-30 01:12:04.548 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Scene will invalidate: _UIScreenBasedWindowScene: 0x100bf60f0; scene identity: (nil)
+2026-11-30 01:12:04.548 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: _UIScreenBasedWindowScene: 0x100bf60f0: Window scene was invalidated
+2026-11-30 01:12:04.548 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:HomeAffordanceObservation] Resetting home affordance notifier: <_UIHomeAffordanceSceneNotifier: 0x60000294cd20; observers.count: 0>; for invalidating scene: <_UIScreenBasedWindowScene: 0x100bf60f0>
+2026-11-30 01:12:04.549 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:UpdateScheduler] Target list changed:
+2026-11-30 01:12:04.549 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 22
+2026-11-30 01:12:04.549 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Ending task with identifier 22 and description: <_UIBackgroundTaskInfo: 0x60000174eec0>: taskID = 22, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1449 (elapsed = 0), _expireHandler: (null)
+2026-11-30 01:12:04.549 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002180230> (used by background task with identifier 22: <_UIBackgroundTaskInfo: 0x60000174eec0>: taskID = 22, taskName = Called by UIKitCore, from __28-[_UIAsyncInvocation invoke]_block_invoke, creationTime = 1449 (elapsed = 0))
+2026-11-30 01:12:04.549 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002180230> for task identifier: 22
+2026-11-30 01:12:11.176 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Initiating deallocation for operator: <_UIViewServiceViewControllerOperator: 0x101197a00>
+2026-11-30 01:12:11.189 Df SaytwiceKeyboard[37428:1bd81] [com.apple.xpc:connection] [0x100dc5b40] activating connection: mach=false listener=false peer=true name=ca.notacult.apps.saytwice.keyboard.apple-extension-service.peer[36053].0x100dc5b40
+2026-11-30 01:12:11.189 A  SaytwiceKeyboard[37428:1bd81] (ExtensionFoundation) beginning extension request
+2026-11-30 01:12:11.190 Df SaytwiceKeyboard[37428:1bd81] [com.apple.xpc:connection] [0x100d7faa0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-11-30 01:12:11.196 Df SaytwiceKeyboard[37428:1cc80] [com.apple.extensionkit:NSExtension] in _willPerformHostCallback: block ( UUID: 50821C6D-7CBA-4E19-AE0C-4DAC93242D03 error: (null) )
+2026-11-30 01:12:11.234 Df SaytwiceKeyboard[37428:1cc80] [com.apple.UIKit:ViewServiceSessionManager] Configuring connection on service ca.notacult.apps.saytwice.keyboard.viewservice to host pid 36053 for session 86785001-2CA4-419A-B4D7-389E7222F42C
+2026-11-30 01:12:11.235 Df SaytwiceKeyboard[37428:1bd81] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=1
+2026-11-30 01:12:11.235 Df SaytwiceKeyboard[37428:1bd81] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=2
+2026-11-30 01:12:11.235 Df SaytwiceKeyboard[37428:1bd81] [com.apple.coremedia:] -AVSystemController- +[AVSystemController sharedInstance]: Failed to allocate AVSystemController, numberOfAttempts=3
+2026-11-30 01:12:11.235 Df SaytwiceKeyboard[37428:1bd81] (UIKitCore) Failed to inherit CoreMedia permissions from 36053: (null)
+2026-11-30 01:12:11.237 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServices] Received request to create view controller: self: <_UIViewServiceViewControllerOperator: 0x10189b200>; class: SaytwiceKeyboard.KeyboardViewController; contextToken: 50821C6D-7CBA-4E19-AE0C-4DAC93242D03
+2026-11-30 01:12:11.240 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-11-30 01:12:11.240 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-11-30 01:12:11.240 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Note: no default visual style class registered as fallback for stylable class UIActivityIndicatorView
+2026-11-30 01:12:11.240 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:_UIVisualStyleRegistry] Note: no default visual style class registered as fallback for stylable class UIActivityIndicatorView
+2026-11-30 01:12:11.243 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <_UIScreenBasedWindowScene: 0x100cbbb30> (50BD4DAD-4A85-4DC5-929B-D8ECC569F71C)
+2026-11-30 01:12:11.243 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <_UIScreenBasedWindowScene: 0x100cbbb30> (50BD4DAD-4A85-4DC5-929B-D8ECC569F71C)
+2026-11-30 01:12:11.244 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x60000295cbd0>; with scene: <_UIScreenBasedWindowScene: 0x100cbbb30>
+2026-11-30 01:12:11.245 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000295cb60] Initialized with scene: <_UIScreenBasedWindowScene: 0x100cbbb30>; behavior: <_UIEventDeferringBehavior_iOS: 0x6000002ea720>; availableForProcess: 1, systemShellManagesKeyboardFocus: 0
+2026-11-30 01:12:11.250 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] _UIScreenBasedWindowScene: 0x100cbbb30: Window became key in scene: _UIHostedWindow: 0x100cbce00; contextId: 0x71DD3996: reason: _UIScreenBasedWindowScene: 0x100cbbb30: Window requested to become key in scene: 0x100cbce00
+2026-11-30 01:12:11.250 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x100cbbb30; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x100cbce00; reason: _UIScreenBasedWindowScene: 0x100cbbb30: Window requested to become key in scene: 0x100cbce00
+2026-11-30 01:12:11.250 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:KeyWindow] Window did become application key: _UIHostedWindow: 0x100cbce00; contextId: 0x71DD3996; scene identity: (nil)
+2026-11-30 01:12:11.250 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:EventDeferring] [0x60000295cb60] Begin local event deferring requested for token: 0x60000263e340; environments: 1; reason: _UIScreenBasedWindowScene: 0x100cbbb30: Begin event deferring in keyboardFocus for window: 0x100cbce00
+2026-11-30 01:12:11.251 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x600003322620] Arbiter: set viewServices strategy; most active view service session: (null)
+2026-11-30 01:12:11.251 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x600003322620] Arbiter: registered view service observer: <_UIViewServiceViewControllerOperator: 0x10189b200> with registrationToken: <BSSimpleAssertion: 0x600000c938d0; Registering view service observer with: <_UIPhysicalButtonInteractionArbiter: 0x600003322620>; identifier: _UIViewServiceViewControllerOperator-0x10189b200-6; state: active>
+2026-11-30 01:12:11.251 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: connection; window: <_UIHostedWindow: 0x100cbce00>; provider: <_UIViewServiceViewControllerOperator: 0x10189b200>; session: 86785001-2CA4-419A-B4D7-389E7222F42C
+2026-11-30 01:12:11.251 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:PhysicalButtonInteraction] [0x600003322620] Arbiter: received new most active view service session: <_UIViewServiceSessionActivityRecord: 0x600002184000; sessionIdentifier: 86785001-2CA4-419A-B4D7-389E7222F42C; tracker: <_UIActiveViewServiceSessionTracker: 0x600000267180>; primaryHostedWindow: <_UIHostedWindow: 0x100cbce00>>
+2026-11-30 01:12:11.257 E  SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:External] -[UIInputViewController needsInputModeSwitchKey] was called before a connection was established to the host application. This will produce an inaccurate result. Please make sure to call this after your primary view controller has been initialized.
+2026-11-30 01:12:11.264 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.264 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.264 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.264 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.264 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.264 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.264 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.264 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.265 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.265 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.265 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.265 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.265 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.265 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.265 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.265 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.268 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-11-30 01:12:11.269 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:12:11.472 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear bounds=(0.0, 0.0, 393.0, 852.0) frame=(0.0, 0.0, 393.0, 852.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 852.0) safe=UIEdgeInsets(top: 0.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:12:11.473 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:12:11.473 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:12:11.473 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:12:11.473 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewWillAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 852.0) tamic=true
+2026-11-30 01:12:11.473 A  SaytwiceKeyboard[37428:1a128] (TCC) TCCAccessRequest() IPC
+2026-11-30 01:12:11.479 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:12:11.488 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 852}}
+2026-11-30 01:12:11.492 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 1601}}
+2026-11-30 01:12:11.497 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 1601.0) frame=(0.0, 0.0, 393.0, 1601.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 1601.0) safe=UIEdgeInsets(top: 44.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:12:11.497 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor0 UIView frame=(0.0, 0.0, 393.0, 1601.0) tamic=true
+2026-11-30 01:12:11.498 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor1 UIView frame=(0.0, 0.0, 393.0, 1601.0) tamic=true
+2026-11-30 01:12:11.498 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor2 UIView frame=(0.0, 0.0, 393.0, 1601.0) tamic=true
+2026-11-30 01:12:11.498 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG viewDidAppear   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 1601.0) tamic=true
+2026-11-30 01:12:11.499 Df SaytwiceKeyboard[37428:1a128] [com.apple.UIKit:ViewServiceSessionActivityTracking] Activity: viewControllerAppearance; appearState: appeared; window: <_UIHostedWindow: 0x100cbce00>; provider: <_UIViewServiceViewControllerOperator: 0x10189b200>; session: 86785001-2CA4-419A-B4D7-389E7222F42C
+2026-11-30 01:12:11.508 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints bounds=(0.0, 0.0, 393.0, 1601.0) frame=(0.0, 0.0, 393.0, 1601.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 1601.0) safe=UIEdgeInsets(top: 44.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:12:11.509 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor0 UIView frame=(0.0, 0.0, 393.0, 1601.0) tamic=true
+2026-11-30 01:12:11.509 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor1 UIView frame=(0.0, 0.0, 393.0, 1601.0) tamic=true
+2026-11-30 01:12:11.509 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor2 UIView frame=(0.0, 0.0, 393.0, 1601.0) tamic=true
+2026-11-30 01:12:11.509 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG updateViewConstraints   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 1601.0) tamic=true
+2026-11-30 01:12:11.510 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 1601}}
+2026-11-30 01:12:11.511 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG layout bounds={{0, 0}, {393, 1601}}
+2026-11-30 01:12:11.634 A  SaytwiceKeyboard[37428:1bd80] (RunningBoardServices) didChangeInheritances
+2026-11-30 01:12:13.589 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 1601.0) frame=(0.0, 0.0, 393.0, 1601.0) tamic=true mask=18 viewClass=UIInputView super=UIView window=(0.0, 0.0, 393.0, 1601.0) safe=UIEdgeInsets(top: 44.0, left: 0.0, bottom: 0.0, right: 0.0)
+2026-11-30 01:12:13.590 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor0 UIView frame=(0.0, 0.0, 393.0, 1601.0) tamic=true
+2026-11-30 01:12:13.590 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor1 UIView frame=(0.0, 0.0, 393.0, 1601.0) tamic=true
+2026-11-30 01:12:13.590 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor2 UIView frame=(0.0, 0.0, 393.0, 1601.0) tamic=true
+2026-11-30 01:12:13.590 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   ancestor3 UIDropShadowView frame=(0.0, 0.0, 393.0, 1601.0) tamic=true
+2026-11-30 01:12:13.590 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Height 8/0 const=1601.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:12:13.590 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Left 32/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:12:13.590 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSAutoresizingMaskLayoutConstraint id=UIView-Encapsulated-Layout-Top 33/0 const=0.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:12:13.591 Df SaytwiceKeyboard[37428:1a128] (Foundation) KBDDIAG didAppear+2s   c NSLayoutConstraint id=UIView-Encapsulated-Layout-Width 7/0 const=393.0 mult=1.0 prio=1000.0 active=true first=UIInputView second=nil
+2026-11-30 01:12:29.594 A  SaytwiceKeyboard[37428:1bd81] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-11-30 01:12:29.633 A  SaytwiceKeyboard[37428:1bd81] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-11-30 01:12:43.152 Df log[43155:0] [com.apple.log:] log run noninteractively, parent: 7652 (launchd_sim), args: 'log' 'show' '--last' '20m' '--style' 'compact' '--predicate' 'process CONTAINS[c] "Keyboard" OR eventMessage CONTAINS[c] "simultaneously satisfy"'
