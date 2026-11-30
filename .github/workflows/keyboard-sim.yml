@@ -1,0 +1,68 @@
+# Runs the Saytwice keyboard in an iPhone simulator and records its height (screenshots + logs).
+# Free on GitHub for this public repo; no signing, no upload, no Codemagic minutes.
+name: Keyboard simulator test
+on:
+  push:
+    branches: ['kbd-sim/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sim:
+    runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { variant: 'VERIFY', tpl: '' }
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Pick newest Xcode
+        run: |
+          ls -d /Applications/Xcode*.app
+          X=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
+          sudo xcode-select -s "$X/Contents/Developer"
+          xcodebuild -version
+          xcrun simctl list runtimes
+      - run: cd app && npm ci
+      - run: cd app && npx expo prebuild --platform ios --no-install
+      - name: Build the keyboard + a tiny test host app (no React Native needed)
+        run: |
+          set -o pipefail
+          cd app/ios
+          xcodebuild -project Saytwice.xcodeproj -target SaytwiceKeyboard -sdk iphonesimulator \
+            -configuration Release ARCHS=arm64 ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO \
+            SWIFT_ACTIVE_COMPILATION_CONDITIONS="${{ matrix.variant }}" SYMROOT="$PWD/kbuild" build | tail -20
+          cd "$GITHUB_WORKSPACE"
+          APPEX=$(find app/ios/kbuild -name 'SaytwiceKeyboard.appex' -maxdepth 3 | head -1); echo "appex $APPEX"
+          H=host/KbdHost.app; mkdir -p "$H/PlugIns"
+          SDK=$(xcrun --sdk iphonesimulator --show-sdk-path)
+          xcrun -sdk iphonesimulator swiftc -target arm64-apple-ios16.4-simulator -sdk "$SDK" \
+            .github/kbd-host/main.swift -o "$H/Host"
+          cp .github/kbd-host/Info.plist "$H/Info.plist"
+          if [ -n "${{ matrix.tpl }}" ]; then
+            bash .github/kbd-template/make.sh "$H/PlugIns/SaytwiceKeyboard.appex" ${{ matrix.tpl }}
+          else
+            cp -R "$APPEX" "$H/PlugIns/"
+          fi
+          /usr/libexec/PlistBuddy -c 'Print' "$H/PlugIns/SaytwiceKeyboard.appex/Info.plist" | head -40
+          codesign --force -s - "$H/PlugIns/SaytwiceKeyboard.appex"
+          codesign --force -s - "$H"
+      - name: Install idb (to tap the globe key)
+        run: |
+          brew tap facebook/fb && (brew trust facebook/fb || true) && brew install facebook/fb/idb-companion
+          pip3 install --break-system-packages fb-idb || pip3 install fb-idb
+      - name: Run keyboard in simulator
+        run: bash .github/scripts/keyboard-sim.sh
+      - name: Publish results to branch kbd-sim-out
+        if: always()
+        run: |
+          cd sim-out || exit 0
+          for f in *.txt; do echo "===== $f"; tail -c 20000 "$f"; done
+          git init -q . && git checkout -q -b kbd-sim-out
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          git add -A && git commit -qm "run $GITHUB_RUN_ID"
+          V=$(echo "v-${{ matrix.variant }}-t-${{ matrix.tpl }}" | tr " " "_"); git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "kbd-sim-out:kbd-out/$V"

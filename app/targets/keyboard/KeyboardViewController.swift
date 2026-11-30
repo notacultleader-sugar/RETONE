@@ -184,6 +184,8 @@ final class KeyboardViewController: UIInputViewController, UIScrollViewDelegate 
 
   override func viewWillAppear(_ animated: Bool) {
     super.viewWillAppear(animated)
+    NSLog("KBDDIAG viewDidAppear bounds=%@", "\(view.bounds)")
+    DispatchQueue.main.asyncAfter(deadline: .now() + 2) { NSLog("KBDDIAG didAppear+2s bounds=%@", "\(self.view.bounds)") }
     applyHeight()
     lastRewrite = nil
     undoButton.isHidden = true
