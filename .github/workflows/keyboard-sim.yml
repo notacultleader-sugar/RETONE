@@ -14,11 +14,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { variant: 'KV_BLANK', tpl: '' }
-          - { variant: '', tpl: 'plain' }
-          - { variant: '', tpl: 'openaccess' }
-          - { variant: '', tpl: 'ipad' }
-          - { variant: '', tpl: 'min26' }
+          - { variant: 'KV_SIZER', tpl: '' }
+          - { variant: 'KV_SIZER KV_NOHEIGHT', tpl: '' }
+          - { variant: 'KV_SIZER KV_NOHEIGHT KV_NOESCALATE', tpl: '' }
+          - { variant: 'KV_SIZER KV_NOESCALATE', tpl: '' }
     timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
