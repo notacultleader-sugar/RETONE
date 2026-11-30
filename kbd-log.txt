@@ -1,0 +1,59 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-11-30 01:24:19.228 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:24:19.522 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:24:19.963 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:25:02.104 Df SaytwiceKeyboard[11658:9bad] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 461.0)
+2026-11-30 01:25:04.218 Df SaytwiceKeyboard[11658:9bad] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 216.0)
+2026-11-30 01:25:40.229 Df log[12445:0] [com.apple.log:] log run noninteractively, parent: 9309 (launchd_sim), args: 'log' 'show' '--last' '2m' '--style' 'compact' '--predicate' 'eventMessage CONTAINS "KBDDIAG viewDidAppear"'
+2026-11-30 01:25:55.711 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:25:55.715 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:25:55.725 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:25:56.793 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:00.856 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:00.954 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:04.723 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:04.738 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:05.296 Df SaytwiceKeyboard[11658:9bad] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 444.0)
+2026-11-30 01:26:07.396 Df SaytwiceKeyboard[11658:9bad] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 216.0)
+2026-11-30 01:26:16.895 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:16.901 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:16.909 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:17.199 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:17.363 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:17.382 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:22.315 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:22.323 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:23.300 Df SaytwiceKeyboard[11658:9bad] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 444.0)
+2026-11-30 01:26:25.395 Df SaytwiceKeyboard[11658:9bad] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 216.0)
+2026-11-30 01:26:35.001 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:35.012 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:35.020 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:35.112 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:35.243 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:35.259 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:41.393 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:41.408 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:42.038 Df SaytwiceKeyboard[11658:9bad] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 444.0)
+2026-11-30 01:26:44.137 Df SaytwiceKeyboard[11658:9bad] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 216.0)
+2026-11-30 01:26:53.263 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:53.266 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:53.274 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:53.444 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:53.643 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:53.660 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:59.443 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:59.462 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:26:59.630 Df SaytwiceKeyboard[11658:9bad] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 444.0)
+2026-11-30 01:27:01.730 Df SaytwiceKeyboard[11658:9bad] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 216.0)
+2026-11-30 01:27:11.451 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:27:11.455 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:27:11.468 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:27:11.659 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:27:11.758 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:27:11.772 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:27:16.825 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:27:16.839 Df Host[10570:900b] (Foundation) KBDDIAG host modes: ca.notacult.apps.saytwice.keyboard, en_US@sw=QWERTY;hw=Automatic
+2026-11-30 01:27:17.208 Df SaytwiceKeyboard[11658:9bad] (Foundation) KBDDIAG viewDidAppear bounds=(0.0, 0.0, 393.0, 444.0)
+2026-11-30 01:27:19.263 Df SaytwiceKeyboard[11658:9bad] (Foundation) KBDDIAG didAppear+2s bounds=(0.0, 0.0, 393.0, 216.0)
+2026-11-30 01:27:27.872 Df log[18464:0] [com.apple.log:] log run noninteractively, parent: 9309 (launchd_sim), args: 'log' 'show' '--last' '20m' '--style' 'compact' '--info' '--debug' '--predicate' 'eventMessage CONTAINS "KBDDIAG"'
