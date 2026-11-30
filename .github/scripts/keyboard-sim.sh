@@ -25,12 +25,11 @@ xcrun simctl launch "$UDID" "$BID"; sleep 10; shot 01-first
 idb connect "$UDID" >/dev/null 2>&1 || true
 idb ui describe-all --udid "$UDID" > "$OUT/ui-before.txt" 2>&1
 # tap the globe key to switch to the Saytwice keyboard
-idb ui tap --udid "$UDID" 43 813; sleep 6; shot 01b-after-globe
-# dismiss the one-time "slide to type" card if it appeared, then make sure our keyboard is up
-idb ui tap --udid "$UDID" 197 808; sleep 3
-if ! xcrun simctl spawn "$UDID" log show --last 2m --style compact --predicate 'eventMessage CONTAINS "KBDDIAG viewDidAppear"' | grep -q viewDidAppear; then
-  idb ui tap --udid "$UDID" 43 813; sleep 6
-fi
+for t in 1 2 3 4 5 6; do
+  idb ui tap --udid "$UDID" 197 808; sleep 2   # dismiss the one-time "slide to type" card if shown
+  if xcrun simctl spawn "$UDID" log show --last 3m --style compact --predicate 'process == "SaytwiceKeyboard" AND eventMessage CONTAINS "KBDDIAG"' | grep -q bounds; then echo "keyboard up after $t"; break; fi
+  idb ui tap --udid "$UDID" 43 813; sleep 6   # globe: next keyboard
+done
 shot 01c-ready
 idb ui describe-all --udid "$UDID" > "$OUT/ui-after.txt" 2>&1
 for i in 1 2 3 4 5; do
