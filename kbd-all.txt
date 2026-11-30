@@ -1,0 +1,101 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-11-30 00:59:58.462 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.extensionkit:default] Extension `/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/KeyboardSettingsExtension.appex/KeyboardSettingsExtension` of type: `1` launched.
+2026-11-30 00:59:58.466 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.extensionkit:launch] Extension Type: 'service' : <ExtensionFoundation._EXRunningExtension: 0x600002c04000>
+2026-11-30 00:59:58.466 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.runningboard:connection] Initializing connection
+2026-11-30 00:59:58.467 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.runningboard:process] Removing all cached process handles
+2026-11-30 00:59:58.467 Df KeyboardSettingsExtension[25864:13d40] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-11-30 00:59:58.467 Df KeyboardSettingsExtension[25864:13d40] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-11-30 00:59:58.467 Df KeyboardSettingsExtension[25864:13d40] [com.apple.xpc:connection] [0x104c04900] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-11-30 00:59:58.468 Df KeyboardSettingsExtension[25864:13d40] [com.apple.runningboard:connection] Handshake succeeded
+2026-11-30 00:59:58.468 Df KeyboardSettingsExtension[25864:13d40] [com.apple.runningboard:connection] Identity resolved as xpcservice<com.apple.Preferences.KeyboardSettingsExtension([osservice<com.apple.linkd>:10313])>{vt hash: 132966923}{definition:com.apple.Preferences.KeyboardSettingsExtension[extension][client]}
+2026-11-30 00:59:58.471 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.xpc:connection] [0x104d05c80] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-11-30 00:59:58.475 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.xpc:connection] [0x104d06580] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-11-30 00:59:58.483 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.xpc:connection] [0x104b06ee0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-11-30 00:59:58.485 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.xpc:connection] [0x104b07020] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-11-30 00:59:58.487 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.xpc:connection] [0x104b076b0] readying connection: mach=false listener=true peer=false name=com.apple.Preferences.KeyboardSettingsExtension
+2026-11-30 00:59:58.495 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.BoardServices:Bootstrap] initializing domain XPCService
+2026-11-30 00:59:58.496 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.extensionkit:launch] Unable to determin bound extension point.
+2026-11-30 00:59:58.496 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.xpc:connection] [0x104d045c0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-11-30 00:59:58.497 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.xpc:connection] [0x104b076b0] activating connection: mach=false listener=true peer=false name=com.apple.Preferences.KeyboardSettingsExtension
+2026-11-30 00:59:58.497 Df KeyboardSettingsExtension[25864:13d41] [com.apple.BoardServices:XPCErrors] [S:1] Alloc XPCServiceListener:25864:com.apple.Preferences.KeyboardSettingsExtension
+2026-11-30 00:59:58.497 Df KeyboardSettingsExtension[25864:13d41] [com.apple.xpc:connection] [0x104b060c0] activating connection: mach=false listener=false peer=true name=com.apple.Preferences.KeyboardSettingsExtension.peer[10313].0x104b060c0
+2026-11-30 00:59:58.499 Df KeyboardSettingsExtension[25864:13d41] [com.apple.xpc:connection] [0x104b07020] Connection returned listener port: 0x2303
+2026-11-30 00:59:58.500 Df KeyboardSettingsExtension[25864:13d41] [com.apple.appintents:Execution] Invalidating client connection
+2026-11-30 00:59:58.503 Df KeyboardSettingsExtension[25864:13d41] [com.apple.xpc:connection] [0x104c04f10] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x104b07020.peer[21438].0x104c04f10
+2026-11-30 00:59:58.506 Df KeyboardSettingsExtension[25864:13d41] [com.apple.appintents:Execution] Performing query request: <LNConfigurableQueryRequest: 0x600000211680, type: SuggestedEntitiesQuery, target: Entity <KeyboardSettingsDeepLink>, options: <LNQueryRequestOptions convertArrayResultToAsyncSequence: NO, exportConfiguration: <LNExportedContentConfiguration: 0x600001705ec0, contentType: public.url, preferredExtractionType: Data>>>
+2026-11-30 00:59:58.508 Df KeyboardSettingsExtension[25864:13d41] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-11-30 00:59:58.510 Df KeyboardSettingsExtension[25864:13d41] [com.apple.appintents:Execution] Handling defaultQuery request for KeyboardSettingsDeepLink
+2026-11-30 00:59:58.514 Df KeyboardSettingsExtension[25864:13d41] [com.apple.appintents:Execution] auditToken for query: audit_token_t(val: (501, 501, 20, 501, 20, 21438, 100012, 44826))
+2026-11-30 00:59:58.516 Df KeyboardSettingsExtension[25864:13d41] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.frontboard.systemappservices
+2026-11-30 00:59:58.516 Df KeyboardSettingsExtension[25864:13d41] [com.apple.xpc:connection] [0x104d066c0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-11-30 00:59:58.527 Df KeyboardSettingsExtension[25864:13d41] [com.apple.xpc:connection] [0x104b05440] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-11-30 00:59:58.528 Df KeyboardSettingsExtension[25864:13d41] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-11-30 00:59:58.529 Df KeyboardSettingsExtension[25864:13d41] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-11-30 00:59:58.532 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x104c06460> for initial
+2026-11-30 00:59:58.534 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x104c06460> for CADisplay KVO
+2026-11-30 00:59:58.534 Df KeyboardSettingsExtension[25864:13d3f] [com.apple.BackBoard:Display] [FBSDisplaySource 1-1] silently connecting raw configuration: <FBSDisplayConfiguration: 0x600003d081e0; Main; mode: "393x852@3x 60Hz p3 SDR">
+2026-11-30 00:59:58.557 E  KeyboardSettingsExtension[25864:13d41] [com.apple.UIKit:Animation] +[UIView setAnimationsEnabled:] being called from a background thread. Performing any operation from a background thread on UIView or a subclass is not supported and may result in unexpected and insidious behavior. trace=(
+	0   UIKitCore                           0x000000018690af48 __42+[UIView(Animation) setAnimationsEnabled:]_block_invoke + 112
+	1   libdispatch.dylib                   0x00000001801db4b0 _dispatch_client_callout + 12
+	2   libdispatch.dylib                   0x00000001801c33d4 _dispatch_once_callout + 28
+	3   UIKitCore                           0x000000018690affc +[UIView(Animation) performWithoutAnimation:] + 56
+	4   UIKitCore                           0x00000001861700c0 +[UIRemoteKeyboardWindow remoteKeyboardWindowForScreen:create:] + 280
+	5   UIKitCore                           0x0000000186178344 -[_UIRemoteKeyboards keyboardWindow] + 56
+	6   UIKitCore                           0x000000018617a190 -[_UIRemoteKeyboards allowedToShowKeyboard] + 68
+	7   UIKitCore                           0x00000001861781a8 -[_UIRemoteKeyboards checkConnection] + 56
+	8   UIKitCore                           0x00000001861721d0 -[_UIRemoteKeyboards init] + 196
+	9   UIKitCore                           0x00000001861720f8 __43+[_UIRemoteKeyboards sharedRemoteKeyboards]_block_invoke + 16
+	10  libdispatch.dylib                   0x00000001801db4b0 _dispatch_client_callout + 12
+	11  libdispatch.dylib                   0x00000001801c33d4 _dispatch_once_callout + 28
+	12  UIKitCore                           0x00000001861720e4 +[_UIRemoteKeyboards sharedRemoteKeyboards] + 144
+	13  UIKitCore                           0x0000000186143adc +[UIKBScreenTraits _activeKeyboardWindowForScreen:] + 40
+	14  UIKitCore                           0x0000000186143d7c -[UIKBScreenTraits initWithScreen:orientation:allowFloating:ignoreRemoteKeyboard:] + 180
+	15  UIKitCore                           0x000000018614398c +[UIKBScreenTraits fullScreenTraitsWithScreen:orientation:] + 64
+	16  UIKitCore                           0x0000000185f50600 UIKeyboardDeviceSupportsSplit + 136
+	17  KeyboardSettingsExtension           0x00000001045e02c0 KeyboardSettingsExtension + 17088
+	18  KeyboardSettingsExtension           0x00000001045e0d1d KeyboardSettingsExtension + 19741
+	19  AppIntents                          0x00000001d3961941 OUTLINED_FUNCTION_19 + 4041
+	20  AppIntents                          0x00000001d3a17fc5 OUTLINED_FUNCTION_6 + 12529
+	21  AppIntents                          0x00000001d3a1ade5 OUTLINED_FUNCTION_6 + 24337
+	22  AppIntents                          0x00000001d395ce91 dynamic_cast_existential_0_class_conditional + 61
+	23  libswift_Concurrency.dylib          0x00000002575ce50d $ss9TaskLocalC13withValueImpl_9operation9isolation4file4lineqd__xn_qd__yYaKXEScA_pSgYiSSSutYaKlFTQ1_ + 1
+	24  libswift_Concurrency.dylib          0x00000002575ce381 $ss9TaskLocalC9withValue_9operation9isolation4file4lineqd__x_qd__yYaKXEScA_pSgYiSSSutYaKlFTQ1_ + 1
+	25  AppIntents                          0x00000001d3a16c89 OUTLINED_FUNCTION_6 + 7605
+	26  AppIntents                          0x00000001d3a19255 OUTLINED_FUNCTION_6 + 17281
+	27  AppIntents                          0x00000001d3a1b8dd OUTLINED_FUNCTION_6 + 27145
+	28  AppIntents                          0x00000001d3972e89 get_enum_tag_for_layout_string 10AppIntents18FetchMetadataErrorO + 2173
+	29  AppIntents                          0x00000001d395ce91 dynamic_cast_existential_0_class_conditional + 61
+	30  AppIntents                          0x00000001d395ce91 dynamic_cast_existential_0_class_conditional + 61
+	31  AppIntents                          0x00000001d395c02d OUTLINED_FUNCTION_30 + 2213
+	32  AppIntents                          0x00000001d395ce91 dynamic_cast_existential_0_class_conditional + 61
+	33  AppIntents                          0x00000001d3ba5bc1 OUTLINED_FUNCTION_15 + 23029
+	34  AppIntents                          0x00000001d395ce91 dynamic_cast_existential_0_class_conditional + 61
+	35  libswift_Concurrency.dylib          0x00000002575f9d69 _ZL23completeTaskWithClosurePN5swift12AsyncContextEPNS_10SwiftErrorE + 1
+)
+2026-11-30 00:59:58.558 Df KeyboardSettingsExtension[25864:13d41] [com.apple.KeyboardArbiter:Client] startConnection
+2026-11-30 00:59:58.560 Df KeyboardSettingsExtension[25864:13d41] [com.apple.appintents:Execution] Extracting public.url from Transferable type KeyboardSettingsDeepLink
+2026-11-30 00:59:58.564 Df KeyboardSettingsExtension[25864:13d41] [com.apple.xpc:connection] [0x104c07290] activating connection: mach=false listener=false peer=false name=com.apple.intents.intents-helper
+2026-11-30 00:59:58.566 Df KeyboardSettingsExtension[25864:13d43] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.566 Df KeyboardSettingsExtension[25864:13d42] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.566 Df KeyboardSettingsExtension[25864:13d41] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.568 Df KeyboardSettingsExtension[25864:13d43] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.568 Df KeyboardSettingsExtension[25864:13d42] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.569 Df KeyboardSettingsExtension[25864:13d41] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.569 Df KeyboardSettingsExtension[25864:13d42] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.569 Df KeyboardSettingsExtension[25864:13d43] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.569 Df KeyboardSettingsExtension[25864:13d41] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.569 Df KeyboardSettingsExtension[25864:13d42] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.569 Df KeyboardSettingsExtension[25864:13d42] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.569 Df KeyboardSettingsExtension[25864:13d43] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.569 Df KeyboardSettingsExtension[25864:13d41] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.569 Df KeyboardSettingsExtension[25864:13d43] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.570 Df KeyboardSettingsExtension[25864:13d42] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.570 Df KeyboardSettingsExtension[25864:13d42] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.570 Df KeyboardSettingsExtension[25864:13d41] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.570 Df KeyboardSettingsExtension[25864:13d43] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 00:59:58.570 Df KeyboardSettingsExtension[25864:13d42] [com.apple.appintents:Query] Non-transferable but URLRepresentable, extracting URL
+2026-11-30 01:00:03.748 Df KeyboardSettingsExtension[25864:13d42] [com.apple.xpc:connection] [0x104b060c0] invalidated because the client process (pid 10313) either cancelled the connection or exited
+2026-11-30 01:00:03.749 E  KeyboardSettingsExtension[25864:13d42] [com.apple.BoardServices:XPCErrors] [S:1] Error received: Connection invalidated.
+2026-11-30 01:00:03.774 Df KeyboardSettingsExtension[25864:13d41] [com.apple.xpc:connection] [0x104d066c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-11-30 01:00:11.887 Df log[26504:0] [com.apple.log:] log run noninteractively, parent: 10231 (launchd_sim), args: 'log' 'show' '--last' '20m' '--style' 'compact' '--predicate' 'process CONTAINS[c] "Keyboard" OR eventMessage CONTAINS[c] "simultaneously satisfy"'
